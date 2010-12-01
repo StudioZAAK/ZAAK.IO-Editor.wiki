@@ -13,6 +13,7 @@
       object.position.z = b
     
       GeometryUtils.merge world_geometry, object
+
   materials = [new THREE.MeshBasicMaterial({color: 0x666666}), new THREE.MeshBasicMaterial({color: 0x333333, wireframe: true})]
   world_object = new THREE.Mesh world_geometry, materials
 
