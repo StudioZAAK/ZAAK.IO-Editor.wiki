@@ -1,5 +1,7 @@
 ##generating a single chunk
 
+### coffee
+
 ```coffeescript
   voxel_size = 1
   world_size = 64
@@ -21,6 +23,8 @@
 
   scene.addObject world_object
 ```
+
+### js
 
 ```js
   var a, b, object, voxel_geometry, voxel_size, world_geometry, world_object, world_size;
