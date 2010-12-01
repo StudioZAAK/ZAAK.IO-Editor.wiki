@@ -62,4 +62,4 @@ With the help of GeometryUtils.merge we're able to consolidate what's usually ma
 
 [[http://files.droplr.com/files/11366522/tZcB.Screen%20shot%202010-12-02%20at%204.04.24%20AM.png|frame|alt=chunk]]
 
-Note: for the purposes of this demonstration the voxels edges have been outlined using a second material. We can increase the framerate dramatically by using only a single material.
+Note: for the purposes of this demonstration the voxel's edges have been outlined using a second material. We can increase the framerate dramatically by using only a single material.
