@@ -19,3 +19,5 @@
 
   scene.addObject world_object
 ```
+
+[[http://files.droplr.com/files/11366522/tZcB.Screen%20shot%202010-12-02%20at%204.04.24%20AM.png|frame|alt=chunk]]
