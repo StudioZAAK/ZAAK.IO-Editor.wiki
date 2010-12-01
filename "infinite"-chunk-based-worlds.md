@@ -1,4 +1,4 @@
-coffeescript
+```coffeescript
   voxel_size = 1
   world_size = 64
 
@@ -17,3 +17,4 @@ coffeescript
   world_object = new THREE.Mesh world_geometry, [new THREE.MeshBasicMaterial({color: 0x666666}), new THREE.MeshBasicMaterial({color: 0x333333, wireframe: true})]
 
   scene.addObject world_object
+```
