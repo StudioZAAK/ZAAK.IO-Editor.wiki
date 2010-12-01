@@ -1,4 +1,6 @@
-##generating a single chunk
+## a single chunk
+
+With the help of GeometryUtils.merge we're able to consolidate what's usually many thousands of distinct meshes/objects into a singe 'chunk'. Doing so reduces the number of draw calls necessary to render the geometry which can quickly become the bottleneck in this particular application.
 
 ### coffee
 
