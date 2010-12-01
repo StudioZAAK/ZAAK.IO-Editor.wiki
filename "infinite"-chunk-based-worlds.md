@@ -1,3 +1,5 @@
+##generating a single chunk
+
 ```coffeescript
   voxel_size = 1
   world_size = 64
