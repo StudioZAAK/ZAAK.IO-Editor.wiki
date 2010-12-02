@@ -78,7 +78,7 @@ Note: for the purposes of this demonstration the voxel's edges have been outline
 
 If you consume too much CPU you will be limited by your draw-rate. If you consume too much GPU and you will be limited by your fill-rate.
 
-For instance, it's entirely possible to be limited by the GPU when drawing only a single pixel to the screen; if you shader is sufficiently complex. Although, in practise, this will probably never happen with only a single pixel. Instead, this usually happens if you're drawing many overlapping objects on top of one-another; you are essentially wasting time on things that just do not need to be drawn. This is what is happening in our voxel engines at the moment (after merging geometry).
+For instance, it's entirely possible to be limited by the GPU when drawing only a single pixel to the screen; if your shader is sufficiently complex. Although, in practise, this will probably never happen with only a single pixel. Instead, this usually happens if you're drawing many overlapping objects on top of one-another; you are essentially wasting time on things that just do not need to be drawn. This is what is happening in our voxel engines at the moment (after merging geometry).
 
 Conversely, if you're attempting to draw many thousands of objects and the shaders are reasonably simple, then you will most likely be limited by the CPU. This was what was happening before we merged the geometry in our voxel engines.
 
