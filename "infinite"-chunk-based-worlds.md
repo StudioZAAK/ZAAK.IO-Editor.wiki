@@ -8,10 +8,10 @@ With the help of GeometryUtils.merge we're able to consolidate what's usually ma
   voxel_size = 1
   world_size = 64
 
-  voxel_geometry = new Cube( voxel_size, voxel_size, voxel_size )
+  voxel_geometry = new Cube voxel_size, voxel_size, voxel_size
   world_geometry = new THREE.Geometry
 
-  object = new THREE.Mesh( voxel_geometry, new THREE.MeshBasicMaterial( { color: 0xaaffaa } ) )
+  object = new THREE.Mesh voxel_geometry, new THREE.MeshBasicMaterial({color: 0xaaffaa})
 
   for a in [0...world_size]
     for b in [0...world_size]
