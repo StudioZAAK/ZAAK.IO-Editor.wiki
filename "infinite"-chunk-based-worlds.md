@@ -60,6 +60,10 @@ With the help of GeometryUtils.merge we're able to consolidate what's usually ma
   // world_object is now ready to be added to the scene
 ```
 
+> "No need to generate a new Mesh (neither a new Material) inside the loop. Mesh can be reused. Updated "infinite" chunk based worlds (markdown)"
+
+@mrdoob - thanks for the heads-up. I had a feeling it wasn't optimal. I still have my three.js L plates.
+
 [[http://files.droplr.com/files/11366522/tZcB.Screen%20shot%202010-12-02%20at%204.04.24%20AM.png|frame|alt=chunk]]
 
 Note: for the purposes of this demonstration the voxel's edges have been outlined using a second material. We can increase the framerate dramatically by using only a single material.
