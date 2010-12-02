@@ -68,11 +68,11 @@ Note: for the purposes of this demonstration the voxel's edges have been outline
 
 ## draw vs fill rates
 
-When I referred to draw-rate I'm referring to the speed that the actual JavaScript is able to pump drawing instructions out to the GPU.
+**draw-rate**: refers to the speed that the actual JavaScript is able to pump drawing instructions out to the GPU.
 
-When I referred to fill-rate I'm referring to how fast the GPU can process a single draw instruction (or rather an entire frame).
+**fill-rate** refers to how fast the GPU can process a single draw instruction (or rather an entire frame).
 
-If you consume too much CPU you will be limited by your draw-rate. Too much GPU and you will be limited by your fill-rate.
+If you consume too much CPU you will be limited by your draw-rate. If you consume too much GPU and you will be limited by your fill-rate.
 
 For instance, it's entirely possible to be limited by the GPU when drawing only a single pixel to the screen; if you shader is sufficiently complex. Although, in practise, this will probably never happen with only a single pixel. Instead, this usually happens if you're drawing many overlapping objects on top of one-another; you are essentially wasting time on things that just do not need to be drawn. This is what is happening in our voxel engines at the moment (after merging geometry).
 
@@ -80,9 +80,9 @@ Conversely, if you're attempting to draw many thousands of objects and the shade
 
 ## WebGL vs traditional realtime graphics (DirectX, C++/OpenGL)
 
-WebGL, since it's backed by Javascript, is particularly susceptible to the second type of rate limiting I have mentioned; draw-rate or limiting by the CPU. Even though WebGL forces you to buffer all assets and therefor reduce bandwidth requirements, it's still very easy to be limited by the CPU when drawing with WebGL since the CPU must jump between the Javascript and "native" components of WebGL extremely frequently -- something which is still very slow to do; even in a fast javascript engine like Chrome's V8.
+WebGL, since it's backed by Javascript, is particularly susceptible to the second type of rate limiting I have mentioned; draw-rate or limiting by the CPU. Even though WebGL forces you to buffer all assets and therefor reduce bandwidth requirements, it's still very easy to be limited by the CPU when drawing with WebGL since execution must jump between the Javascript and "native" components of WebGL extremely frequently -- something which is still very slow to do; even in a fast javascript engine like Chrome's V8.
 
-The solution, as I have proved, is to merge the "static" geometry of the scene into larger but fewer chunks; which like all geometry in WebGL are buffered onto the card when you app initializes. In WebGL it's not so much an issue of bandwidth like it is in most realtime graphics; but rather the slowdown from jumping between JS and native components by performing drawing operations.
+The solution, as we have proved, is to merge the "static" geometry of the scene into larger but fewer chunks; which like all geometry in WebGL are buffered onto the card when you app initializes. In WebGL it's not so much an issue of bandwidth like it is in most realtime graphics; but rather the slowdown from jumping between JS and native components by performing drawing operations.
 
 The size of the geometry involved becomes unimportant since you are forced to buffer the geometry. "Rendering one large object becomes much faster than a bunch of individual objects" because it's the large amount of draw calls you make to the card which becomes the bottleneck.
 
@@ -90,13 +90,13 @@ You are indeed correct in saying that more vertices/geometry requires more up fr
 
 ## increasing performance
 
-As for solving the problem that does happen, or trying to increase the fill-rate, you can do one of two things; simplify the shaders or improve you culling. I won't talk about the first since we're already trying using relatively simple shaders but let me give you my opinion/finding about the latter.
+As for solving the problem that does happen, or trying to increase the fill-rate, you can do one of two things; simplify the shaders or improve you culling. I won't talk about the first since we're already trying using relatively simple shaders but let me give you my opinion/findings about the latter.
 
 ## backface culling
 
 > Can there only be culling on complete objects? Not on parts, e.g. faces? I mean, when playing with cubes, one would only ever need to render 3 faces of any cube.
 
-Indeed the "backfaces" can be culled but this is easily done / handled automatically by most mature 3D APIs including WebGL -- it's called backface culling and is used like so
+Indeed the "backfaces" can be culled but this is handled for you by most mature 3D APIs including WebGL -- it's called backface culling and is utilised like so
 
 ## backface culling in three.js -- three.js/src/renderers/WebGLRenderer.js
 
