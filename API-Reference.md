@@ -341,7 +341,7 @@
 
 ### THREE.Vector4
 
-* **Parameters**
+* **Properties**
 
   * x
   * y
@@ -579,14 +579,14 @@
 
 ### Uniforms
 
-* **Parameters**
+* **Properties**
 
   * clone
   * merge
 
 ### THREE.RenderTarget
 
-* **Parameters**
+* **Properties**
 
   * width
   * height
@@ -638,3 +638,118 @@
 ### THREE.RGBAFormat
 ### THREE.LuminanceFormat
 ### THREE.LuminanceAlphaFormat
+
+### THREE.Bone
+(extends THREE.Object3D)
+
+* **Properties**
+
+  * skin
+  * skinMatrix
+  * hasNoneBoneChildren
+
+* **Methods**
+
+  * update
+  * addChild
+
+### THREE.Line
+(extends THREE.Object3D)
+
+* **Properties**
+
+  * geometry
+  * materials
+  * type
+
+### THREE.LineStrip
+### THREE.Pieces
+
+### THREE.LOD
+(extends THREE.Object3D)
+
+* **Properties**
+
+  * LODs
+
+* **Methods**
+
+  * add
+  * update
+
+### THREE.Mesh
+(extends THREE.Object3D)
+
+* **Properties**
+
+  * geometry
+  * materials
+  * filpSided
+  * doubleSided
+  * overdraw
+
+### THREE.Particle
+(extends THREE.Object3D)
+
+* **Properties**
+
+  * materials
+  * matrixAutoUpdate
+
+### THREE.ParticleSystem
+(extends THREE.Object3D)
+
+* **Properties**
+
+  * geometry
+  * materials
+  * sortParticles
+
+### THREE.Ribbon
+(extends THREE.Object3D)
+
+* **Properties**
+
+  * geometry
+  * materials
+  * flipSided
+  * doubleSided
+
+### THREE.SkinnedMesh
+(extends THREE.Object3D, THREE.Mesh)
+
+* **Properties**
+
+  * identityMatrix
+  * bones
+  * bonesMatrices
+
+* **Methods**
+
+  * update
+  * addBone
+  * pose
+
+### THREE.Sound
+(extends THREE.Object3D)
+
+* **Properties**
+
+  * isLoaded
+  * isAddedToDOM
+  * isPlaying
+  * duration
+  * radius
+  * volume
+  * domElement
+  * sources
+
+* **Methods**
+
+  * onLoad
+  * addToDOM
+  * play
+  * pause
+  * stop
+  * calculateVolumeAndPan
+  * update
