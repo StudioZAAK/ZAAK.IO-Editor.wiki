@@ -398,3 +398,243 @@
 
   * position
   * intensity
+
+### THREE.Material
+
+### THREE.FlatShadding
+### THREE.SmoothShading
+
+### THREE.NormalBlending
+### THREE.AdditiveBlending
+### THREE.SubtractiveBlending
+### THREE.BillboardBlending
+### THREE.ReverseSubtractiveBlending
+
+### THREE.LineBasicMaterial
+
+* **Properties**
+
+  * id
+  * color
+  * opacity
+  * blending
+  * depth_test
+  * linewidth
+  * linecap
+  * linejoin
+  * vertex_colors
+
+### THREE.MeshBasicMaterial
+
+* **Properties**
+
+  * id
+  * color
+  * opacity
+  * map
+  * light_map
+  * env_map
+  * combine
+  * reflectivity
+  * refraction_ration
+  * fog
+  * shading
+  * blending
+  * depth_test
+  * wireframe
+  * wireframe_linewidth
+  * wireframe_linecap
+  * wireframe_linejoin
+  * vertex_colors
+  * skinning
+
+### THREE.MeshDepthMaterial
+
+* **Properties**
+
+  * id
+  * opacity
+  * shading
+  * blending
+  * depth_test
+  * wireframe
+  * wireframe_linewidth
+
+### THREE.MeshFaceMaterial
+
+### THREE.MeshLambertMaterial
+
+* **Properties**
+
+  * id
+  * color
+  * opacity
+  * map
+  * light_map
+  * env_map
+  * combine
+  * reflectivity
+  * refraction_ration
+  * fog
+  * shading
+  * blending
+  * depth_test
+  * wireframe
+  * wireframe_linewidth
+  * wireframe_linecap
+  * wireframe_linejoin
+  * vertex_colors
+  * skinning
+
+### THREE.MeshNormalMaterial
+
+* **Properties**
+
+  * id
+  * opacity
+  * shading
+  * blending
+  * depth_test
+  * wireframe
+  * wireframe_linewidth
+
+### THREE.MeshPhongMaterial
+
+* **Properties**
+
+  * id
+  * color
+  * ambient
+  * specular
+  * shininess
+  * opacity
+  * map
+  * light_map
+  * env_map
+  * combine
+  * reflectivity
+  * refraction_ratio
+  * fog
+  * shading
+  * blending
+  * depth_test
+  * skinning
+
+### THREE.MeshShaderMaterial
+
+* **Properties**
+
+  * id
+  * fragment_shader
+  * vertex_shader
+  * uniforms
+  * opacity
+  * shading
+  * blending
+  * depth_test
+  * wireframe
+  * wireframe_linewidth
+  * wireframe_linecap
+  * wireframe_linejoin
+  * vertex_colors
+  * skinning
+
+### THREE.ParticleBasicMaterial
+
+* **Properties**
+
+  * id
+  * color
+  * opacity
+  * map
+  * size
+  * blending
+  * depth_test
+  * offset
+  * vertex_colors
+
+### THREE.ParticleCircleMaterial
+
+* **Properties**
+
+  * id
+  * color
+  * opacity
+  * blending
+
+### THREE.ParticleDOMMaterial
+
+* **Properties**
+
+  * id
+  * domElement
+
+### THREE.CubeReflectionMapping
+### THREE.CubeRefractionMapping
+### THREE.LatitudeReflectionMapping
+### THREE.LatitudeRefractionMapping
+### THREE.SphericalReflectionMapping
+### THREE.SphericalRefractionMapping
+### THREE.UVMapping
+
+### Uniforms
+
+* **Parameters**
+
+  * clone
+  * merge
+
+### THREE.RenderTarget
+
+* **Parameters**
+
+  * width
+  * height
+  * wrap_s
+  * wrap_t
+  * mag_filter
+  * min_filter
+  * format
+  * type
+
+### THREE.Texture
+
+* **Properties**
+
+  * image
+  * mapping
+  * wrap_s
+  * wrap_t
+  * mag_filter
+  * min_filter
+  * needsUpdate
+
+* **Methods**
+
+  * clone
+
+### THREE.MultiplyOperation
+### THREE.MixOperation
+
+### THREE.RepeatWrapping
+### THREE.ClampToEdgeWrapping
+### THREE.MirroredRepeatWrapping
+
+### THREE.NearestFilter
+### THREE.NearestMipMapNearestFilter
+### THREE.NearestMipMapLineaFilter
+### THREE.LinearFilter
+### THREE.LinearMipMapNearestFilter
+### THREE.LinearMipMapLinearFilter
+
+### THREE.ByteType
+### THREE.UnsignedByteType
+### THREE.ShortType
+### THREE.UnsignedShortType
+### THREE.FloatType
+
+### THREE.AlphaFormat
+### THREE.RGBFormat
+### THREE.RGBAFormat
+### THREE.LuminanceFormat
+### THREE.LuminanceAlphaFormat
