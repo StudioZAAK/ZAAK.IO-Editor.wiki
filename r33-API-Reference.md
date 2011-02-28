@@ -1,17 +1,17 @@
 ### THREE.Animation
 
-* **Methods**
+* __Methods__
 
-  * play
-  * pause
-  * stop
-  * update
-  * updateObject
-  * getNextKeyWith
+  * play `( loop <Boolean> )`
+  * pause `()`
+  * stop `()`
+  * update `( time <Float> )`
+  * updateObject `( h, currentTime, unloopedCurrentTime )`
+  * getNextKeyWith `( type, h, key )`
 
 ### THREE.AnimationHandler
 
-* **Methods**
+* __Methods__
 
   * update
   * add
@@ -21,8 +21,25 @@
 ### THREE.Camera
 (extends THREE.Object3D)
 
-* **Methods**
+* __Properties__
 
+  * fov `<Float>`
+  * aspect `<Float>`
+  * near `<Float>`
+  * far `<Float>`
+  * screenCenterX `<Float>`
+  * screenCenterY `<Float>`
+  * target `<THREE.Vector3>`
+  * useTarget `<Boolean>`
+  * up `<THREE.Vector3>`
+  * inverseMatrix `<THREE.Matrix4>`
+  * projectionMatrix `<THREE.Matrix4>`
+
+* __Methods__
+
+  * translateX
+  * translateY
+  * translateZ
   * updateProjectionMatrix
   * update
   * frustumContains
@@ -32,7 +49,7 @@
 
 ### THREE.Color
 
-* **Properties**
+* __Properties__
 
   * hex
   * r
@@ -40,7 +57,7 @@
   * b
   * autoUpdate
 
-* **Methods**
+* __Methods__
 
   * setRGB
   * setHSV
@@ -52,7 +69,7 @@
 
 ### THREE.Face3
 
-* **Properties**
+* __Properties__
 
   * a
   * b
@@ -64,7 +81,7 @@
 
 ### THREE.Face4
 
-* **Properties**
+* __Properties__
 
   * a
   * b
@@ -77,7 +94,7 @@
 
 ### THREE.Geometry
 
-* **Properties**
+* __Properties__
 
   * id
   * vertices
@@ -92,7 +109,7 @@
   * geometryChunks
   * hasTangents
 
-* **Methods**
+* __Methods__
 
   * computeCentroids
   * computeFaceNormals
@@ -104,18 +121,18 @@
 
 ### THREE.Matrix3
 
-* **Properties**
+* __Properties__
 
   * m
 
-* **Methods**
+* __Methods__
 
   * transpose
   * transposeIntoArray
 
 ### THREE.Matrix4
 
-* **Properties**
+* __Properties__
 
   * n11
   * n12
@@ -136,7 +153,7 @@
   * flat
   * m33
 
-* **Methods**
+* __Methods__
 
   * set
   * identity
@@ -167,7 +184,7 @@
   * setRotationFromQuaternion
   * scale
 
-* **Static**
+* __Static__
 
   * translationMatrix
   * scaleMatrix
@@ -183,7 +200,7 @@
 
 ### THREE.Object3D
 
-* **Properties**
+* __Properties__
 
   * id
   * parent
@@ -204,7 +221,7 @@
   * boundRadiusScale
   * visible
 
-* **Methods**
+* __Methods__
 
   * addChild
   * removeChild
@@ -213,14 +230,14 @@
 
 ### THREE.Quaternion
 
-* **Properties**
+* __Properties__
 
   * x
   * y
   * z
   * w
 
-* **Methods**
+* __Methods__
 
   * set
   * setFromEuler
@@ -231,25 +248,25 @@
   * multiplySelf
   * multiplyVector3
 
-* **Static**
+* __Static__
 
   * slerp
 
 ### THREE.Ray
 
-* **Properties**
+* __Properties__
 
   * origin
   * direction
 
-* **Methods**
+* __Methods__
 
   * intersectScene
   * intersectObject
 
 ### THREE.Rectangle
 
-* **Methods**
+* __Methods__
 
   * resize
   * getX
@@ -272,24 +289,24 @@
 
 ### THREE.UV
 
-* **Properties**
+* __Properties__
 
   * u
   * v
 
-* **Methods**
+* __Methods__
 
   * set
   * copy
 
 ### THREE.Vector2
 
-* **Properties**
+* __Properties__
 
   * x
   * y
 
-* **Methods**
+* __Methods__
 
   * set
   * copy
@@ -306,13 +323,13 @@
 
 ### THREE.Vector3
 
-* **Properties**
+* __Properties__
 
   * x
   * y
   * z
 
-* **Methods**
+* __Methods__
 
   * set
   * copy
@@ -341,14 +358,14 @@
 
 ### THREE.Vector4
 
-* **Properties**
+* __Properties__
 
   * x
   * y
   * z
   * w
 
-* **Methods**
+* __Methods__
 
   * set
   * copy
@@ -363,7 +380,7 @@
 
 ### THREE.Vertex
 
-* **Properties**
+* __Properties__
 
   * position
   * positionWorld
@@ -376,7 +393,7 @@
 ### THREE.Light
 (extends THREE.Object3D)
 
-* **Properties**
+* __Properties__
 
   * color
 
@@ -386,7 +403,7 @@
 ### THREE.DirectionalLight
 (extends THREE.Object3D, THREE.Light)
 
-* **Properties**
+* __Properties__
 
   * position
   * intensity
@@ -394,7 +411,7 @@
 ### THREE.PointLight
 (extends THREE.Object3D, THREE.Light)
 
-* **Properties**
+* __Properties__
 
   * position
   * intensity
@@ -412,7 +429,7 @@
 
 ### THREE.LineBasicMaterial
 
-* **Properties**
+* __Properties__
 
   * id
   * color
@@ -426,7 +443,7 @@
 
 ### THREE.MeshBasicMaterial
 
-* **Properties**
+* __Properties__
 
   * id
   * color
@@ -450,7 +467,7 @@
 
 ### THREE.MeshDepthMaterial
 
-* **Properties**
+* __Properties__
 
   * id
   * opacity
@@ -464,7 +481,7 @@
 
 ### THREE.MeshLambertMaterial
 
-* **Properties**
+* __Properties__
 
   * id
   * color
@@ -488,7 +505,7 @@
 
 ### THREE.MeshNormalMaterial
 
-* **Properties**
+* __Properties__
 
   * id
   * opacity
@@ -500,7 +517,7 @@
 
 ### THREE.MeshPhongMaterial
 
-* **Properties**
+* __Properties__
 
   * id
   * color
@@ -522,7 +539,7 @@
 
 ### THREE.MeshShaderMaterial
 
-* **Properties**
+* __Properties__
 
   * id
   * fragment_shader
@@ -541,7 +558,7 @@
 
 ### THREE.ParticleBasicMaterial
 
-* **Properties**
+* __Properties__
 
   * id
   * color
@@ -555,7 +572,7 @@
 
 ### THREE.ParticleCircleMaterial
 
-* **Properties**
+* __Properties__
 
   * id
   * color
@@ -564,7 +581,7 @@
 
 ### THREE.ParticleDOMMaterial
 
-* **Properties**
+* __Properties__
 
   * id
   * domElement
@@ -579,14 +596,14 @@
 
 ### Uniforms
 
-* **Properties**
+* __Properties__
 
   * clone
   * merge
 
 ### THREE.RenderTarget
 
-* **Properties**
+* __Properties__
 
   * width
   * height
@@ -599,7 +616,7 @@
 
 ### THREE.Texture
 
-* **Properties**
+* __Properties__
 
   * image
   * mapping
@@ -609,7 +626,7 @@
   * min_filter
   * needsUpdate
 
-* **Methods**
+* __Methods__
 
   * clone
 
@@ -642,13 +659,13 @@
 ### THREE.Bone
 (extends THREE.Object3D)
 
-* **Properties**
+* __Properties__
 
   * skin
   * skinMatrix
   * hasNoneBoneChildren
 
-* **Methods**
+* __Methods__
 
   * update
   * addChild
@@ -656,7 +673,7 @@
 ### THREE.Line
 (extends THREE.Object3D)
 
-* **Properties**
+* __Properties__
 
   * geometry
   * materials
@@ -668,11 +685,11 @@
 ### THREE.LOD
 (extends THREE.Object3D)
 
-* **Properties**
+* __Properties__
 
   * LODs
 
-* **Methods**
+* __Methods__
 
   * add
   * update
@@ -680,7 +697,7 @@
 ### THREE.Mesh
 (extends THREE.Object3D)
 
-* **Properties**
+* __Properties__
 
   * geometry
   * materials
@@ -691,7 +708,7 @@
 ### THREE.Particle
 (extends THREE.Object3D)
 
-* **Properties**
+* __Properties__
 
   * materials
   * matrixAutoUpdate
@@ -699,7 +716,7 @@
 ### THREE.ParticleSystem
 (extends THREE.Object3D)
 
-* **Properties**
+* __Properties__
 
   * geometry
   * materials
@@ -708,7 +725,7 @@
 ### THREE.Ribbon
 (extends THREE.Object3D)
 
-* **Properties**
+* __Properties__
 
   * geometry
   * materials
@@ -718,13 +735,13 @@
 ### THREE.SkinnedMesh
 (extends THREE.Object3D, THREE.Mesh)
 
-* **Properties**
+* __Properties__
 
   * identityMatrix
   * bones
   * bonesMatrices
 
-* **Methods**
+* __Methods__
 
   * update
   * addBone
@@ -733,7 +750,7 @@
 ### THREE.Sound
 (extends THREE.Object3D)
 
-* **Properties**
+* __Properties__
 
   * isLoaded
   * isAddedToDOM
@@ -744,7 +761,7 @@
   * domElement
   * sources
 
-* **Methods**
+* __Methods__
 
   * onLoad
   * addToDOM
@@ -757,7 +774,7 @@
 ### THREE.Scene
 (extends THREE.Object3D)
 
-* **Properties**
+* __Properties__
 
   * objects
   * lights
@@ -765,7 +782,7 @@
   * fog
   * matrixAutoUpdate
 
-* **Methods**
+* __Methods__
 
   * addChild
   * addChildRecurse
@@ -778,7 +795,7 @@
 
 ### THREE.Fog
 
-* **Properties**
+* __Properties__
 
   * color
   * near
@@ -786,14 +803,14 @@
 
 ### THREE.FogExp2
 
-* **Properties**
+* __Properties__
 
   * color
   * density
 
 ### THREE.Projector
 
-* **Methods**
+* __Methods__
 
   * projectObjects
   * projectScene
@@ -801,14 +818,14 @@
 
 ### THREE.CanvasRenderer
 
-* **Properties**
+* __Properties__
 
   * domElement
   * autoClear
   * sortObjects
   * sortElements
 
-* **Methods**
+* __Methods__
 
   * setSize
   * setClearColor
@@ -818,38 +835,38 @@
 
 ### THREE.DOMRenderer
 
-* **Properties**
+* __Properties__
 
   * domElement
 
-* **Methods**
+* __Methods__
 
   * setSize
   * render
 
 ### THREE.SoundRenderer
 
-* **Properties**
+* __Properties__
 
   * volume
   * domElement
   * cameraPosition
   * soundPosition
 
-* **Methods**
+* __Methods__
 
   * render
 
 ### THREE.SVGRenderer
 
-* **Properties**
+* __Properties__
 
   * domElement
   * autoClear
   * sortObjects
   * sortElements
 
-* **Methods**
+* __Methods__
 
   * setQuality
   * setSize
@@ -858,7 +875,7 @@
 
 ### THREE.WebGLRenderer
 
-* **Properties**
+* __Properties__
 
   * domElement
   * autoClear
@@ -866,7 +883,7 @@
   * context
   * lights
 
-* **Methods**
+* __Methods__
 
   * setSize
   * setClearColorHex
