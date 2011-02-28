@@ -209,3 +209,154 @@
   * removeChild
   * updateMatrix
   * update
+
+### THREE.Quaternion
+
+* **Properties**
+
+  * x
+  * y
+  * z
+  * w
+
+* **Methods**
+
+  * set
+  * setFromEuler
+  * calculateW
+  * inverse
+  * length
+  * normalize
+  * multiplySelf
+  * multiplyVector3
+
+* **Static**
+
+  * slerp
+
+### THREE.Ray
+
+* **Properties**
+
+  * origin
+  * direction
+
+* **Methods**
+
+  * intersectScene
+  * intersectObject
+
+### THREE.Rectangle
+
+* **Methods**
+
+  * resize
+  * getX
+  * getY
+  * getWidth
+  * getHeight
+  * getLeft
+  * getTop
+  * getRight
+  * getBottom
+  * set
+  * addPoint
+  * add3Points
+  * addRectangle
+  * inflate
+  * minSelf
+  * intersects
+  * empty
+  * isEmpty
+
+### THREE.UV
+
+* **Properties**
+
+  * u
+  * v
+
+* **Methods**
+
+  * set
+  * copy
+
+### THREE.Vector2
+
+* **Properties**
+
+  * x
+  * y
+
+* **Methods**
+
+  * set
+  * copy
+  * addSelf
+  * add
+  * subSelf
+  * sub
+  * multiplyScalar
+  * negate
+  * unit
+  * length
+  * lengthSq
+  * clone
+
+### THREE.Vector3
+
+* **Properties**
+
+  * x
+  * y
+  * z
+
+* **Methods**
+
+  * set
+  * copy
+  * add
+  * addSelf
+  * addScalar
+  * sub
+  * subSelf
+  * cross
+  * crossSelf
+  * multiply
+  * multiplySelf
+  * multiplyScalar
+  * divideSelf
+  * divideScalar
+  * negate
+  * distanceTo
+  * distanceToSquared
+  * length
+  * lengthSq
+  * lengthManhattan
+  * normalize
+  * setLength
+  * isZero
+  * clone
+
+### THREE.Vector4
+
+* **Parameters**
+
+  * x
+  * y
+  * z
+  * w
+
+* **Methods**
+
+  * set
+  * copy
+  * add
+  * addSelf
+  * sub
+  * subSelf
+  * multiplyScalar
+  * divideScalar
+  * lerpSelf
+  * clone
+
