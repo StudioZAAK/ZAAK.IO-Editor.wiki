@@ -753,3 +753,40 @@
   * stop
   * calculateVolumeAndPan
   * update
+
+### THREE.Scene
+(extends THREE.Object3D)
+
+* **Properties**
+
+  * objects
+  * lights
+  * sounds
+  * fog
+  * matrixAutoUpdate
+
+* **Methods**
+
+  * addChild
+  * addChildRecurse
+  * removeChild
+  * removeChildRecurse
+  * addObject
+  * removeObject
+  * addLight
+  * removeLight
+
+### THREE.Fog
+
+* **Properties**
+
+  * color
+  * near
+  * far
+
+### THREE.FogExp2
+
+* **Properties**
+
+  * color
+  * density
