@@ -790,3 +790,91 @@
 
   * color
   * density
+
+### THREE.Projector
+
+* **Methods**
+
+  * projectObjects
+  * projectScene
+  * unprojectVector
+
+### THREE.CanvasRenderer
+
+* **Properties**
+
+  * domElement
+  * autoClear
+  * sortObjects
+  * sortElements
+
+* **Methods**
+
+  * setSize
+  * setClearColor
+  * setClearColorHex
+  * clear
+  * render
+
+### THREE.DOMRenderer
+
+* **Properties**
+
+  * domElement
+
+* **Methods**
+
+  * setSize
+  * render
+
+### THREE.SoundRenderer
+
+* **Properties**
+
+  * volume
+  * domElement
+  * cameraPosition
+  * soundPosition
+
+* **Methods**
+
+  * render
+
+### THREE.SVGRenderer
+
+* **Properties**
+
+  * domElement
+  * autoClear
+  * sortObjects
+  * sortElements
+
+* **Methods**
+
+  * setQuality
+  * setSize
+  * clear
+  * render
+
+### THREE.WebGLRenderer
+
+* **Properties**
+
+  * domElement
+  * autoClear
+  * sortObjects
+  * context
+  * lights
+
+* **Methods**
+
+  * setSize
+  * setClearColorHex
+  * setClearColor
+  * clear
+  * initMaterial
+  * render
+  * initWebGLObjects
+  * removeObject
+  * setFaceCulling
+  * supportsVertexTextures
