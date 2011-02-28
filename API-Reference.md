@@ -19,6 +19,7 @@
   * initData
 
 ### THREE.Camera
+(extends THREE.Object3D)
 
 * **Methods**
 
@@ -27,7 +28,7 @@
   * frustumContains
 
 ### THREE.QuakeCamera
-(extends THREE.Camera)
+(extends THREE.Object3D, THREE.Camera)
 
 ### THREE.Color
 
@@ -360,3 +361,40 @@
   * lerpSelf
   * clone
 
+### THREE.Vertex
+
+* **Properties**
+
+  * position
+  * positionWorld
+  * positionScreen
+  * normal
+  * normalWorld
+  * normalScreen
+  * tangent
+
+### THREE.Light
+(extends THREE.Object3D)
+
+* **Properties**
+
+  * color
+
+### THREE.AmbientLight
+(extends THREE.Object3D, THREE.Light)
+
+### THREE.DirectionalLight
+(extends THREE.Object3D, THREE.Light)
+
+* **Properties**
+
+  * position
+  * intensity
+
+### THREE.PointLight
+(extends THREE.Object3D, THREE.Light)
+
+* **Properties**
+
+  * position
+  * intensity
