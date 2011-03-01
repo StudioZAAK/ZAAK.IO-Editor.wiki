@@ -435,11 +435,11 @@
   * color
   * opacity
   * blending
-  * depth_test
+  * depthTest
   * linewidth
   * linecap
   * linejoin
-  * vertex_colors
+  * vertexColors
 
 ### THREE.MeshBasicMaterial
 
@@ -449,20 +449,20 @@
   * color
   * opacity
   * map
-  * light_map
-  * env_map
+  * lightMap
+  * envMap
   * combine
   * reflectivity
-  * refraction_ration
+  * refractionRatio
   * fog
   * shading
   * blending
-  * depth_test
+  * depthTest
   * wireframe
-  * wireframe_linewidth
-  * wireframe_linecap
-  * wireframe_linejoin
-  * vertex_colors
+  * wireframeLinewidth
+  * wireframeLinecap
+  * wireframeLinejoin
+  * vertexColors
   * skinning
 
 ### THREE.MeshDepthMaterial
@@ -473,9 +473,9 @@
   * opacity
   * shading
   * blending
-  * depth_test
+  * depthTest
   * wireframe
-  * wireframe_linewidth
+  * wireframeLinewidth
 
 ### THREE.MeshFaceMaterial
 
@@ -487,20 +487,20 @@
   * color
   * opacity
   * map
-  * light_map
-  * env_map
+  * lightMap
+  * envMap
   * combine
   * reflectivity
-  * refraction_ration
+  * refractionRatio
   * fog
   * shading
   * blending
-  * depth_test
+  * depthTest
   * wireframe
-  * wireframe_linewidth
-  * wireframe_linecap
-  * wireframe_linejoin
-  * vertex_colors
+  * wireframeLinewidth
+  * wireframeLinecap
+  * wireframeLinejoin
+  * vertexColors
   * skinning
 
 ### THREE.MeshNormalMaterial
@@ -511,9 +511,9 @@
   * opacity
   * shading
   * blending
-  * depth_test
+  * depthTest
   * wireframe
-  * wireframe_linewidth
+  * wireframeLinewidth
 
 ### THREE.MeshPhongMaterial
 
@@ -526,15 +526,15 @@
   * shininess
   * opacity
   * map
-  * light_map
-  * env_map
+  * lightMap
+  * envMap
   * combine
   * reflectivity
-  * refraction_ratio
+  * refractionRatio
   * fog
   * shading
   * blending
-  * depth_test
+  * depthTest
   * skinning
 
 ### THREE.MeshShaderMaterial
@@ -542,18 +542,18 @@
 * __Properties__
 
   * id
-  * fragment_shader
-  * vertex_shader
+  * fragmentShader
+  * vertexShader
   * uniforms
   * opacity
   * shading
   * blending
-  * depth_test
+  * depthTest
   * wireframe
-  * wireframe_linewidth
-  * wireframe_linecap
-  * wireframe_linejoin
-  * vertex_colors
+  * wireframeLinewidth
+  * wireframeLinecap
+  * wireframeLinejoin
+  * vertexColors
   * skinning
 
 ### THREE.ParticleBasicMaterial
@@ -566,9 +566,9 @@
   * map
   * size
   * blending
-  * depth_test
+  * depthTest
   * offset
-  * vertex_colors
+  * vertexColors
 
 ### THREE.ParticleCircleMaterial
 
@@ -607,10 +607,10 @@
 
   * width
   * height
-  * wrap_s
-  * wrap_t
-  * mag_filter
-  * min_filter
+  * wrapS
+  * wrapT
+  * magFilter
+  * minFilter
   * format
   * type
 
@@ -620,10 +620,10 @@
 
   * image
   * mapping
-  * wrap_s
-  * wrap_t
-  * mag_filter
-  * min_filter
+  * wrapS
+  * wrapT
+  * magFilter
+  * minFilter
   * needsUpdate
 
 * __Methods__
