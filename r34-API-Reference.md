@@ -117,7 +117,6 @@
   * computeTanges
   * computeBoundingBox
   * computeBoundingSphere
-  * sortFacesByMaterial
 
 ### THREE.Matrix3
 
@@ -892,6 +891,5 @@
   * initMaterial
   * render
   * initWebGLObjects
-  * removeObject
   * setFaceCulling
   * supportsVertexTextures
