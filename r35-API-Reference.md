@@ -48,9 +48,25 @@ Albeit the API is getting more and more stable there are some parts that will st
   * update `( parentMatrixWorld <THREE.Matrix4>, forceUpdate <Boolean>, camera <THREE.Camera> )`
 
 ## <a name="THREE.QuakeCamera" href="#THREE.QuakeCamera">#</a> THREE.QuakeCamera
-(extends THREE.Object3D, THREE.Camera)
+(extends <a href="#THREE.Object3D">THREE.Object3D</a>, extends <a href="#THREE.Camera">THREE.Camera</a>)
 
 TODO: We need to find a better name for this one.
+
+* __Constructor__
+
+  * `( parameters <JSON> )`
+
+* __Properties__
+
+  * movementSpeed `<Number>`
+  * lookSpeed `<Number>`
+  * noFly `<Boolean>`
+  * lookVertical `<Boolean>`
+  * autoForward `<Boolean>`
+  * heightSpeed: `<Boolean>`
+  * heightCoef: `<Number>`
+  * heightMin: `<Number>`
+  * heightMax: `<Number>`
 
 ## <a name="THREE.Color" href="#THREE.Color">#</a> THREE.Color
 
