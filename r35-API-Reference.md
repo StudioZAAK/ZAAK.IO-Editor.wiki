@@ -67,6 +67,7 @@ TODO: We need to find a better name for this one.
   * heightCoef: `<Number>`
   * heightMin: `<Number>`
   * heightMax: `<Number>`
+  * domElement `<HTMLElement>`
 
 ## <a name="THREE.Color" href="#THREE.Color">#</a> THREE.Color
 
@@ -912,24 +913,29 @@ TODO: We need to find a better name for this one.
 
 ## <a name="THREE.WebGLRenderer" href="#THREE.WebGLRenderer">#</a> THREE.WebGLRenderer
 
+* __Constructor__
+
+  * `( parameters <JSON> )`
+
 * __Properties__
 
-  * domElement
-  * autoClear
-  * sortObjects
-  * context
-  * lights
+  * domElement `<HTMLElement>`
+  * autoClear `<Boolean>`
+  * sortObjects `<Boolean>`
+  * context `<WebGLContext>`
 
 * __Methods__
 
-  * setSize
-  * setViewport
-  * setScissor
-  * setClearColorHex
-  * setClearColor
   * clear
-  * initMaterial
-  * render
-  * initWebGLObjects
-  * setFaceCulling
+  * render `( scene <THREE.Scene>, camera <THREE.Camera>, renderTarget <THREE.RenderTarget>, forceClear <Boolean> )`
+  * setSize `( width <Number>, height <Number> )`
+  * setScissor `( x <Number>, y <Number>, width <Number>, height <Number> )`
+  * setViewport `( x <Number>, y <Number>, width <Number>, height <Number> )`
+  * setClearColorHex `( hexColor <Number>, opacity <Number> )`
+  * setClearColor `( color <THREE.Color>, opacity <Number> )`
+  * setFaceCulling `( cullFace [ "front" / "back" ], frontFace [ "cw" / "ccw" ] )`
+  * initMaterial `( material <THREE.Material>, lights <Array>, fog <THREE.Fog> )`
+  * initWebGLObjects `( scene <THREE.Scene> )`
+  * enableScissorTest `( enable <Boolean> )`
+  * enableDepthBufferWrite `( enable <Boolean> )`
   * supportsVertexTextures
