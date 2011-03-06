@@ -27,22 +27,15 @@
   * aspect `<Float>`
   * near `<Float>`
   * far `<Float>`
-  * screenCenterX `<Float>`
-  * screenCenterY `<Float>`
   * target `<THREE.Vector3>`
   * useTarget `<Boolean>`
-  * up `<THREE.Vector3>`
   * inverseMatrix `<THREE.Matrix4>`
   * projectionMatrix `<THREE.Matrix4>`
 
 * __Methods__
 
-  * translateX
-  * translateY
-  * translateZ
   * updateProjectionMatrix
   * update
-  * frustumContains
 
 ### THREE.QuakeCamera
 (extends THREE.Object3D, THREE.Camera)
@@ -201,24 +194,23 @@
 
 * __Properties__
 
-  * id
-  * parent
-  * children
-  * position
-  * positionScreen
-  * rotation
-  * scale
+  * parent `<THREE.Object3D>`
+  * children `<THREE.Object3D>`
+  * position `<THREE.Vector3>`
+  * rotation `<THREE.Vector3>`
+  * scale `<THREE.Vector3>`
+  * up `<THREE.Vector3>`
   * matrix
   * matrixWorld
   * matrixRotation
   * matrixRotationWorld
   * matrixNeedsUpdate
-  * matrixAutoUpdate
+  * matrixWorldAutoUpdate
   * quaternion
   * useQuaternion
   * boundRadius
   * boundRadiusScale
-  * visible
+  * visible `<Boolean>`
 
 * __Methods__
 
