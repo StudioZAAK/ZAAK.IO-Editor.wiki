@@ -8,16 +8,16 @@ Albeit the API is getting more and more stable there are some parts that will st
 
 * __Methods__
 
-  * play `( loop <Boolean>, startTimeMS <Float> )`
+  * play `( loop <Boolean>, startTimeMS <Number> )`
   * pause `()`
   * stop `()`
-  * update `( deltaTimeMS <Float> )`
+  * update `( deltaTimeMS <Number> )`
 
 ## <a name="THREE.AnimationHandler" href="#THREE.AnimationHandler">#</a> THREE.AnimationHandler
 
 * __Methods__
 
-  * update `( deltaTimeMS <Float> )`
+  * update `( deltaTimeMS <Number> )`
   * addToUpdate `( animation )`
   * removeFromUpdate `( animation )`
   * add `( data )`
@@ -27,174 +27,199 @@ Albeit the API is getting more and more stable there are some parts that will st
 ## <a name="THREE.Camera" href="#THREE.Camera">#</a> THREE.Camera
 (extends <a href="#THREE.Object3D">THREE.Object3D</a>)
 
+* __Constructor__
+
+  * `( fov <Number>, aspect <Number>, near <Number>, far <Number>, target <THREE.Object3D> )`
+
 * __Properties__
 
-  * fov `<Float>`
-  * aspect `<Float>`
-  * near `<Float>`
-  * far `<Float>`
+  * fov `<Number>`
+  * aspect `<Number>`
+  * near `<Number>`
+  * far `<Number>`
   * target `<THREE.Vector3>`
   * useTarget `<Boolean>`
-  * inverseMatrix `<THREE.Matrix4>`
+  * matrixWorldInverse `<THREE.Matrix4>`
   * projectionMatrix `<THREE.Matrix4>`
 
 * __Methods__
 
-  * updateProjectionMatrix
-  * update
+  * updateProjectionMatrix `()`
+  * update `( parentMatrixWorld <THREE.Matrix4>, forceUpdate <Boolean>, camera <THREE.Camera> )`
 
 ## <a name="THREE.QuakeCamera" href="#THREE.QuakeCamera">#</a> THREE.QuakeCamera
 (extends THREE.Object3D, THREE.Camera)
 
+TODO: We need to find a better name for this one.
+
 ## <a name="THREE.Color" href="#THREE.Color">#</a> THREE.Color
+
+* __Constructor__
+
+  * `( hex <Number> )`
 
 * __Properties__
 
-  * hex
-  * r
-  * g
-  * b
-  * autoUpdate
+  * hex `<Number>`
+  * r `<Number>`
+  * g `<Number>`
+  * b `<Number>`
+  * autoUpdate `<Boolean>`
 
 * __Methods__
 
-  * setRGB
-  * setHSV
-  * setHex
-  * updateHex
-  * updateRGB
-  * updateStyleString
-  * clone
+  * setRGB `( r <Number>, g <Number>, b <Number> )`
+  * setHSV `( h <Number>, s <Number>, v <Number> )`
+  * setHex `( hex <Number> )`
+  * updateHex `()`
+  * updateRGB `()`
+  * updateStyleString `()`
+  * clone `()`
 
 ## <a name="THREE.Face3" href="#THREE.Face3">#</a> THREE.Face3
 
+* __Constructor__
+
+  * `( a <Number>, b <Number>, c <Number>, normal <THREE.Vector3>, materials <Array> )`
+
 * __Properties__
 
-  * a
-  * b
-  * c
-  * centroid
-  * normal
-  * vertexNormals
-  * materials
+  * a `<Number>`
+  * b `<Number>`
+  * c `<Number>`
+  * centroid `<THREE.Vector3>`
+  * normal `<THREE.Vector3>`
+  * vertexNormals `<Array>`
+  * materials `<Array>`
 
 ## <a name="THREE.Face4" href="#THREE.Face4">#</a> THREE.Face4
 
+* __Constructor__
+
+  * `( a <Number>, b <Number>, c <Number>, d <Number>, normal <THREE.Vector3>, materials <Array> )`
+
 * __Properties__
 
-  * a
-  * b
-  * c
-  * d
-  * centroid
-  * normal
-  * vertexNormals
-  * materials
+  * a `<Number>`
+  * b `<Number>`
+  * c `<Number>`
+  * d `<Number>`
+  * centroid `<THREE.Vector3>`
+  * normal `<THREE.Vector3>`
+  * vertexNormals `<Array>`
+  * materials `<Array>`
 
 ## <a name="THREE.Geometry" href="#THREE.Geometry">#</a> THREE.Geometry
 
+* __Constructor__
+
+  * `()`
+
 * __Properties__
 
-  * id
-  * vertices
-  * faces
-  * uvs
-  * uvs2
-  * colors
-  * skinWeights
-  * skinIndices
-  * boundingBox
-  * boundingSphere
-  * geometryChunks
-  * hasTangents
+  * id `<String>`
+  * vertices `<Array>`
+  * faces `<Array>`
+  * uvs `<Array>`
+  * uvs2 `<Array>`
+  * colors `<Array>`
+  * skinWeights `<Array>`
+  * skinIndices `<Array>`
+  * boundingBox `<Array>`
+  * boundingSphere `<Number>`
+  * hasTangents `<Boolean>`
 
 * __Methods__
 
-  * computeCentroids
-  * computeFaceNormals
-  * computeVertexNormals
-  * computeTanges
-  * computeBoundingBox
-  * computeBoundingSphere
+  * computeCentroids `()`
+  * computeFaceNormals `( userVertexNormals <Boolean> )`
+  * computeVertexNormals `()`
+  * computeTanges `()`
+  * computeBoundingBox `()`
+  * computeBoundingSphere `()`
 
 ## <a name="THREE.Matrix3" href="#THREE.Matrix3">#</a> THREE.Matrix3
 
+* __Constructor__
+
+  * `()`
+
 * __Properties__
 
-  * m
+  * m `<Array>`
 
 * __Methods__
 
-  * transpose
-  * transposeIntoArray
+  * transpose `()`
+  * transposeIntoArray `( r <Array> )`
 
 ## <a name="THREE.Matrix4" href="#THREE.Matrix4">#</a> THREE.Matrix4
 
+* __Constructor__
+
+  * `( n11 <Number>, n12 <Number>, n13 <Number>, n14 <Number>, n21 <Number>, n22 <Number>, n23 <Number>, n24 <Number>, n31 <Number>, n32 <Number>, n33 <Number>, n34 <Number>, n41 <Number>, n42 <Number>, n43 <Number>, n44 <Number> )`
+
 * __Properties__
 
-  * n11
-  * n12
-  * n13
-  * n14
-  * n21
-  * n22
-  * n23
-  * n24
-  * n31
-  * n32
-  * n33
-  * n34
-  * n41
-  * n42
-  * n43
-  * n44
-  * flat
-  * m33
+  * n11 `<Number>`
+  * n12 `<Number>`
+  * n13 `<Number>`
+  * n14 `<Number>`
+  * n21 `<Number>`
+  * n22 `<Number>`
+  * n23 `<Number>`
+  * n24 `<Number>`
+  * n31 `<Number>`
+  * n32 `<Number>`
+  * n33 `<Number>`
+  * n34 `<Number>`
+  * n41 `<Number>`
+  * n42 `<Number>`
+  * n43 `<Number>`
+  * n44 `<Number>`
+  * flat `<Array>`
+  * m33 `<THREE.Matrix3>`
 
 * __Methods__
 
-  * set
-  * identity
-  * copy
-  * lookAt
-  * multiplyVector3
-  * multiplyVector3OnlyZ
-  * multiplyVector4
-  * crossVector
-  * multiply
-  * multiplyToArray
-  * multiplySelf
-  * multiplyScalar
-  * determinant
-  * transpose
-  * clone
-  * flatten
-  * flattenToArray
-  * flattenToArrayOffset
-  * setTranslation
-  * setScale
-  * setRotX
-  * setRotY
-  * setRotZ
-  * setRotAxis
-  * setPosition
-  * setRotationFromEuler
-  * setRotationFromQuaternion
-  * scale
+  * set `( n11 <Number>, n12 <Number>, n13 <Number>, n14 <Number>, n21 <Number>, n22 <Number>, n23 <Number>, n24 <Number>, n31 <Number>, n32 <Number>, n33 <Number>, n34 <Number>, n41 <Number>, n42 <Number>, n43 <Number>, n44 <Number> )`
+  * identity `()`
+  * copy `( m <THREE.Matrix4> )`
+  * lookAt `( eye <THREE.Vector3>, center <THREE.Vector3>, up <THREE.Vector3> )`
+  * multiplyVector3 `( v <THREE.Vector3> )`
+  * multiplyVector4 `( v <THREE.Vector3> )`
+  * rotateAxis `( v <THREE.Vector3> )`
+  * crossVector `( a <THREE.Vector3> )`
+  * multiply `( a <THREE.Matrix4>, b <THREE.Matrix4> )`
+  * multiplyToArray `( a <THREE.Matrix4>, b <THREE.Matrix4>, r <Array> )`
+  * multiplySelf `( m <THREE.Matrix4> )`
+  * multiplyScalar `( s <Number> )`
+  * determinant `()`
+  * transpose `()`
+  * clone `()`
+  * flatten `()`
+  * flattenToArray `( flat <Array> )`
+  * flattenToArrayOffset `( flat <Array>, offset <Number> )`
+  * setTranslation `( x <Number>, y <Number>, z <Number> )`
+  * setScale `( x <Number>, y <Number>, z <Number> )`
+  * setRotationX `( theta <Number> )`
+  * setRotationY `( theta <Number> )`
+  * setRotationZ `( theta <Number> )`
+  * setRotAxis `( axis <THREE.Vector3>, angle <Number> )`
+  * setPosition `( v <THREE.Vector3> )`
+  * setRotationFromEuler `( v <THREE.Vector3> )`
+  * setRotationFromQuaternion `( v <THREE.Quaternion> )`
+  * scale `( v <THREE.Vector3> )`
+  * extractPosition `( m <THREE.Matrix4> )`
+  * extractRotation `( m <THREE.Matrix4>, s <Number> )`
 
 * __Static__
 
-  * translationMatrix
-  * scaleMatrix
-  * rotationXMatrix
-  * rotationYMatrix
-  * rotationZMatrix
-  * rotationAxisAngleMatrix
-  * makeInvert
-  * makeInvert3x3
-  * makeFrustum
-  * makePerspective
-  * makeOrtho
+  * makeInvert `( m1 <THREE.Matrix4>, m2 <THREE.Matrix4> )`
+  * makeInvert3x3 `( m1 <THREE.Matrix4> )`
+  * makeFrustum `( left <Number>, right <Number>, bottom <Number>, top <Number>, near <Number>, far <Number> )`
+  * makePerspective `( fov <Number>, aspect <Number>, near <Number>, far <Number> )`
+  * makeOrtho `( left <Number>, right <Number>, bottom <Number>, top <Number>, near <Number>, far <Number> )`
 
 ## <a name="THREE.Object3D" href="#THREE.Object3D">#</a> THREE.Object3D
 
@@ -208,12 +233,11 @@ Albeit the API is getting more and more stable there are some parts that will st
   * up `<THREE.Vector3>`
   * matrix
   * matrixWorld
-  * matrixRotation
   * matrixRotationWorld
-  * matrixNeedsUpdate
-  * matrixWorldAutoUpdate
+  * matrixWorlNeedsUpdate `<Boolean>`
+  * matrixdAutoUpdate `<Boolean>`
   * quaternion
-  * useQuaternion
+  * useQuaternion `<Boolean>`
   * boundRadius
   * boundRadiusScale
   * visible `<Boolean>`
