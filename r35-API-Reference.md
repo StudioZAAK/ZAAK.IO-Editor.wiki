@@ -1,25 +1,31 @@
-## THREE.Animation
+Albeit the API is getting more and more stable there are some parts that will still change. Animation is still WIP, Materials are likely to change in the near future too.
+
+## <a name="THREE.Animation" href="#THREE.Animation">#</a> THREE.Animation
+
+* __Constructor__
+
+  * `( root, data, interpolationType, JITCompile )`
 
 * __Methods__
 
-  * play `( loop <Boolean> )`
+  * play `( loop <Boolean>, startTimeMS <Float> )`
   * pause `()`
   * stop `()`
-  * update `( time <Float> )`
-  * updateObject `( h, currentTime, unloopedCurrentTime )`
-  * getNextKeyWith `( type, h, key )`
+  * update `( deltaTimeMS <Float> )`
 
-## THREE.AnimationHandler
+## <a name="THREE.AnimationHandler" href="#THREE.AnimationHandler">#</a> THREE.AnimationHandler
 
 * __Methods__
 
-  * update
-  * add
-  * remove
-  * initData
+  * update `( deltaTimeMS <Float> )`
+  * addToUpdate `( animation )`
+  * removeFromUpdate `( animation )`
+  * add `( data )`
+  * get `( name )`
+  * parse `( root )`
 
-## THREE.Camera
-(extends THREE.Object3D)
+## <a name="THREE.Camera" href="#THREE.Camera">#</a> THREE.Camera
+(extends <a href="#THREE.Object3D">THREE.Object3D</a>)
 
 * __Properties__
 
@@ -37,10 +43,10 @@
   * updateProjectionMatrix
   * update
 
-## THREE.QuakeCamera
+## <a name="THREE.QuakeCamera" href="#THREE.QuakeCamera">#</a> THREE.QuakeCamera
 (extends THREE.Object3D, THREE.Camera)
 
-## THREE.Color
+## <a name="THREE.Color" href="#THREE.Color">#</a> THREE.Color
 
 * __Properties__
 
@@ -60,7 +66,7 @@
   * updateStyleString
   * clone
 
-## THREE.Face3
+## <a name="THREE.Face3" href="#THREE.Face3">#</a> THREE.Face3
 
 * __Properties__
 
@@ -72,7 +78,7 @@
   * vertexNormals
   * materials
 
-## THREE.Face4
+## <a name="THREE.Face4" href="#THREE.Face4">#</a> THREE.Face4
 
 * __Properties__
 
@@ -85,7 +91,7 @@
   * vertexNormals
   * materials
 
-## THREE.Geometry
+## <a name="THREE.Geometry" href="#THREE.Geometry">#</a> THREE.Geometry
 
 * __Properties__
 
@@ -111,7 +117,7 @@
   * computeBoundingBox
   * computeBoundingSphere
 
-## THREE.Matrix3
+## <a name="THREE.Matrix3" href="#THREE.Matrix3">#</a> THREE.Matrix3
 
 * __Properties__
 
@@ -122,7 +128,7 @@
   * transpose
   * transposeIntoArray
 
-## THREE.Matrix4
+## <a name="THREE.Matrix4" href="#THREE.Matrix4">#</a> THREE.Matrix4
 
 * __Properties__
 
@@ -190,7 +196,7 @@
   * makePerspective
   * makeOrtho
 
-## THREE.Object3D
+## <a name="THREE.Object3D" href="#THREE.Object3D">#</a> THREE.Object3D
 
 * __Properties__
 
@@ -219,7 +225,7 @@
   * updateMatrix
   * update
 
-## THREE.Quaternion
+## <a name="THREE.Quaternion" href="#THREE.Quaternion">#</a> THREE.Quaternion
 
 * __Properties__
 
@@ -243,7 +249,7 @@
 
   * slerp
 
-## THREE.Ray
+## <a name="THREE.Ray" href="#THREE.Ray">#</a> THREE.Ray
 
 * __Properties__
 
@@ -255,7 +261,7 @@
   * intersectScene
   * intersectObject
 
-## THREE.Rectangle
+## <a name="THREE.Rectangle" href="#THREE.Rectangle">#</a> THREE.Rectangle
 
 * __Methods__
 
@@ -278,7 +284,7 @@
   * empty
   * isEmpty
 
-## THREE.UV
+## <a name="THREE.UV" href="#THREE.UV">#</a> THREE.UV
 
 * __Properties__
 
@@ -290,7 +296,7 @@
   * set
   * copy
 
-## THREE.Vector2
+## <a name="THREE.Vector2" href="#THREE.Vector2">#</a> THREE.Vector2
 
 * __Properties__
 
@@ -312,7 +318,7 @@
   * lengthSq
   * clone
 
-## THREE.Vector3
+## <a name="THREE.Vector3" href="#THREE.Vector3">#</a> THREE.Vector3
 
 * __Properties__
 
@@ -347,7 +353,7 @@
   * isZero
   * clone
 
-## THREE.Vector4
+## <a name="THREE.Vector4" href="#THREE.Vector4">#</a> THREE.Vector4
 
 * __Properties__
 
@@ -369,7 +375,7 @@
   * lerpSelf
   * clone
 
-## THREE.Vertex
+## <a name="THREE.Vertex" href="#THREE.Vertex">#</a> THREE.Vertex
 
 * __Properties__
 
@@ -381,25 +387,17 @@
   * normalScreen
   * tangent
 
-## THREE.Light
+## <a name="THREE.Light" href="#THREE.Light">#</a> THREE.Light
 (extends THREE.Object3D)
 
 * __Properties__
 
   * color
 
-## THREE.AmbientLight
+## <a name="THREE.AmbientLight" href="#THREE.AmbientLight">#</a> THREE.AmbientLight
 (extends THREE.Object3D, THREE.Light)
 
-## THREE.DirectionalLight
-(extends THREE.Object3D, THREE.Light)
-
-* __Properties__
-
-  * position
-  * intensity
-
-## THREE.PointLight
+## <a name="THREE.DirectionalLight" href="#">#</a> THREE.DirectionalLight
 (extends THREE.Object3D, THREE.Light)
 
 * __Properties__
@@ -407,18 +405,26 @@
   * position
   * intensity
 
-## THREE.Material
+## <a name="THREE.PointLight" href="#THREE.PointLight">#</a> THREE.PointLight
+(extends THREE.Object3D, THREE.Light)
 
-## THREE.FlatShadding
-## THREE.SmoothShading
+* __Properties__
 
-## THREE.NormalBlending
-## THREE.AdditiveBlending
-## THREE.SubtractiveBlending
-## THREE.BillboardBlending
-## THREE.ReverseSubtractiveBlending
+  * position
+  * intensity
 
-## THREE.LineBasicMaterial
+## <a name="THREE.Material" href="#THREE.Material">#</a> THREE.Material
+
+## <a name="THREE.FlatShadding" href="#THREE.FlatShadding">#</a> THREE.FlatShadding
+## <a name="THREE.SmoothShading" href="#THREE.SmoothShading">#</a> THREE.SmoothShading
+
+## <a name="THREE.NormalBlending" href="#THREE.NormalBlending">#</a> THREE.NormalBlending
+## <a name="THREE.AdditiveBlending" href="#THREE.AdditiveBlending">#</a> THREE.AdditiveBlending
+## <a name="THREE.SubtractiveBlending" href="#THREE.SubtractiveBlending">#</a> THREE.SubtractiveBlending
+## <a name="THREE.BillboardBlending" href="#THREE.BillboardBlending">#</a> THREE.BillboardBlending
+## <a name="THREE.ReverseSubtractiveBlending" href="#THREE.ReverseSubtractiveBlending">#</a> THREE.ReverseSubtractiveBlending
+
+## <a name="THREE.LineBasicMaterial" href="#THREE.LineBasicMaterial">#</a> THREE.LineBasicMaterial
 
 * __Properties__
 
@@ -432,7 +438,7 @@
   * linejoin
   * vertexColors
 
-## THREE.MeshBasicMaterial
+## <a name="THREE.MeshBasicMaterial" href="#THREE.MeshBasicMaterial">#</a> THREE.MeshBasicMaterial
 
 * __Properties__
 
@@ -456,7 +462,7 @@
   * vertexColors
   * skinning
 
-## THREE.MeshDepthMaterial
+## <a name="THREE.MeshDepthMaterial" href="#THREE.MeshDepthMaterial">#</a> THREE.MeshDepthMaterial
 
 * __Properties__
 
@@ -468,9 +474,9 @@
   * wireframe
   * wireframeLinewidth
 
-## THREE.MeshFaceMaterial
+## <a name="THREE.MeshFaceMaterial" href="#THREE.MeshFaceMaterial">#</a> THREE.MeshFaceMaterial
 
-## THREE.MeshLambertMaterial
+## <a name="THREE.MeshLambertMaterial" href="#THREE.MeshLambertMaterial">#</a> THREE.MeshLambertMaterial
 
 * __Properties__
 
@@ -494,7 +500,7 @@
   * vertexColors
   * skinning
 
-## THREE.MeshNormalMaterial
+## <a name="THREE.MeshNormalMaterial" href="#THREE.MeshNormalMaterial">#</a> THREE.MeshNormalMaterial
 
 * __Properties__
 
@@ -506,7 +512,7 @@
   * wireframe
   * wireframeLinewidth
 
-## THREE.MeshPhongMaterial
+## <a name="THREE.MeshPhongMaterial" href="#THREE.MeshPhongMaterial">#</a> THREE.MeshPhongMaterial
 
 * __Properties__
 
@@ -528,7 +534,7 @@
   * depthTest
   * skinning
 
-## THREE.MeshShaderMaterial
+## <a name="THREE.MeshShaderMaterial" href="#THREE.MeshShaderMaterial">#</a> THREE.MeshShaderMaterial
 
 * __Properties__
 
@@ -547,7 +553,7 @@
   * vertexColors
   * skinning
 
-## THREE.ParticleBasicMaterial
+## <a name="THREE.ParticleBasicMaterial" href="#THREE.ParticleBasicMaterial">#</a> THREE.ParticleBasicMaterial
 
 * __Properties__
 
@@ -561,7 +567,7 @@
   * offset
   * vertexColors
 
-## THREE.ParticleCircleMaterial
+## <a name="THREE.ParticleCircleMaterial" href="#THREE.ParticleCircleMaterial">#</a> THREE.ParticleCircleMaterial
 
 * __Properties__
 
@@ -570,29 +576,29 @@
   * opacity
   * blending
 
-## THREE.ParticleDOMMaterial
+## <a name="THREE.ParticleDOMMaterial" href="#THREE.ParticleDOMMaterial">#</a> THREE.ParticleDOMMaterial
 
 * __Properties__
 
   * id
   * domElement
 
-## THREE.CubeReflectionMapping
-## THREE.CubeRefractionMapping
-## THREE.LatitudeReflectionMapping
-## THREE.LatitudeRefractionMapping
-## THREE.SphericalReflectionMapping
-## THREE.SphericalRefractionMapping
-## THREE.UVMapping
+## <a name="THREE.CubeReflectionMapping" href="#THREE.CubeReflectionMapping">#</a> THREE.CubeReflectionMapping
+## <a name="THREE.CubeRefractionMapping" href="#THREE.CubeRefractionMapping">#</a> THREE.CubeRefractionMapping
+## <a name="THREE.LatitudeReflectionMapping" href="#THREE.LatitudeReflectionMapping">#</a> THREE.LatitudeReflectionMapping
+## <a name="THREE.LatitudeRefractionMapping" href="#THREE.LatitudeRefractionMapping">#</a> THREE.LatitudeRefractionMapping
+## <a name="THREE.SphericalReflectionMapping" href="#THREE.SphericalReflectionMapping">#</a> THREE.SphericalReflectionMapping
+## <a name="THREE.SphericalRefractionMapping" href="#THREE.SphericalRefractionMapping">#</a> THREE.SphericalRefractionMapping
+## <a name="THREE.UVMapping" href="#THREE.UVMapping">#</a> THREE.UVMapping
 
-## Uniforms
+## <a name="Uniforms" href="#Uniforms">#</a> Uniforms
 
 * __Properties__
 
   * clone
   * merge
 
-## THREE.RenderTarget
+## <a name="THREE.RenderTarget" href="#THREE.RenderTarget">#</a> THREE.RenderTarget
 
 * __Properties__
 
@@ -605,7 +611,7 @@
   * format
   * type
 
-## THREE.Texture
+## <a name="THREE.Texture" href="#THREE.Texture">#</a> THREE.Texture
 
 * __Properties__
 
@@ -621,33 +627,33 @@
 
   * clone
 
-## THREE.MultiplyOperation
-## THREE.MixOperation
+## <a name="THREE.MultiplyOperation" href="#THREE.MultiplyOperation">#</a> THREE.MultiplyOperation
+## <a name="THREE.MixOperation" href="#THREE.MixOperation">#</a> THREE.MixOperation
 
-## THREE.RepeatWrapping
-## THREE.ClampToEdgeWrapping
-## THREE.MirroredRepeatWrapping
+## <a name="THREE.RepeatWrapping" href="#THREE.RepeatWrapping">#</a> THREE.RepeatWrapping
+## <a name="THREE.ClampToEdgeWrapping" href="#THREE.ClampToEdgeWrapping">#</a> THREE.ClampToEdgeWrapping
+## <a name="THREE.MirroredRepeatWrapping" href="#THREE.MirroredRepeatWrapping">#</a> THREE.MirroredRepeatWrapping
 
-## THREE.NearestFilter
-## THREE.NearestMipMapNearestFilter
-## THREE.NearestMipMapLineaFilter
-## THREE.LinearFilter
-## THREE.LinearMipMapNearestFilter
-## THREE.LinearMipMapLinearFilter
+## <a name="THREE.NearestFilter" href="#THREE.NearestFilter">#</a> THREE.NearestFilter
+## <a name="THREE.NearestMipMapNearestFilter" href="#THREE.NearestMipMapNearestFilter">#</a> THREE.NearestMipMapNearestFilter
+## <a name="THREE.NearestMipMapLineaFilter" href="#THREE.NearestMipMapLineaFilter">#</a> THREE.NearestMipMapLineaFilter
+## <a name="THREE.LinearFilter" href="#THREE.LinearFilter">#</a> THREE.LinearFilter
+## <a name="THREE.LinearMipMapNearestFilter" href="#THREE.LinearMipMapNearestFilter">#</a> THREE.LinearMipMapNearestFilter
+## <a name="THREE.LinearMipMapLinearFilter" href="#THREE.LinearMipMapLinearFilter">#</a> THREE.LinearMipMapLinearFilter
 
-## THREE.ByteType
-## THREE.UnsignedByteType
-## THREE.ShortType
-## THREE.UnsignedShortType
-## THREE.FloatType
+## <a name="THREE.ByteType" href="#THREE.ByteType">#</a> THREE.ByteType
+## <a name="THREE.UnsignedByteType" href="#THREE.UnsignedByteType">#</a> THREE.UnsignedByteType
+## <a name="THREE.ShortType" href="#THREE.ShortType">#</a> THREE.ShortType
+## <a name="THREE.UnsignedShortType" href="#THREE.UnsignedShortType">#</a> THREE.UnsignedShortType
+## <a name="THREE.FloatType" href="#THREE.FloatType">#</a> THREE.FloatType
 
-## THREE.AlphaFormat
-## THREE.RGBFormat
-## THREE.RGBAFormat
-## THREE.LuminanceFormat
-## THREE.LuminanceAlphaFormat
+## <a name="THREE.AlphaFormat" href="#THREE.AlphaFormat">#</a> THREE.AlphaFormat
+## <a name="THREE.RGBFormat" href="#THREE.RGBFormat">#</a> THREE.RGBFormat
+## <a name="THREE.RGBAFormat" href="#THREE.RGBAFormat">#</a> THREE.RGBAFormat
+## <a name="THREE.LuminanceFormat" href="#THREE.LuminanceFormat">#</a> THREE.LuminanceFormat
+## <a name="THREE.LuminanceAlphaFormat" href="#THREE.LuminanceAlphaFormat">#</a> THREE.LuminanceAlphaFormat
 
-## THREE.Bone
+## <a name="THREE.Bone" href="#THREE.Bone">#</a> THREE.Bone
 (extends THREE.Object3D)
 
 * __Properties__
@@ -661,7 +667,7 @@
   * update
   * addChild
 
-## THREE.Line
+## <a name="THREE.Line" href="#THREE.Line">#</a> THREE.Line
 (extends THREE.Object3D)
 
 * __Properties__
@@ -670,10 +676,10 @@
   * materials
   * type
 
-## THREE.LineStrip
-## THREE.Pieces
+## <a name="THREE.LineStrip" href="#THREE.LineStrip">#</a> THREE.LineStrip
+## <a name="THREE.Pieces" href="#THREE.Pieces">#</a> THREE.Pieces
 
-## THREE.LOD
+## <a name="THREE.LOD" href="#THREE.LOD">#</a> THREE.LOD
 (extends THREE.Object3D)
 
 * __Properties__
@@ -685,7 +691,7 @@
   * add
   * update
 
-## THREE.Mesh
+## <a name="THREE.Mesh" href="#THREE.Mesh">#</a> THREE.Mesh
 (extends THREE.Object3D)
 
 * __Properties__
@@ -696,7 +702,7 @@
   * doubleSided
   * overdraw
 
-## THREE.Particle
+## <a name="THREE.Particle" href="#THREE.Particle">#</a> THREE.Particle
 (extends THREE.Object3D)
 
 * __Properties__
@@ -704,7 +710,7 @@
   * materials
   * matrixAutoUpdate
 
-## THREE.ParticleSystem
+## <a name="THREE.ParticleSystem" href="#THREE.ParticleSystem">#</a> THREE.ParticleSystem
 (extends THREE.Object3D)
 
 * __Properties__
@@ -713,7 +719,7 @@
   * materials
   * sortParticles
 
-## THREE.Ribbon
+## <a name="THREE.Ribbon" href="#THREE.Ribbon">#</a> THREE.Ribbon
 (extends THREE.Object3D)
 
 * __Properties__
@@ -723,7 +729,7 @@
   * flipSided
   * doubleSided
 
-## THREE.SkinnedMesh
+## <a name="THREE.SkinnedMesh" href="#THREE.SkinnedMesh">#</a> THREE.SkinnedMesh
 (extends THREE.Object3D, THREE.Mesh)
 
 * __Properties__
@@ -738,7 +744,7 @@
   * addBone
   * pose
 
-## THREE.Sound
+## <a name="THREE.Sound" href="#THREE.Sound">#</a> THREE.Sound
 (extends THREE.Object3D)
 
 * __Properties__
@@ -762,7 +768,7 @@
   * calculateVolumeAndPan
   * update
 
-## THREE.Scene
+## <a name="THREE.Scene" href="#THREE.Scene">#</a> THREE.Scene
 (extends THREE.Object3D)
 
 * __Properties__
@@ -784,7 +790,7 @@
   * addLight
   * removeLight
 
-## THREE.Fog
+## <a name="THREE.Fog" href="#THREE.Fog">#</a> THREE.Fog
 
 * __Properties__
 
@@ -792,14 +798,14 @@
   * near
   * far
 
-## THREE.FogExp2
+## <a name="THREE.FogExp2" href="#THREE.FogExp2">#</a> THREE.FogExp2
 
 * __Properties__
 
   * color
   * density
 
-## THREE.Projector
+## <a name="THREE.Projector" href="#THREE.Projector">#</a> THREE.Projector
 
 * __Methods__
 
@@ -807,7 +813,7 @@
   * projectScene
   * unprojectVector
 
-## THREE.CanvasRenderer
+## <a name="THREE.CanvasRenderer" href="#THREE.CanvasRenderer">#</a> THREE.CanvasRenderer
 
 * __Properties__
 
@@ -824,7 +830,7 @@
   * clear
   * render
 
-## THREE.DOMRenderer
+## <a name="THREE.DOMRenderer" href="#THREE.DOMRenderer">#</a> THREE.DOMRenderer
 
 * __Properties__
 
@@ -835,7 +841,7 @@
   * setSize
   * render
 
-## THREE.SoundRenderer
+## <a name="THREE.SoundRenderer" href="#THREE.SoundRenderer">#</a> THREE.SoundRenderer
 
 * __Properties__
 
@@ -848,7 +854,7 @@
 
   * render
 
-## THREE.SVGRenderer
+## <a name="THREE.SVGRenderer" href="#THREE.SVGRenderer">#</a> THREE.SVGRenderer
 
 * __Properties__
 
@@ -864,7 +870,7 @@
   * clear
   * render
 
-## THREE.WebGLRenderer
+## <a name="THREE.WebGLRenderer" href="#THREE.WebGLRenderer">#</a> THREE.WebGLRenderer
 
 * __Properties__
 
@@ -877,6 +883,8 @@
 * __Methods__
 
   * setSize
+  * setViewport
+  * setScissor
   * setClearColorHex
   * setClearColor
   * clear
