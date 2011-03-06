@@ -1,4 +1,4 @@
-### THREE.Animation
+## THREE.Animation
 
 * __Methods__
 
@@ -9,7 +9,7 @@
   * updateObject `( h, currentTime, unloopedCurrentTime )`
   * getNextKeyWith `( type, h, key )`
 
-### THREE.AnimationHandler
+## THREE.AnimationHandler
 
 * __Methods__
 
@@ -18,7 +18,7 @@
   * remove
   * initData
 
-### THREE.Camera
+## THREE.Camera
 (extends THREE.Object3D)
 
 * __Properties__
@@ -37,10 +37,10 @@
   * updateProjectionMatrix
   * update
 
-### THREE.QuakeCamera
+## THREE.QuakeCamera
 (extends THREE.Object3D, THREE.Camera)
 
-### THREE.Color
+## THREE.Color
 
 * __Properties__
 
@@ -60,7 +60,7 @@
   * updateStyleString
   * clone
 
-### THREE.Face3
+## THREE.Face3
 
 * __Properties__
 
@@ -72,7 +72,7 @@
   * vertexNormals
   * materials
 
-### THREE.Face4
+## THREE.Face4
 
 * __Properties__
 
@@ -85,7 +85,7 @@
   * vertexNormals
   * materials
 
-### THREE.Geometry
+## THREE.Geometry
 
 * __Properties__
 
@@ -111,7 +111,7 @@
   * computeBoundingBox
   * computeBoundingSphere
 
-### THREE.Matrix3
+## THREE.Matrix3
 
 * __Properties__
 
@@ -122,7 +122,7 @@
   * transpose
   * transposeIntoArray
 
-### THREE.Matrix4
+## THREE.Matrix4
 
 * __Properties__
 
@@ -190,7 +190,7 @@
   * makePerspective
   * makeOrtho
 
-### THREE.Object3D
+## THREE.Object3D
 
 * __Properties__
 
@@ -219,7 +219,7 @@
   * updateMatrix
   * update
 
-### THREE.Quaternion
+## THREE.Quaternion
 
 * __Properties__
 
@@ -243,7 +243,7 @@
 
   * slerp
 
-### THREE.Ray
+## THREE.Ray
 
 * __Properties__
 
@@ -255,7 +255,7 @@
   * intersectScene
   * intersectObject
 
-### THREE.Rectangle
+## THREE.Rectangle
 
 * __Methods__
 
@@ -278,7 +278,7 @@
   * empty
   * isEmpty
 
-### THREE.UV
+## THREE.UV
 
 * __Properties__
 
@@ -290,7 +290,7 @@
   * set
   * copy
 
-### THREE.Vector2
+## THREE.Vector2
 
 * __Properties__
 
@@ -312,7 +312,7 @@
   * lengthSq
   * clone
 
-### THREE.Vector3
+## THREE.Vector3
 
 * __Properties__
 
@@ -347,7 +347,7 @@
   * isZero
   * clone
 
-### THREE.Vector4
+## THREE.Vector4
 
 * __Properties__
 
@@ -369,7 +369,7 @@
   * lerpSelf
   * clone
 
-### THREE.Vertex
+## THREE.Vertex
 
 * __Properties__
 
@@ -381,25 +381,17 @@
   * normalScreen
   * tangent
 
-### THREE.Light
+## THREE.Light
 (extends THREE.Object3D)
 
 * __Properties__
 
   * color
 
-### THREE.AmbientLight
+## THREE.AmbientLight
 (extends THREE.Object3D, THREE.Light)
 
-### THREE.DirectionalLight
-(extends THREE.Object3D, THREE.Light)
-
-* __Properties__
-
-  * position
-  * intensity
-
-### THREE.PointLight
+## THREE.DirectionalLight
 (extends THREE.Object3D, THREE.Light)
 
 * __Properties__
@@ -407,18 +399,26 @@
   * position
   * intensity
 
-### THREE.Material
+## THREE.PointLight
+(extends THREE.Object3D, THREE.Light)
 
-### THREE.FlatShadding
-### THREE.SmoothShading
+* __Properties__
 
-### THREE.NormalBlending
-### THREE.AdditiveBlending
-### THREE.SubtractiveBlending
-### THREE.BillboardBlending
-### THREE.ReverseSubtractiveBlending
+  * position
+  * intensity
 
-### THREE.LineBasicMaterial
+## THREE.Material
+
+## THREE.FlatShadding
+## THREE.SmoothShading
+
+## THREE.NormalBlending
+## THREE.AdditiveBlending
+## THREE.SubtractiveBlending
+## THREE.BillboardBlending
+## THREE.ReverseSubtractiveBlending
+
+## THREE.LineBasicMaterial
 
 * __Properties__
 
@@ -432,7 +432,7 @@
   * linejoin
   * vertexColors
 
-### THREE.MeshBasicMaterial
+## THREE.MeshBasicMaterial
 
 * __Properties__
 
@@ -456,7 +456,7 @@
   * vertexColors
   * skinning
 
-### THREE.MeshDepthMaterial
+## THREE.MeshDepthMaterial
 
 * __Properties__
 
@@ -468,9 +468,9 @@
   * wireframe
   * wireframeLinewidth
 
-### THREE.MeshFaceMaterial
+## THREE.MeshFaceMaterial
 
-### THREE.MeshLambertMaterial
+## THREE.MeshLambertMaterial
 
 * __Properties__
 
@@ -494,7 +494,7 @@
   * vertexColors
   * skinning
 
-### THREE.MeshNormalMaterial
+## THREE.MeshNormalMaterial
 
 * __Properties__
 
@@ -506,7 +506,7 @@
   * wireframe
   * wireframeLinewidth
 
-### THREE.MeshPhongMaterial
+## THREE.MeshPhongMaterial
 
 * __Properties__
 
@@ -528,7 +528,7 @@
   * depthTest
   * skinning
 
-### THREE.MeshShaderMaterial
+## THREE.MeshShaderMaterial
 
 * __Properties__
 
@@ -547,7 +547,7 @@
   * vertexColors
   * skinning
 
-### THREE.ParticleBasicMaterial
+## THREE.ParticleBasicMaterial
 
 * __Properties__
 
@@ -561,7 +561,7 @@
   * offset
   * vertexColors
 
-### THREE.ParticleCircleMaterial
+## THREE.ParticleCircleMaterial
 
 * __Properties__
 
@@ -570,29 +570,29 @@
   * opacity
   * blending
 
-### THREE.ParticleDOMMaterial
+## THREE.ParticleDOMMaterial
 
 * __Properties__
 
   * id
   * domElement
 
-### THREE.CubeReflectionMapping
-### THREE.CubeRefractionMapping
-### THREE.LatitudeReflectionMapping
-### THREE.LatitudeRefractionMapping
-### THREE.SphericalReflectionMapping
-### THREE.SphericalRefractionMapping
-### THREE.UVMapping
+## THREE.CubeReflectionMapping
+## THREE.CubeRefractionMapping
+## THREE.LatitudeReflectionMapping
+## THREE.LatitudeRefractionMapping
+## THREE.SphericalReflectionMapping
+## THREE.SphericalRefractionMapping
+## THREE.UVMapping
 
-### Uniforms
+## Uniforms
 
 * __Properties__
 
   * clone
   * merge
 
-### THREE.RenderTarget
+## THREE.RenderTarget
 
 * __Properties__
 
@@ -605,7 +605,7 @@
   * format
   * type
 
-### THREE.Texture
+## THREE.Texture
 
 * __Properties__
 
@@ -621,33 +621,33 @@
 
   * clone
 
-### THREE.MultiplyOperation
-### THREE.MixOperation
+## THREE.MultiplyOperation
+## THREE.MixOperation
 
-### THREE.RepeatWrapping
-### THREE.ClampToEdgeWrapping
-### THREE.MirroredRepeatWrapping
+## THREE.RepeatWrapping
+## THREE.ClampToEdgeWrapping
+## THREE.MirroredRepeatWrapping
 
-### THREE.NearestFilter
-### THREE.NearestMipMapNearestFilter
-### THREE.NearestMipMapLineaFilter
-### THREE.LinearFilter
-### THREE.LinearMipMapNearestFilter
-### THREE.LinearMipMapLinearFilter
+## THREE.NearestFilter
+## THREE.NearestMipMapNearestFilter
+## THREE.NearestMipMapLineaFilter
+## THREE.LinearFilter
+## THREE.LinearMipMapNearestFilter
+## THREE.LinearMipMapLinearFilter
 
-### THREE.ByteType
-### THREE.UnsignedByteType
-### THREE.ShortType
-### THREE.UnsignedShortType
-### THREE.FloatType
+## THREE.ByteType
+## THREE.UnsignedByteType
+## THREE.ShortType
+## THREE.UnsignedShortType
+## THREE.FloatType
 
-### THREE.AlphaFormat
-### THREE.RGBFormat
-### THREE.RGBAFormat
-### THREE.LuminanceFormat
-### THREE.LuminanceAlphaFormat
+## THREE.AlphaFormat
+## THREE.RGBFormat
+## THREE.RGBAFormat
+## THREE.LuminanceFormat
+## THREE.LuminanceAlphaFormat
 
-### THREE.Bone
+## THREE.Bone
 (extends THREE.Object3D)
 
 * __Properties__
@@ -661,7 +661,7 @@
   * update
   * addChild
 
-### THREE.Line
+## THREE.Line
 (extends THREE.Object3D)
 
 * __Properties__
@@ -670,10 +670,10 @@
   * materials
   * type
 
-### THREE.LineStrip
-### THREE.Pieces
+## THREE.LineStrip
+## THREE.Pieces
 
-### THREE.LOD
+## THREE.LOD
 (extends THREE.Object3D)
 
 * __Properties__
@@ -685,7 +685,7 @@
   * add
   * update
 
-### THREE.Mesh
+## THREE.Mesh
 (extends THREE.Object3D)
 
 * __Properties__
@@ -696,7 +696,7 @@
   * doubleSided
   * overdraw
 
-### THREE.Particle
+## THREE.Particle
 (extends THREE.Object3D)
 
 * __Properties__
@@ -704,7 +704,7 @@
   * materials
   * matrixAutoUpdate
 
-### THREE.ParticleSystem
+## THREE.ParticleSystem
 (extends THREE.Object3D)
 
 * __Properties__
@@ -713,7 +713,7 @@
   * materials
   * sortParticles
 
-### THREE.Ribbon
+## THREE.Ribbon
 (extends THREE.Object3D)
 
 * __Properties__
@@ -723,7 +723,7 @@
   * flipSided
   * doubleSided
 
-### THREE.SkinnedMesh
+## THREE.SkinnedMesh
 (extends THREE.Object3D, THREE.Mesh)
 
 * __Properties__
@@ -738,7 +738,7 @@
   * addBone
   * pose
 
-### THREE.Sound
+## THREE.Sound
 (extends THREE.Object3D)
 
 * __Properties__
@@ -762,7 +762,7 @@
   * calculateVolumeAndPan
   * update
 
-### THREE.Scene
+## THREE.Scene
 (extends THREE.Object3D)
 
 * __Properties__
@@ -784,7 +784,7 @@
   * addLight
   * removeLight
 
-### THREE.Fog
+## THREE.Fog
 
 * __Properties__
 
@@ -792,14 +792,14 @@
   * near
   * far
 
-### THREE.FogExp2
+## THREE.FogExp2
 
 * __Properties__
 
   * color
   * density
 
-### THREE.Projector
+## THREE.Projector
 
 * __Methods__
 
@@ -807,7 +807,7 @@
   * projectScene
   * unprojectVector
 
-### THREE.CanvasRenderer
+## THREE.CanvasRenderer
 
 * __Properties__
 
@@ -824,7 +824,7 @@
   * clear
   * render
 
-### THREE.DOMRenderer
+## THREE.DOMRenderer
 
 * __Properties__
 
@@ -835,7 +835,7 @@
   * setSize
   * render
 
-### THREE.SoundRenderer
+## THREE.SoundRenderer
 
 * __Properties__
 
@@ -848,7 +848,7 @@
 
   * render
 
-### THREE.SVGRenderer
+## THREE.SVGRenderer
 
 * __Properties__
 
@@ -864,7 +864,7 @@
   * clear
   * render
 
-### THREE.WebGLRenderer
+## THREE.WebGLRenderer
 
 * __Properties__
 
