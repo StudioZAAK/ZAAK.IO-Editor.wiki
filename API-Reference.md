@@ -97,23 +97,26 @@ TODO: We need to find a better name for this one.
 
 * __Constructor__
 
-  * `( a <Number>, b <Number>, c <Number>, normal <THREE.Vector3>, materials <Array> )`
+  * `( a <Number>, b <Number>, c <Number>, normal <THREE.Vector3>, color <THREE.Color>, materials <Array> )`
 
 * __Properties__
 
   * a `<Number>`
   * b `<Number>`
   * c `<Number>`
-  * centroid `<THREE.Vector3>`
   * normal `<THREE.Vector3>`
-  * vertexNormals `<Array>`
+  * vertexNormals `[ <THREE.Vector3>, <THREE.Vector3>, <THREE.Vector3> ]`
+  * color `<THREE.Color>`
+  * vertexColors `[ <THREE.Color>, <THREE.Color>, <THREE.Color> ]`
+  * vertexTangents `<Array>`
   * materials `<Array>`
+  * centroid `<THREE.Vector3>`
 
 ## <a name="THREE.Face4" href="#THREE.Face4">#</a> THREE.Face4
 
 * __Constructor__
 
-  * `( a <Number>, b <Number>, c <Number>, d <Number>, normal <THREE.Vector3>, materials <Array> )`
+  * `( a <Number>, b <Number>, c <Number>, d <Number>, normal <THREE.Vector3>, color <THREE.Color>, materials <Array> )`
 
 * __Properties__
 
@@ -121,10 +124,12 @@ TODO: We need to find a better name for this one.
   * b `<Number>`
   * c `<Number>`
   * d `<Number>`
-  * centroid `<THREE.Vector3>`
-  * normal `<THREE.Vector3>`
-  * vertexNormals `<Array>`
+  * vertexNormals `[ <THREE.Vector3>, <THREE.Vector3>, <THREE.Vector3>, <THREE.Vector3> ]`
+  * color `<THREE.Color>`
+  * vertexColors `[ <THREE.Color>, <THREE.Color>, <THREE.Color>, <THREE.Color> ]`
+  * vertexTangents `<Array>`
   * materials `<Array>`
+  * centroid `<THREE.Vector3>`
 
 ## <a name="THREE.Geometry" href="#THREE.Geometry">#</a> THREE.Geometry
 
@@ -136,10 +141,11 @@ TODO: We need to find a better name for this one.
 
   * id `<String>`
   * vertices `<Array>`
-  * faces `<Array>`
-  * uvs `<Array>`
-  * uvs2 `<Array>`
   * colors `<Array>`
+  * faces `<Array>`
+  * faceUvs `<Array><Array>`
+  * faceVertexUvs `<Array><Array>`
+  * morphTargets `<Array><Array>`
   * skinWeights `<Array>`
   * skinIndices `<Array>`
   * boundingBox `<Array>`
@@ -421,12 +427,6 @@ TODO: We need to find a better name for this one.
 * __Properties__
 
   * position
-  * positionWorld
-  * positionScreen
-  * normal
-  * normalWorld
-  * normalScreen
-  * tangent
 
 ## <a name="THREE.Light" href="#THREE.Light">#</a> THREE.Light
 (extends THREE.Object3D)
@@ -608,12 +608,12 @@ TODO: We need to find a better name for this one.
   * offset
   * vertexColors
 
-## <a name="THREE.ParticleCircleMaterial" href="#THREE.ParticleCircleMaterial">#</a> THREE.ParticleCircleMaterial
+## <a name="THREE.ParticleCanvasMaterial" href="#THREE.ParticleCircleMaterial">#</a> THREE.ParticleCanvasMaterial
 
 * __Properties__
 
   * id
-  * color
+  * program
   * opacity
   * blending
 
