@@ -1,2 +1,5 @@
 [[API Reference]]
 [[JSON Model format 2.0]]
+
+*F.A.Q*
+"How to use Blender export script?":https://github.com/mrdoob/three.js/issues/closed#issue/143
