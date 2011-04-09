@@ -85,6 +85,7 @@ TODO: We need to find a better name for this one.
 
 * __Methods__
 
+  * copy `( color <THREE.Color> )`
   * setRGB `( r <Number>, g <Number>, b <Number> )`
   * setHSV `( h <Number>, s <Number>, v <Number> )`
   * setHex `( hex <Number> )`
@@ -92,6 +93,19 @@ TODO: We need to find a better name for this one.
   * updateRGB `()`
   * updateStyleString `()`
   * clone `()`
+
+## <a name="THREE.Edge" href="#THREE.Edge">#</a> THREE.Edge
+
+* __Constructor__
+
+  * `( v1 <THREE.Vertex>, v2 <THREE.Vertex>, vi1 <Number>, vi2 <Number> )`
+
+* __Properties__
+
+  * vertices `<Array>`
+  * vertexIndices `<Array>`
+  * faces `<Array>`
+  * faceIndices `<Array>`
 
 ## <a name="THREE.Face3" href="#THREE.Face3">#</a> THREE.Face3
 
@@ -462,10 +476,9 @@ TODO: We need to find a better name for this one.
 ## <a name="THREE.NormalBlending" href="#THREE.NormalBlending">#</a> THREE.NormalBlending
 ## <a name="THREE.AdditiveBlending" href="#THREE.AdditiveBlending">#</a> THREE.AdditiveBlending
 ## <a name="THREE.SubtractiveBlending" href="#THREE.SubtractiveBlending">#</a> THREE.SubtractiveBlending
-## <a name="THREE.BillboardBlending" href="#THREE.BillboardBlending">#</a> THREE.BillboardBlending
-## <a name="THREE.ReverseSubtractiveBlending" href="#THREE.ReverseSubtractiveBlending">#</a> THREE.ReverseSubtractiveBlending
 
 ## <a name="THREE.LineBasicMaterial" href="#THREE.LineBasicMaterial">#</a> THREE.LineBasicMaterial
+(extends THREE.Material)
 
 * __Properties__
 
@@ -480,6 +493,7 @@ TODO: We need to find a better name for this one.
   * vertexColors
 
 ## <a name="THREE.MeshBasicMaterial" href="#THREE.MeshBasicMaterial">#</a> THREE.MeshBasicMaterial
+(extends THREE.Material)
 
 * __Properties__
 
@@ -504,6 +518,7 @@ TODO: We need to find a better name for this one.
   * skinning
 
 ## <a name="THREE.MeshDepthMaterial" href="#THREE.MeshDepthMaterial">#</a> THREE.MeshDepthMaterial
+(extends THREE.Material)
 
 * __Properties__
 
@@ -518,6 +533,7 @@ TODO: We need to find a better name for this one.
 ## <a name="THREE.MeshFaceMaterial" href="#THREE.MeshFaceMaterial">#</a> THREE.MeshFaceMaterial
 
 ## <a name="THREE.MeshLambertMaterial" href="#THREE.MeshLambertMaterial">#</a> THREE.MeshLambertMaterial
+(extends THREE.Material)
 
 * __Properties__
 
@@ -542,6 +558,7 @@ TODO: We need to find a better name for this one.
   * skinning
 
 ## <a name="THREE.MeshNormalMaterial" href="#THREE.MeshNormalMaterial">#</a> THREE.MeshNormalMaterial
+(extends THREE.Material)
 
 * __Properties__
 
@@ -554,6 +571,7 @@ TODO: We need to find a better name for this one.
   * wireframeLinewidth
 
 ## <a name="THREE.MeshPhongMaterial" href="#THREE.MeshPhongMaterial">#</a> THREE.MeshPhongMaterial
+(extends THREE.Material)
 
 * __Properties__
 
@@ -576,6 +594,7 @@ TODO: We need to find a better name for this one.
   * skinning
 
 ## <a name="THREE.MeshShaderMaterial" href="#THREE.MeshShaderMaterial">#</a> THREE.MeshShaderMaterial
+(extends THREE.Material)
 
 * __Properties__
 
@@ -595,6 +614,7 @@ TODO: We need to find a better name for this one.
   * skinning
 
 ## <a name="THREE.ParticleBasicMaterial" href="#THREE.ParticleBasicMaterial">#</a> THREE.ParticleBasicMaterial
+(extends THREE.Material)
 
 * __Properties__
 
@@ -609,6 +629,7 @@ TODO: We need to find a better name for this one.
   * vertexColors
 
 ## <a name="THREE.ParticleCanvasMaterial" href="#THREE.ParticleCircleMaterial">#</a> THREE.ParticleCanvasMaterial
+(extends THREE.Material)
 
 * __Properties__
 
@@ -618,6 +639,7 @@ TODO: We need to find a better name for this one.
   * blending
 
 ## <a name="THREE.ParticleDOMMaterial" href="#THREE.ParticleDOMMaterial">#</a> THREE.ParticleDOMMaterial
+(extends THREE.Material)
 
 * __Properties__
 
@@ -632,25 +654,12 @@ TODO: We need to find a better name for this one.
 ## <a name="THREE.SphericalRefractionMapping" href="#THREE.SphericalRefractionMapping">#</a> THREE.SphericalRefractionMapping
 ## <a name="THREE.UVMapping" href="#THREE.UVMapping">#</a> THREE.UVMapping
 
-## <a name="Uniforms" href="#Uniforms">#</a> Uniforms
+## <a name="THREE.UniformsUtils" href="#THREE.UniformsUtils">#</a> THREE.UniformsUtils
 
 * __Properties__
 
-  * clone
   * merge
-
-## <a name="THREE.RenderTarget" href="#THREE.RenderTarget">#</a> THREE.RenderTarget
-
-* __Properties__
-
-  * width
-  * height
-  * wrapS
-  * wrapT
-  * magFilter
-  * minFilter
-  * format
-  * type
+  * clone
 
 ## <a name="THREE.Texture" href="#THREE.Texture">#</a> THREE.Texture
 
@@ -939,3 +948,16 @@ TODO: We need to find a better name for this one.
   * enableScissorTest `( enable <Boolean> )`
   * enableDepthBufferWrite `( enable <Boolean> )`
   * supportsVertexTextures
+
+## <a name="THREE.WebGLRenderTarget" href="#THREE.WebGLRenderTarget">#</a> THREE.WebGLRenderTarget
+
+* __Properties__
+
+  * width
+  * height
+  * wrapS
+  * wrapT
+  * magFilter
+  * minFilter
+  * format
+  * type
