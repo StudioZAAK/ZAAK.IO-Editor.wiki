@@ -33,5 +33,18 @@ There is also the world matrix and the parent-child hierarchy. This is propagate
 
 Now most of the object types inherit from **Object3D**, so if your object isn't doing what you expected it probably because **this.updateMatrix** is over-writing your settings!
 
+Here is an example of two different ways of setting the orientation and position of an object:
+### Method 1: using the Object3D members
+		your_object.position = start_position;
+		your_object.useQuaternion  = true;
+		your_object.quaternion = quaternion;
+		your_object.updateMatrix();
+
+### Method 2: Manually setting the matrix
+
+		your_object.matrix.setRotationFromQuaternion(quaternion);
+		your_object.matrix.setPosition(start_position);
+		your_object.matrixAutoUpdate = false;
+
 I hope this helps.
 renegademaster88
