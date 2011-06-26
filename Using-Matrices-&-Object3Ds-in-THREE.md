@@ -23,7 +23,7 @@ If you change the scale of the object manually be sure to update **this.boundRad
 
 if **this.matrixAutoUpdate** is **true **then at render time **this.updateMatrix** is called automatically so you don't need to call it yourself.
 
-There is also the world matrix and the parent-child hierarchy. This is propagates the parents **this.matrix **to its children, and is dependent on** this.matrixWorldNeedsUpdate **being true in for the propagation to occur during the **this.update** call.
+There is also the world matrix and the parent-child hierarchy. This is propagates the parents **this.matrix** to its children, and is dependent on **this.matrixWorldNeedsUpdate** being true in for the propagation to occur during the **this.update** call.
 
 Now most of the object types inherit from **Object3D**, so if your object isn't doing what you expected it probably because **this.updateMatrix** is over-writing your settings!
 
