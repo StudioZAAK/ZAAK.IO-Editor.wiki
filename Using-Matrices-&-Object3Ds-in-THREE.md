@@ -21,7 +21,7 @@ Now if you want to manually configure **this.matrix** using **Matrix4** methods,
 
 If you change the scale of the object manually be sure to update **this.boundRadiusScale** with the changes also.
 
-if** this.matrixAutoUpdate** is **true **then at render time **this.updateMatrix** is called automatically so you don't need to call it yourself.
+if **this.matrixAutoUpdate** is **true **then at render time **this.updateMatrix** is called automatically so you don't need to call it yourself.
 
 There is also the world matrix and the parent-child hierarchy. This is propagates the parents **this.matrix **to its children, and is dependent on** this.matrixWorldNeedsUpdate **being true in for the propagation to occur during the **this.update** call.
 
