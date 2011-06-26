@@ -21,7 +21,7 @@ When updateMatrix is called the Object3Ds matrix is set according to those varia
 
 if this is **true **it will use **this.quaternion** instead of **this.rotation**  to set the objects orientation - **this.rotation** will do nothing.
 
-Now if you want to manually configure **this.matrix** using **Matrix4** methods, then you need to make sure **this.matrixAutoUpdate** is **false** and that you _don't _call **this.updateMatrix**. Otherwise all your settings will be over-ridden and your object will _do nothing_.
+Now if you want to manually configure **this.matrix** using **Matrix4** methods, then you need to make sure **this.matrixAutoUpdate** is **false** and that you _don't_ call **this.updateMatrix**. Otherwise all your settings will be over-ridden and your object will _do nothing_.
 
 If you change the scale of the object manually be sure to update **this.boundRadiusScale** with the changes also.
 
