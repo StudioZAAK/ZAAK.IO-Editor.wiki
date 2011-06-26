@@ -8,8 +8,11 @@ The Object3D class has its own matrix:
 and contains within itself:
 
 **this.position**
+
 **this.quaternion**
+
 **this.rotation**
+
 **this.scale**
 
 When updateMatrix is called the Object3Ds matrix is set according to those variables, and the following boolean:
