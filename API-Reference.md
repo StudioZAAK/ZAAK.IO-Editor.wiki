@@ -47,14 +47,12 @@ Albeit the API is getting more and more stable there are some parts that will st
   * updateProjectionMatrix `()`
   * update `( parentMatrixWorld <THREE.Matrix4>, forceUpdate <Boolean>, camera <THREE.Camera> )`
 
-## <a name="THREE.QuakeCamera" href="#THREE.QuakeCamera">#</a> THREE.QuakeCamera
+## <a name="THREE.FirstPersonCamera" href="#THREE.FirstPersonCamera">#</a> THREE.FirstPersonCamera
 (extends <a href="#THREE.Object3D">THREE.Object3D</a>, extends <a href="#THREE.Camera">THREE.Camera</a>)
-
-TODO: We need to find a better name for this one.
 
 * __Constructor__
 
-  * `( parameters <JSON> )`
+  * `( parameters <Object> )`
 
 * __Properties__
 
@@ -264,19 +262,24 @@ TODO: We need to find a better name for this one.
 
   * parent `<THREE.Object3D>`
   * children `<THREE.Object3D>`
+  * up `<THREE.Vector3>`
   * position `<THREE.Vector3>`
   * rotation `<THREE.Vector3>`
+  * eulerOrder `<String>`
   * scale `<THREE.Vector3>`
-  * up `<THREE.Vector3>`
-  * matrix
-  * matrixWorld
-  * matrixRotationWorld
-  * matrixWorlNeedsUpdate `<Boolean>`
+  * dynamic `<Boolean>`
+  * doubleSided `<Boolean>`
+  * flipSided `<Boolean>`
+  * renderDepth `<Number>`
+  * matrix `<Matrix4>`
+  * matrixWorld `<Matrix4>`
+  * matrixRotationWorld `<Matrix4>`
   * matrixdAutoUpdate `<Boolean>`
-  * quaternion
+  * matrixWorlNeedsUpdate `<Boolean>`
+  * quaternion `<Quaternion>`
   * useQuaternion `<Boolean>`
-  * boundRadius
-  * boundRadiusScale
+  * boundRadius `<Number>`
+  * boundRadiusScale `<Number>`
   * visible `<Boolean>`
 
 * __Methods__
@@ -776,8 +779,6 @@ TODO: We need to find a better name for this one.
 
   * geometry
   * materials
-  * flipSided
-  * doubleSided
 
 ## <a name="THREE.SkinnedMesh" href="#THREE.SkinnedMesh">#</a> THREE.SkinnedMesh
 (extends THREE.Object3D, THREE.Mesh)
@@ -924,7 +925,7 @@ TODO: We need to find a better name for this one.
 
 * __Constructor__
 
-  * `( parameters <JSON> )`
+  * `( parameters <Object> )`
 
 * __Properties__
 
