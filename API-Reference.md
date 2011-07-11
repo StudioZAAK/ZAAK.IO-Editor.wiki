@@ -274,8 +274,8 @@ Albeit the API is getting more and more stable there are some parts that will st
   * matrix `<Matrix4>`
   * matrixWorld `<Matrix4>`
   * matrixRotationWorld `<Matrix4>`
-  * matrixdAutoUpdate `<Boolean>`
-  * matrixWorlNeedsUpdate `<Boolean>`
+  * matrixAutoUpdate `<Boolean>`
+  * matrixWorldNeedsUpdate `<Boolean>`
   * quaternion `<Quaternion>`
   * useQuaternion `<Boolean>`
   * boundRadius `<Number>`
