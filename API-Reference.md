@@ -240,7 +240,7 @@ Albeit the API is getting more and more stable there are some parts that will st
   * setRotationX `( theta <Number> )`
   * setRotationY `( theta <Number> )`
   * setRotationZ `( theta <Number> )`
-  * setRotAxis `( axis <THREE.Vector3>, angle <Number> )`
+  * setRotationAxis `( axis <THREE.Vector3>, angle <Number> )`
   * setPosition `( v <THREE.Vector3> )`
   * setRotationFromEuler `( v <THREE.Vector3> )`
   * setRotationFromQuaternion `( v <THREE.Quaternion> )`
