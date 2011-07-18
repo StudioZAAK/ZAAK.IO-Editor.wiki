@@ -26,7 +26,7 @@ The WebGLRenderer class provides all of the functionality needed to handle objec
 * `enableDepthBufferWrite(enable)` true/false, enables or disables writing to the depth buffer
 * `enableScissorTest(enable)` true/false, specifies if scissor test is enabled
 * `getContext()` returns the canvas's 3D context
-* `render(scene, camera, renderTarget, forceClear)` renders `scene` as viewed by `camera` onto the canvas element. If supplied, `renderTarget` must be a THREE.Texture object which will be rendererd onto instead of painting the canvas element. If `forceClear` is true then the canvas is cleared regardness of the `autoClear` value.
+* `render(scene, camera, renderTarget, forceClear)` renders `scene` as viewed by `camera` onto the canvas element. If supplied, `renderTarget` must be a THREE.WebGLRenderTarget object which will be rendererd onto instead of painting the canvas element. If `forceClear` is true then the canvas is cleared regardness of the `autoClear` value.
 * `setClearColor(color, alpha)` updates the canvas's clearColor RGBA values
 * `setClearColorHex(hex, alpha)` updates the canvas's clearColor RGBA values
 * `setFaceCulling(cullFace, frontFace)` if `cullFace` is not false, the face it specifies will be culled. `cullFace` values are "front" or "back", if `cullFace` is not false, "front", or "back" then both faces are culled. `frontFace` value can be "ccw" or "cw"
