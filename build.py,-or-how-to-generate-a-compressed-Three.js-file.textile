@@ -10,7 +10,7 @@ So how do we put all files into just one and make it smaller than the sum of the
 
 h2. build.py
 
-The build script is located in @utils/build.py@. As you might already have guessed, it's written in Python, so you'll need a working Python installation in order to execute it.
+The build script is located in @utils/build.py@. As you might already have guessed, it's written in Python, so you'll need a working Python 2.6 (or higher) installation in order to execute it.
 
 To create your first compressed Three.js file, simply chdir to the utils directory, and launch the script:
 
