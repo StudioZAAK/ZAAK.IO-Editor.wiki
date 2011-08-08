@@ -12,5 +12,17 @@
 *Components*
 "WebGLRenderer":https://github.com/mrdoob/three.js/wiki/WebGLRenderer
 
+h3. On the nets...
+
+*Articles*
+"Getting Started with Three.js":http://aerotwist.com/lab/getting-started-with-three-js/
+"An Introduction to Shaders - Part 1":http://aerotwist.com/lab/an-introduction-to-shaders-part-1/
+"An Introduction to Shaders - Part 2":http://aerotwist.com/lab/an-introduction-to-shaders-part-2/
+"Creating Particles with Three.js":http://aerotwist.com/lab/creating-particles-with-three-js/
+
 *Videos*
 "WebGL Camp 3, Altered Qualia Presentation":http://www.youtube.com/watch?v=Dir4KO9RdhM
+
+*Websites*
+"Learning Three.js":http://learningthreejs.com/
+"THREE.JS API Reference":http://threejs.org/ (with realtime search)
