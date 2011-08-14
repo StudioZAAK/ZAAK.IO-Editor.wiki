@@ -8,6 +8,7 @@
 "Getting Started":https://github.com/mrdoob/three.js/wiki/Getting-Started
 "Using Matrices and Object3D":https://github.com/mrdoob/three.js/wiki/Using-Matrices-&-Object3Ds-in-THREE
 "build.py, or how to generate a compressed Three.js file":https://github.com/mrdoob/three.js/wiki/build.py,-or-how-to-generate-a-compressed-Three.js-file
+"Text in Three.js":https://github.com/mrdoob/three.js/wiki/Text-in-Three.js
 
 *Components*
 "WebGLRenderer":https://github.com/mrdoob/three.js/wiki/WebGLRenderer
