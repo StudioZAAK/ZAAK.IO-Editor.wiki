@@ -6,6 +6,7 @@ The WebGLRenderer class provides all of the functionality needed to handle objec
 		canvas: document.createElement( 'canvas' ),
 		clearColor: 0x000000,
 		clearAlpha: 0,
+		maxLights: 4,
 		stencil: true
 	});
 
@@ -13,6 +14,7 @@ The WebGLRenderer class provides all of the functionality needed to handle objec
 * `canvas` if specified, the renderer will use this HTMLCanvasElement instead of creating a new one
 * `clearColor` defines the background color the scene will render with
 * `clearAlpha` defines the opacity of the scene's background color, range 0.0 (invisible) to 1.0 (opaque)
+* `maxLights` specifies how many total lights are allowed in the scene (divided evenly between point & directional lights)
 * `stencil` specifies if the WebGL context should enable the stencil buffer
 
 ### Properties
