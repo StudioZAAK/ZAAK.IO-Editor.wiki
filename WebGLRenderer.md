@@ -7,7 +7,8 @@ The WebGLRenderer class provides all of the functionality needed to handle objec
 		clearColor: 0x000000,
 		clearAlpha: 0,
 		maxLights: 4,
-		stencil: true
+		stencil: true,
+		preserveDrawingBuffer: false
 	});
 
 * `antialias` specifies whether or not antialiasing is enabled
@@ -16,6 +17,7 @@ The WebGLRenderer class provides all of the functionality needed to handle objec
 * `clearAlpha` defines the opacity of the scene's background color, range 0.0 (invisible) to 1.0 (opaque)
 * `maxLights` specifies how many total lights are allowed in the scene (divided evenly between point & directional lights)
 * `stencil` specifies if the WebGL context should enable the stencil buffer
+* `preserveDrawingBuffer` keep drawing buffer content after return from render function (see [WebGL specs](http://www.khronos.org/registry/webgl/specs/latest/#2.2))
 
 ### Properties
 * `data` holds information on the number of vertices and faces drawn in how many draw calls
