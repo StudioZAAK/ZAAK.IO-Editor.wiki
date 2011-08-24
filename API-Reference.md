@@ -39,6 +39,7 @@ Albeit the API is getting more and more stable there are some parts that will st
   * far `<Number>`
   * target `<THREE.Vector3>`
   * useTarget `<Boolean>`
+      - Defaults to true, if no target attribute is given an object is created at 0, 0, 0, which then will be followed.
   * matrixWorldInverse `<THREE.Matrix4>`
   * projectionMatrix `<THREE.Matrix4>`
 
