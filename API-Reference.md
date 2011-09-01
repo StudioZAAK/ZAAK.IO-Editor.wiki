@@ -796,30 +796,6 @@ Albeit the API is getting more and more stable there are some parts that will st
   * addBone
   * pose
 
-## <a name="THREE.Sound" href="#THREE.Sound">#</a> THREE.Sound
-(extends THREE.Object3D)
-
-* __Properties__
-
-  * isLoaded
-  * isAddedToDOM
-  * isPlaying
-  * duration
-  * radius
-  * volume
-  * domElement
-  * sources
-
-* __Methods__
-
-  * onLoad
-  * addToDOM
-  * play
-  * pause
-  * stop
-  * calculateVolumeAndPan
-  * update
-
 ## <a name="THREE.Scene" href="#THREE.Scene">#</a> THREE.Scene
 (extends THREE.Object3D)
 
@@ -827,7 +803,6 @@ Albeit the API is getting more and more stable there are some parts that will st
 
   * objects
   * lights
-  * sounds
   * fog
   * matrixAutoUpdate
 
@@ -891,19 +866,6 @@ Albeit the API is getting more and more stable there are some parts that will st
 * __Methods__
 
   * setSize
-  * render
-
-## <a name="THREE.SoundRenderer" href="#THREE.SoundRenderer">#</a> THREE.SoundRenderer
-
-* __Properties__
-
-  * volume
-  * domElement
-  * cameraPosition
-  * soundPosition
-
-* __Methods__
-
   * render
 
 ## <a name="THREE.SVGRenderer" href="#THREE.SVGRenderer">#</a> THREE.SVGRenderer
