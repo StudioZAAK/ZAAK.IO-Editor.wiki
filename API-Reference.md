@@ -950,6 +950,8 @@ Albeit the API is getting more and more stable there are some parts that will st
   * enableScissorTest `( enable <Boolean> )`
   * enableDepthBufferWrite `( enable <Boolean> )`
   * supportsVertexTextures
+  * deallocateObject `( object <Object3D> )`
+  * deallocateTexture `( texture <Texture> )`
 
 ## <a name="THREE.WebGLRenderTarget" href="#THREE.WebGLRenderTarget">#</a> THREE.WebGLRenderTarget
 
