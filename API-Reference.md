@@ -76,11 +76,9 @@ Albeit the API is getting more and more stable there are some parts that will st
 
 * __Properties__
 
-  * hex `<Number>`
   * r `<Number>`
   * g `<Number>`
   * b `<Number>`
-  * autoUpdate `<Boolean>`
 
 * __Methods__
 
@@ -88,9 +86,8 @@ Albeit the API is getting more and more stable there are some parts that will st
   * setRGB `( r <Number>, g <Number>, b <Number> )`
   * setHSV `( h <Number>, s <Number>, v <Number> )`
   * setHex `( hex <Number> )`
-  * updateHex `()`
-  * updateRGB `()`
-  * updateStyleString `()`
+  * getHex `()`
+  * getContextStyle `()`
   * clone `()`
 
 ## <a name="THREE.Edge" href="#THREE.Edge">#</a> THREE.Edge
