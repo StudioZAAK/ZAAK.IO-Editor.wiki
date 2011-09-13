@@ -54,4 +54,10 @@ This will serve files from the current directory at localhost under port 8000:
 
 http://localhost:8000/
 
+If you have Ruby installed, you can get the same result running this instead:
+
+```bash
+ruby -r webrick -e "s = WEBrick::HTTPServer.new(:Port => 8000, :DocumentRoot => Dir.pwd); trap('INT') { s.shutdown }; s.start"
+```
+
 Of course, you can use any other regular full-fledged web server like [Apache](http://www.apachefriends.org/en/xampp.html) or [nginx](http://nginx.org/).
