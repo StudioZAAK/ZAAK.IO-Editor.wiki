@@ -38,7 +38,7 @@ On Windows, the easiest is probably to create a special shortcut which has added
 
 The simplest probably is to use Python's built-in http server. 
 
-If you have installed [Python](http://python.org/), it should be enough to run this from a command line:
+If you have [Python](http://python.org/) installed, it should be enough to run this from a command line:
 
 ```bash
 # Python 2.x
@@ -54,4 +54,4 @@ This will serve files from the current directory at localhost under port 8000:
 
 http://localhost:8000/
 
-Of course, you can use any regular full-fledged web server like [Apache](http://www.apachefriends.org/en/xampp.html) or [nginx](http://nginx.org/).
+Of course, you can use any other regular full-fledged web server like [Apache](http://www.apachefriends.org/en/xampp.html) or [nginx](http://nginx.org/).
