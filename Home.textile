@@ -7,8 +7,8 @@
 "How to update things?":https://github.com/mrdoob/three.js/wiki/Updates
 "How to run things locally?":https://github.com/mrdoob/three.js/wiki/How-to-run-things-locally
 
-"What is requestAnimationFrame?":https://github.com/mrdoob/three.js/wiki/Some-patterns-used-in-examples
-"Why there are meta viewport tags?":https://github.com/mrdoob/three.js/wiki/Some-patterns-used-in-examples
+"Why do examples use requestAnimationFrame?":https://github.com/mrdoob/three.js/wiki/Some-patterns-used-in-examples
+"Why are there meta viewport tags in examples?":https://github.com/mrdoob/three.js/wiki/Some-patterns-used-in-examples
 
 *Articles*
 "Getting Started":https://github.com/mrdoob/three.js/wiki/Getting-Started
