@@ -24,6 +24,7 @@
 h3. On the nets...
 
 *Articles*
+"Introduction to Three.js":http://fhtr.org/BasicsOfThreeJS/
 "Getting Started with Three.js":http://aerotwist.com/lab/getting-started-with-three-js/
 "An Introduction to Shaders - Part 1":http://aerotwist.com/lab/an-introduction-to-shaders-part-1/
 "An Introduction to Shaders - Part 2":http://aerotwist.com/lab/an-introduction-to-shaders-part-2/
