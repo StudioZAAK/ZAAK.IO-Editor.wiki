@@ -167,7 +167,7 @@ Albeit the API is getting more and more stable there are some parts that will st
   * computeCentroids `()`
   * computeFaceNormals `( userVertexNormals <Boolean> )`
   * computeVertexNormals `()`
-  * computeTanges `()`
+  * computeTangents `()`
   * computeBoundingBox `()`
   * computeBoundingSphere `()`
 
@@ -258,6 +258,8 @@ Albeit the API is getting more and more stable there are some parts that will st
 
 * __Properties__
 
+  * name `<String>` 
+  * id `<Number>`
   * parent `<THREE.Object3D>`
   * children `<THREE.Object3D>`
   * up `<THREE.Vector3>`
@@ -891,12 +893,15 @@ Albeit the API is getting more and more stable there are some parts that will st
 
   * domElement `<HTMLElement>`
   * autoClear `<Boolean>`
+  * autoClearColor `<Boolean>`
+  * autoClearDepth `<Boolean>`
+  * autoClearStencil `<Boolean>`
   * sortObjects `<Boolean>`
   * context `<WebGLContext>`
 
 * __Methods__
 
-  * clear
+  * clear `( color <Boolean>, depth <Boolean>, stencil <Boolean> )`
   * render `( scene <THREE.Scene>, camera <THREE.Camera>, renderTarget <THREE.RenderTarget>, forceClear <Boolean> )`
   * setSize `( width <Number>, height <Number> )`
   * setScissor `( x <Number>, y <Number>, width <Number>, height <Number> )`
