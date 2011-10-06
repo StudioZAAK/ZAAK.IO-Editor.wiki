@@ -835,9 +835,9 @@ Albeit the API is getting more and more stable there are some parts that will st
 
 * __Methods__
 
-  * projectObjects
-  * projectScene
-  * unprojectVector
+  * projectObjects ( vector, camera )
+  * projectScene ( scene, camera, sort )
+  * unprojectVector ( vector, camera )
 
 ## <a name="THREE.CanvasRenderer" href="#THREE.CanvasRenderer">#</a> THREE.CanvasRenderer
 
@@ -850,11 +850,11 @@ Albeit the API is getting more and more stable there are some parts that will st
 
 * __Methods__
 
-  * setSize
-  * setClearColor
-  * setClearColorHex
-  * clear
-  * render
+  * setSize ( width, height )
+  * setClearColor ( color, opacity )
+  * setClearColorHex ( hex, opacity )
+  * clear ()
+  * render ( scene, camera )
 
 ## <a name="THREE.DOMRenderer" href="#THREE.DOMRenderer">#</a> THREE.DOMRenderer
 
