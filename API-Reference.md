@@ -29,7 +29,24 @@ Albeit the API is getting more and more stable there are some parts that will st
 
 * __Constructor__
 
-  * `( fov <Number>, aspect <Number>, near <Number>, far <Number>, target <THREE.Object3D> )`
+  * `()`
+
+* __Properties__
+
+  * matrixWorldInverse `<THREE.Matrix4>`
+  * projectionMatrix `<THREE.Matrix4>`
+
+* __Methods__
+
+  * update `( parentMatrixWorld <THREE.Matrix4>, forceUpdate <Boolean>, camera <THREE.Camera> )`
+
+
+## <a name="THREE.PerspectiveCamera" href="#THREE.PerspectiveCamera">#</a> THREE.PerspectiveCamera
+(extends <a href="#THREE.Object3D">THREE.Object3D</a>, <a href="#THREE.Camera">THREE.Camera</a>)
+
+* __Constructor__
+
+  * `( fov <Number>, aspect <Number>, near <Number>, far <Number> )`
 
 * __Properties__
 
@@ -37,36 +54,31 @@ Albeit the API is getting more and more stable there are some parts that will st
   * aspect `<Number>`
   * near `<Number>`
   * far `<Number>`
-  * target `<THREE.Vector3>`
-  * useTarget `<Boolean>`
-      - Defaults to **true**, if no target attribute is given an object is created at 0, 0, 0, which then will be followed.
-  * matrixWorldInverse `<THREE.Matrix4>`
-  * projectionMatrix `<THREE.Matrix4>`
 
 * __Methods__
 
   * updateProjectionMatrix `()`
-  * update `( parentMatrixWorld <THREE.Matrix4>, forceUpdate <Boolean>, camera <THREE.Camera> )`
 
-## <a name="THREE.FirstPersonCamera" href="#THREE.FirstPersonCamera">#</a> THREE.FirstPersonCamera
-(extends <a href="#THREE.Object3D">THREE.Object3D</a>, extends <a href="#THREE.Camera">THREE.Camera</a>)
+## <a name="THREE.OrthographicCamera" href="#THREE.OrthographicCamera">#</a> THREE.OrthographicCamera
+(extends <a href="#THREE.Object3D">THREE.Object3D</a>, <a href="#THREE.Camera">THREE.Camera</a>)
 
 * __Constructor__
 
-  * `( parameters <Object> )`
+  * `( left <Number>, right <Number>, top <Number>, bottom <Number>, near <Number>, far <Number> )`
 
 * __Properties__
 
-  * movementSpeed `<Number>`
-  * lookSpeed `<Number>`
-  * noFly `<Boolean>`
-  * lookVertical `<Boolean>`
-  * autoForward `<Boolean>`
-  * heightSpeed: `<Boolean>`
-  * heightCoef: `<Number>`
-  * heightMin: `<Number>`
-  * heightMax: `<Number>`
-  * domElement `<HTMLElement>`
+  * left `<Number>`
+  * right `<Number>`
+  * top `<Number>`
+  * bottom `<Number>`
+  * near `<Number>`
+  * far `<Number>`
+
+* __Methods__
+
+  * updateProjectionMatrix `()`
+
 
 ## <a name="THREE.Color" href="#THREE.Color">#</a> THREE.Color
 
@@ -284,8 +296,8 @@ Albeit the API is getting more and more stable there are some parts that will st
 
 * __Methods__
 
-  * addChild
-  * removeChild
+  * add
+  * remove
   * updateMatrix
   * update
 
@@ -317,13 +329,14 @@ Albeit the API is getting more and more stable there are some parts that will st
 
 * __Properties__
 
-  * origin
-  * direction
+  * origin `<THREE.Vector3>`
+  * direction `<THREE.Vector3>`
 
 * __Methods__
 
-  * intersectScene
-  * intersectObject
+  * intersectScene `( scene <THREE.Scene> )`
+  * intersectObjects `( objects <Array> )`
+  * intersectObject `( object <THREE.Object3D> )`
 
 ## <a name="THREE.Rectangle" href="#THREE.Rectangle">#</a> THREE.Rectangle
 
@@ -807,14 +820,8 @@ Albeit the API is getting more and more stable there are some parts that will st
 
 * __Methods__
 
-  * addChild
-  * addChildRecurse
-  * removeChild
-  * removeChildRecurse
-  * addObject
-  * removeObject
-  * addLight
-  * removeLight
+  * add
+  * remove
 
 ## <a name="THREE.Fog" href="#THREE.Fog">#</a> THREE.Fog
 
