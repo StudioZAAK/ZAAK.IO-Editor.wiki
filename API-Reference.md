@@ -39,6 +39,7 @@ Albeit the API is getting more and more stable there are some parts that will st
 * __Methods__
 
   * update `( parentMatrixWorld <THREE.Matrix4>, forceUpdate <Boolean>, camera <THREE.Camera> )`
+  * lookAt `( target <THREE.Vector3> )`
 
 
 ## <a name="THREE.PerspectiveCamera" href="#THREE.PerspectiveCamera">#</a> THREE.PerspectiveCamera
