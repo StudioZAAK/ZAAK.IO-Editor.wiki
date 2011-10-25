@@ -487,7 +487,7 @@ Albeit the API is getting more and more stable there are some parts that will st
 
 ## <a name="THREE.Material" href="#THREE.Material">#</a> THREE.Material
 
-## <a name="THREE.FlatShadding" href="#THREE.FlatShadding">#</a> THREE.FlatShadding
+## <a name="THREE.FlatShading" href="#THREE.FlatShading">#</a> THREE.FlatShading
 ## <a name="THREE.SmoothShading" href="#THREE.SmoothShading">#</a> THREE.SmoothShading
 
 ## <a name="THREE.NormalBlending" href="#THREE.NormalBlending">#</a> THREE.NormalBlending
