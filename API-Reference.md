@@ -1,4 +1,4 @@
-We'll try to update this page as much as we can. However, bear in mind that the library is still in development and chances are there may be some API changes from revision to revision.
+We try to update this page as much as we can. However, bear in mind that the library is still in development and chances are there may be some API changes from revision to revision.
 
 ## <a name="THREE.Camera" href="#THREE.Camera">#</a> THREE.Camera
 (extends <a href="#THREE.Object3D">THREE.Object3D</a>)
