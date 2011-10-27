@@ -1,29 +1,5 @@
 Albeit the API is getting more and more stable there are some parts that will still change. Animation is still WIP, Materials are likely to change in the near future too.
 
-## <a name="THREE.Animation" href="#THREE.Animation">#</a> THREE.Animation
-
-* __Constructor__
-
-  * `( root, data, interpolationType, JITCompile )`
-
-* __Methods__
-
-  * play `( loop <Boolean>, startTimeMS <Number> )`
-  * pause `()`
-  * stop `()`
-  * update `( deltaTimeMS <Number> )`
-
-## <a name="THREE.AnimationHandler" href="#THREE.AnimationHandler">#</a> THREE.AnimationHandler
-
-* __Methods__
-
-  * update `( deltaTimeMS <Number> )`
-  * addToUpdate `( animation )`
-  * removeFromUpdate `( animation )`
-  * add `( data )`
-  * get `( name )`
-  * parse `( root )`
-
 ## <a name="THREE.Camera" href="#THREE.Camera">#</a> THREE.Camera
 (extends <a href="#THREE.Object3D">THREE.Object3D</a>)
 
@@ -937,3 +913,106 @@ Albeit the API is getting more and more stable there are some parts that will st
   * minFilter
   * format
   * type
+
+# Extras
+
+## <a name="THREE.Animation" href="#THREE.Animation">#</a> THREE.Animation
+
+* __Constructor__
+
+  * `( root, data, interpolationType, JITCompile )`
+
+* __Methods__
+
+  * play `( loop <Boolean>, startTimeMS <Number> )`
+  * pause `()`
+  * stop `()`
+  * update `( deltaTimeMS <Number> )`
+
+## <a name="THREE.AnimationHandler" href="#THREE.AnimationHandler">#</a> THREE.AnimationHandler
+
+* __Methods__
+
+  * update `( deltaTimeMS <Number> )`
+  * addToUpdate `( animation )`
+  * removeFromUpdate `( animation )`
+  * add `( data )`
+  * get `( name )`
+  * parse `( root )`
+
+## <a name="THREE.CubeGeometry" href="#THREE.CubeGeometry">#</a> THREE.CubeGeometry
+(extends <a href="#THREE.Geometry">THREE.Geometry</a>)
+
+* __Constructor__
+
+  * `( width <Number>, height <Number>, depth <Number>, segmentsWidth <Number>, segmentsHeight <Number>, segmentsDepth <Number>, materials <Array>, sides <Object> )`
+
+## <a name="THREE.CylinderGeometry" href="#THREE.CylinderGeometry">#</a> THREE.CylinderGeometry
+(extends <a href="#THREE.Geometry">THREE.Geometry</a>)
+
+* __Constructor__
+
+  * `( radiusTop <Number>, radiusBottom <Number>, height <Number>, segmentsRadius <Number>, segmentsHeight <Number>, openEnded <Boolean> )`
+
+## <a name="THREE.ExtrudeGeometry" href="#THREE.ExtrudeGeometry">#</a> THREE.ExtrudeGeometry
+(extends <a href="#THREE.Geometry">THREE.Geometry</a>)
+
+* __Constructor__
+
+  * `( shapes <Array>, options <Object> )`
+
+## <a name="THREE.IcosahedronGeometry" href="#THREE.IcosahedronGeometry">#</a> THREE.IcosahedronGeometry
+(extends <a href="#THREE.Geometry">THREE.Geometry</a>)
+
+* __Constructor__
+
+  * `( subdivisions <Number> )`
+
+## <a name="THREE.LatheGeometry" href="#THREE.LatheGeometry">#</a> THREE.LatheGeometry
+(extends <a href="#THREE.Geometry">THREE.Geometry</a>)
+
+* __Constructor__
+
+  * `( points <Array>, steps <Number>, angle <Number> )`
+
+## <a name="THREE.OctahedronGeometry" href="#THREE.OctahedronGeometry">#</a> THREE.OctahedronGeometry
+(extends <a href="#THREE.Geometry">THREE.Geometry</a>)
+
+* __Constructor__
+
+  * `( radius <Number>, detail <Number> )`
+
+## <a name="THREE.PlaneGeometry" href="#THREE.PlaneGeometry">#</a> THREE.PlaneGeometry
+(extends <a href="#THREE.Geometry">THREE.Geometry</a>)
+
+* __Constructor__
+
+  * `( width <Number>, height <Number>, segmentsWidth <Number>, segmentsHeight <Number> )`
+
+## <a name="THREE.SphereGeometry" href="#THREE.SphereGeometry">#</a> THREE.SphereGeometry
+(extends <a href="#THREE.Geometry">THREE.Geometry</a>)
+
+* __Constructor__
+
+  * `( radius <Number>, segmentsWidth <Number>, segmentsHeight <Number> )`
+
+## <a name="THREE.TextGeometry" href="#THREE.TextGeometry">#</a> THREE.TextGeometry
+(extends <a href="#THREE.Geometry">THREE.Geometry</a>)
+
+* __Constructor__
+
+  * `( text <String>, parameters <Object> )`
+
+## <a name="THREE.TorusGeometry" href="#THREE.TorusGeometry">#</a> THREE.TorusGeometry
+(extends <a href="#THREE.Geometry">THREE.Geometry</a>)
+
+* __Constructor__
+
+  * `( radius <Number>, tube <Number>, segmentsR <Number>, segmentsT <Number, arc <Number> )`
+
+## <a name="THREE.TorusKnotGeometry" href="#THREE.TorusKnotGeometry">#</a> THREE.TorusKnotGeometry
+(extends <a href="#THREE.Geometry">THREE.Geometry</a>)
+
+* __Constructor__
+
+  * `( radius <Number>, tube <Number>, segmentsR <Number>, segmentsT <Number, p <Number>, q <Number>, heightScale <Number> )`
