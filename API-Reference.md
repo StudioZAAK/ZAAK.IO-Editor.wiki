@@ -17,7 +17,6 @@ We try to update this page as much as we can. However, bear in mind that the lib
   * update `( parentMatrixWorld <THREE.Matrix4>, forceUpdate <Boolean>, camera <THREE.Camera> )`
   * lookAt `( target <THREE.Vector3> )`
 
-
 ## <a name="THREE.PerspectiveCamera" href="#THREE.PerspectiveCamera">#</a> THREE.PerspectiveCamera
 (extends <a href="#THREE.Object3D">THREE.Object3D</a>, <a href="#THREE.Camera">THREE.Camera</a>)
 
@@ -56,6 +55,16 @@ We try to update this page as much as we can. However, bear in mind that the lib
 
   * updateProjectionMatrix `()`
 
+## <a name="THREE.TrackballCamera" href="#THREE.TrackballCamera">#</a> THREE.TrackballCamera (extends <a href="#THREE.Camera">THREE.Camera</a>)
+
+* __Constructor__
+
+  * `(params)` (documented in extras/cameras/TrackballCamera.js)
+
+* __Methods__
+
+  * update `( parentMatrixWorld <THREE.Matrix4>, forceUpdate <Boolean>, camera <THREE.Camera> )`
+  * ...
 
 ## <a name="THREE.Color" href="#THREE.Color">#</a> THREE.Color
 
