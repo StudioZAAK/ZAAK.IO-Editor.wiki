@@ -797,7 +797,7 @@ We try to update this page as much as we can. However, bear in mind that the lib
 
 * __Methods__
 
-  * add
+  * add (We've also seen addObject() and addChild(). What is the difference? From looking at Scene.js, addObject() is an alias for addChild() ... and add() no longer exists? "addLight()" is also an alias for "addChild()".)
   * remove
 
 ## <a name="THREE.Fog" href="#THREE.Fog">#</a> THREE.Fog
