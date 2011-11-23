@@ -23,23 +23,22 @@ skinning uses the same indices as vertices
 
 ### Examples
 
-	var model = {
+	{
+		"metadata": { "formatVersion" : 3 },	
 		
-		'version' : 2,
-		
-		'materials': [ {
+		"materials": [ {
 			"DbgColor" : 0xeeeeee,
 			"DbgIndex" : 0,
 			"DbgName" : "dummy",
 			"colorDiffuse" : [ 1, 0, 0 ],
 		} ],
 
-		'vertices': [ 0,0,0, 0,0,1, 1,0,1, 1,0,0, … ],
-		'normals':  [ 0,1,0, … ],
-		'colors':   [ 1,0,0, 0,1,0, 0,0,1, 1,1,0, … ],
-		'uvs':      [ [ 0,0, 0,1, 1,0, 1,1 ], …  ],
+		"vertices": [ 0,0,0, 0,0,1, 1,0,1, 1,0,0, … ],
+		"normals":  [ 0,1,0, … ],
+		"colors":   [ 1,0,0, 0,1,0, 0,0,1, 1,1,0, … ],
+		"uvs":      [ [ 0,0, 0,1, 1,0, 1,1 ], …  ],
 
-		'faces': [ 
+		"faces": [ 
 
 			// triangle
 			// 00 00 00 00 = 0
@@ -88,9 +87,7 @@ skinning uses the same indices as vertices
 			255, 0,1,2,3, 0, 0, 0,1,2,3, 0, 0,1,2,3, 0, 0,1,2,3,
 		]
 
-	};
-
-	postMessage( model );
+	}
 
 ### Core
 
@@ -130,9 +127,9 @@ skinning uses the same indices as vertices
 
 ### Reader
 
-	function parse() {
+	function parse( json ) {
 
-		if ( json.version === undefined || json.version != 2 ) {
+		if ( json.metadata === undefined || json.metadata.formatVersion === undefined || json.metadata.formatVersion !== 3 ) {
 
 			console.error( 'Deprecated file format.' );
 			return;
