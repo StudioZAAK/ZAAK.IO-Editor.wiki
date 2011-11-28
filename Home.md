@@ -1,5 +1,5 @@
 [[API Reference]]
-[[JSON Model format 2.0]]
+[[JSON Model format 3.0]]
 
 *F.A.Q.*
 "Which import format / exporter should I use?":https://github.com/mrdoob/three.js/issues/580
