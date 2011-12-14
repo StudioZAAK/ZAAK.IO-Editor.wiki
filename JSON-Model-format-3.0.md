@@ -27,7 +27,7 @@ skinning uses the same indices as vertices
 		"metadata": { "formatVersion" : 3 },	
 		
 		"materials": [ {
-			"DbgColor" : 0xeeeeee,
+			"DbgColor" : 15658734, // => 0xeeeeee
 			"DbgIndex" : 0,
 			"DbgName" : "dummy",
 			"colorDiffuse" : [ 1, 0, 0 ],
