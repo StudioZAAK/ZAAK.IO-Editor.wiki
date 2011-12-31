@@ -38,3 +38,4 @@ h3. On the nets...
 "Learning Three.js":http://learningthreejs.com/
 "THREE.JS API Reference":http://threejs.org/ (with realtime search)
 "ThreeBuilds":http://chandler.prallfamily.com/threebuilds/
+"Guida a ThreeJS":http://www.html5answer.netsons.org/indice/#threejs (italian)
