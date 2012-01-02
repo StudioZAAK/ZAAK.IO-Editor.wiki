@@ -11,6 +11,7 @@ We try to update this page as much as we can. However, bear in mind that the lib
 
   * matrixWorldInverse `<THREE.Matrix4>`
   * projectionMatrix `<THREE.Matrix4>`
+  * projectionMatrixInverse `<THREE.Matrix4>`
 
 * __Methods__
 
