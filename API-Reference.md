@@ -14,7 +14,6 @@ We try to update this page as much as we can. However, bear in mind that the lib
 
 * __Methods__
 
-  * update `( parentMatrixWorld <THREE.Matrix4>, forceUpdate <Boolean>, camera <THREE.Camera> )`
   * lookAt `( target <THREE.Vector3> )`
 
 ## <a name="THREE.PerspectiveCamera" href="#THREE.PerspectiveCamera">#</a> THREE.PerspectiveCamera
@@ -259,7 +258,7 @@ We try to update this page as much as we can. However, bear in mind that the lib
   * name `<String>` 
   * id `<Number>`
   * parent `<THREE.Object3D>`
-  * children `<THREE.Object3D>`
+  * children `<Array>`
   * up `<THREE.Vector3>`
   * position `<THREE.Vector3>`
   * rotation `<THREE.Vector3>`
@@ -269,6 +268,7 @@ We try to update this page as much as we can. However, bear in mind that the lib
   * doubleSided `<Boolean>`
   * flipSided `<Boolean>`
   * renderDepth `<Number>`
+  * rotationAutoUpdate `<Boolean>`
   * matrix `<Matrix4>`
   * matrixWorld `<Matrix4>`
   * matrixRotationWorld `<Matrix4>`
@@ -279,13 +279,22 @@ We try to update this page as much as we can. However, bear in mind that the lib
   * boundRadius `<Number>`
   * boundRadiusScale `<Number>`
   * visible `<Boolean>`
+  * castShadow `<Boolean>`
+  * receiveShadow `<Boolean>`
+  * frustumCulled `<Boolean>`
 
 * __Methods__
 
-  * add
-  * remove
-  * updateMatrix
-  * update
+  * translate `( distance <Number>, axis <THREE.Vector3> )`
+  * translateX `( distance <Number> )`
+  * translateY `( distance <Number> )`
+  * translateZ `( distance <Number> )`
+  * lookAt `( vector <THREE.Vector3> )`
+  * add `( object <THREE.Object3D> )`
+  * remove `( object <THREE.Object3D> )`
+  * getChildByName `( name <String>, doRecurse <Boolean> )`
+  * updateMatrix `()`
+  * updateMatrixWorld `( force <Boolean> )`
 
 ## <a name="THREE.Quaternion" href="#THREE.Quaternion">#</a> THREE.Quaternion
 
