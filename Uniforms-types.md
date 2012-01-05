@@ -23,6 +23,9 @@ var uniformsExample = {
 "uFloatArray"  : { type: "fv1", value: [ 0.1, 0.2, 0.3, 0.4, 0.5 ] },    // float array (plain)
 "uFloatArray3" : { type: "fv",  value: [ 0.1, 0.2, 0.3, 0.4, 0.5, 0.6 ] }, // float array (vec3)
 
+"uVec2Array" : { type: "v2v", value: [ new THREE.Vector2( 0.1, 0.2 ), 
+                                       new THREE.Vector2( 0.4, 0.5 ) ] }, // Vector2 array
+
 "uVec3Array" : { type: "v3v", value: [ new THREE.Vector3( 0.1, 0.2, 0.3 ), 
                                        new THREE.Vector3( 0.4, 0.5, 0.6 ) ] }, // Vector3 array
 
@@ -55,6 +58,7 @@ uniform samplerCube uTexCube;
 uniform float uFloatArray[ 5 ];
 uniform vec3 uFloatArray3[ 2 ];
 
+uniform vec2 uVec2Array[ 2 ];
 uniform vec3 uVec3Array[ 2 ];
 
 uniform mat4 uMat4Array[ 2 ];
