@@ -29,6 +29,9 @@ var uniformsExample = {
 "uVec3Array" : { type: "v3v", value: [ new THREE.Vector3( 0.1, 0.2, 0.3 ), 
                                        new THREE.Vector3( 0.4, 0.5, 0.6 ) ] }, // Vector3 array
 
+"uVec4Array" : { type: "v4v", value: [ new THREE.Vector4( 0.1, 0.2, 0.3, 0.4 ), 
+                                       new THREE.Vector4( 0.4, 0.5, 0.6, 0.7 ) ] }, // Vector4 array
+
 "uMat4Array" : { type: "m4v", value: [ new THREE.Matrix4(), new THREE.Matrix4() ] }, // Matrix4 array
 
 "uTexArray" : { type: "tv", value: 2, texture: [ new THREE.Texture(), new THREE.Texture() ] } // texture array (regular)
@@ -60,6 +63,7 @@ uniform vec3 uFloatArray3[ 2 ];
 
 uniform vec2 uVec2Array[ 2 ];
 uniform vec3 uVec3Array[ 2 ];
+uniform vec4 uVec4Array[ 2 ];
 
 uniform mat4 uMat4Array[ 2 ];
 
