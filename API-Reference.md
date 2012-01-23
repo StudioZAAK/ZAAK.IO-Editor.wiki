@@ -401,22 +401,22 @@ We try to update this page as much as we can. However, bear in mind that the lib
 
 * __Methods__
 
-  * set
-  * copy
-  * add
-  * addSelf
+  * set `( x <Number>, y <Number>, z <Number> )`
+  * copy `( source <THREE.Vector3> )`
+  * add `( vector1 <THREE.Vector3>, vector2 <THREE.Vector3> )`
+  * addSelf `( vector2 <THREE.Vector3> )`
   * addScalar
-  * sub
-  * subSelf
+  * sub `( vector1 <THREE.Vector3>, vector2 <THREE.Vector3> )`
+  * subSelf `( vector2 <THREE.Vector3> )`
   * cross
   * crossSelf
-  * multiply
-  * multiplySelf
+  * multiply `( vector1 <THREE.Vector3>, vector2 <THREE.Vector3> )`
+  * multiplySelf `( vector2 <THREE.Vector3> )`
   * multiplyScalar
   * divideSelf
   * divideScalar
   * negate
-  * distanceTo
+  * distanceTo `( target <THREE.Vector3> )`
   * distanceToSquared
   * length
   * lengthSq
@@ -424,7 +424,7 @@ We try to update this page as much as we can. However, bear in mind that the lib
   * normalize
   * setLength
   * isZero
-  * clone
+  * clone `()`
 
 ## <a name="THREE.Vector4" href="#THREE.Vector4">#</a> THREE.Vector4
 
