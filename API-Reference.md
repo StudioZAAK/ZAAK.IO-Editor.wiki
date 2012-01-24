@@ -405,16 +405,16 @@ We try to update this page as much as we can. However, bear in mind that the lib
   * copy `( source <THREE.Vector3> )`
   * add `( vector1 <THREE.Vector3>, vector2 <THREE.Vector3> )`
   * addSelf `( vector2 <THREE.Vector3> )`
-  * addScalar
+  * addScalar `( factor <Number> )`
   * sub `( vector1 <THREE.Vector3>, vector2 <THREE.Vector3> )`
   * subSelf `( vector2 <THREE.Vector3> )`
   * cross
   * crossSelf
   * multiply `( vector1 <THREE.Vector3>, vector2 <THREE.Vector3> )`
   * multiplySelf `( vector2 <THREE.Vector3> )`
-  * multiplyScalar
-  * divideSelf
-  * divideScalar
+  * multiplyScalar `( factor <Number> )` (only *Self)
+  * divideSelf `( vector2 <THREE.Vector3> )`
+  * divideScalar `( factor <Number> )` (only *Self)
   * negate
   * distanceTo `( target <THREE.Vector3> )`
   * distanceToSquared
