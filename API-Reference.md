@@ -133,6 +133,7 @@ We try to update this page as much as we can. However, bear in mind that the lib
   * c `<Number>`
   * d `<Number>`
   * vertexNormals `[ <THREE.Vector3>, <THREE.Vector3>, <THREE.Vector3>, <THREE.Vector3> ]`
+  * normal `<THREE.Vector3>`
   * color `<THREE.Color>`
   * vertexColors `[ <THREE.Color>, <THREE.Color>, <THREE.Color>, <THREE.Color> ]`
   * vertexTangents `<Array>`
