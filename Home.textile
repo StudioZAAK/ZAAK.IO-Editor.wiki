@@ -28,6 +28,8 @@
 h3. On the nets...
 
 *Articles*
+"Animated selective glow in Three.js":http://bkcore.com/blog/3d/webgl-three-js-animated-selective-glow.html
+"Max to Three.js workflow tips and tricks":http://bkcore.com/blog/3d/webgl-three-js-workflow-tips.html
 "On the twelfth day of Xmas, take a whirlwind look at Three.js":http://www.12devsofxmas.co.uk/2012/01/webgl-and-three-js/ by "Paul King":http://github.com/nrocy
 "Introduction to Three.js":http://fhtr.org/BasicsOfThreeJS/ by "Ilmari Heikkinen":https://github.com/kig/
 "Getting Started with Three.js":http://aerotwist.com/lab/getting-started-with-three-js/ by "Paul Lewis":https://github.com/paullewis/
