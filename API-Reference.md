@@ -1,4 +1,6 @@
-We try to update this page as much as we can. However, bear in mind that the library is still in development and chances are there may be some API changes from revision to revision.
+API documentation focus has moved from this page to the [Sphinx documentation](http://mrdoob.github.com/three.js/docs/48/), as of December 2011. Although this page is still a useful reference, if you would like to contribute to API documentation, please add to the Sphinx documentation.
+
+Bear in mind that the library is still in development and chances are there may be some API changes from revision to revision.
 
 ## <a name="THREE.Camera" href="#THREE.Camera">#</a> THREE.Camera
 (extends <a href="#THREE.Object3D">THREE.Object3D</a>)
