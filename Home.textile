@@ -40,8 +40,14 @@ h3. On the nets...
 *Videos*
 "WebGL Camp 3, Altered Qualia Presentation":http://www.youtube.com/watch?v=Dir4KO9RdhM
 
+*Tools*
+"Three.js Inspector":http://zz85.github.com/zz85-bookmarklets/threelabs.html
+"ThreeFab":http://blackjk3.github.com/threefab/
+"ThreeNodes.js":http://idflood.github.com/ThreeNodes.js/public/index.html
+
 *Websites*
+"Three.js doc":http://threejsdoc.appspot.com/doc/index.html
+"Guida a ThreeJS":http://www.html5answer.netsons.org/indice/#threejs (italian)
+"ThreeBuilds":http://chandler.prallfamily.com/threebuilds/
 "Learning Three.js":http://learningthreejs.com/
 "THREE.JS API Reference":http://threejs.org/ (with realtime search)
-"ThreeBuilds":http://chandler.prallfamily.com/threebuilds/
-"Guida a ThreeJS":http://www.html5answer.netsons.org/indice/#threejs (italian)
