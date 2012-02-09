@@ -925,14 +925,18 @@ We try to update this page as much as we can. However, bear in mind that the lib
 
 * __Properties__
 
-  * width
-  * height
-  * wrapS
-  * wrapT
-  * magFilter
-  * minFilter
-  * format
-  * type
+  * depthBuffer `<Boolean>`
+  * format `<Number>`
+  * height `<Number>`
+  * magFilter `<Number>`
+  * minFilter `<Number>`
+  * offset: `<THREE.Vector2>`
+  * repeat: `<THREE.Vector2>`
+  * stencilBuffer `<Boolean>`
+  * type `<Number>`
+  * width `<Number>`
+  * wrapS `<Number>`
+  * wrapT `<Number>`
 
 # Extras
 
