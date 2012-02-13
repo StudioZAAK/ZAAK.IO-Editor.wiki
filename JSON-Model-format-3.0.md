@@ -58,7 +58,7 @@ skinning uses the same indices as vertices
 		2, 0,1,2, 0,
 		
 		// triangle with material, vertex uvs and vertex normals
-		// 00 10 10 10 = 22
+		// 00 10 10 10 = 42
 		// 42, [vertex_index, vertex_index, vertex_index],
 		// [material_index],
 		// [vertex_uv, vertex_uv, vertex_uv],
