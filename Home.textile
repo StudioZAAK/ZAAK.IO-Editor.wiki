@@ -42,7 +42,7 @@ h3. On the nets...
 "THREE.JS API Reference":http://threejs.org/  - with realtime search
 
 *News & Updates*
-"Thre.js on Google+":https://plus.google.com/104300307601542851567/posts - frequent posts on Three.js
+"Three.js on Google+":https://plus.google.com/104300307601542851567/posts - frequent posts on Three.js
 "Subreddit for Three.js":http://www.reddit.com/r/threejs/ - updated almost daily with the latest demos built with Three.js
 "webgl.com":http://www.webgl.com - about half the posts relate to Three.js
 
