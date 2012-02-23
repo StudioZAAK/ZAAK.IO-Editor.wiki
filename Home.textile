@@ -37,18 +37,26 @@ h3. On the nets...
 "An Introduction to Shaders - Part 2":http://aerotwist.com/lab/an-introduction-to-shaders-part-2/ by "Paul Lewis":https://github.com/paullewis/
 "Creating Particles with Three.js":http://aerotwist.com/lab/creating-particles-with-three-js/ by "Paul Lewis":https://github.com/paullewis/
 
-*Videos*
-"WebGL Camp 3, Altered Qualia Presentation":http://www.youtube.com/watch?v=Dir4KO9RdhM
+*Documentation*
+"Three.js doc":http://threejsdoc.appspot.com/doc/index.html  - extensive links to source code & where used in examples
+"THREE.JS API Reference":http://threejs.org/  - with realtime search
+
+*News & Updates*
+"Thre.js on Google+":https://plus.google.com/104300307601542851567/posts - frequent posts on Three.js
+"Subreddit for Three.js":http://www.reddit.com/r/threejs/ - updated almost daily with the latest demos built with Three.js
+"webgl.com":http://www.webgl.com - about half the posts relate to Three.js
 
 *Tools*
 "Three.js Inspector":http://zz85.github.com/zz85-bookmarklets/threelabs.html
 "ThreeFab":http://blackjk3.github.com/threefab/
 "ThreeNodes.js":http://idflood.github.com/ThreeNodes.js/public/index.html
+"ThreeBuilds":http://chandler.prallfamily.com/threebuilds/ - historical versions of Three.js made easily available
 
-*Websites*
-"Three.js doc":http://threejsdoc.appspot.com/doc/index.html  - extensive links to source code & where used in examples
-"Guida a ThreeJS":http://www.html5answer.netsons.org/indice/#threejs (italian)
-"ThreeBuilds":http://chandler.prallfamily.com/threebuilds/
-"Learning Three.js":http://learningthreejs.com/
-"THREE.JS API Reference":http://threejs.org/ (with realtime search)
-"Subreddit for Three.js":http://www.reddit.com/r/threejs/ - updated almost daily with the latest demos built with Three.js
+*Tutorials & Courses*
+"Guida a ThreeJS":http://www.html5answer.netsons.org/indice/#threejs - Three.js tutorial in Italian
+"Building A Physics Simulation Environment":http://www.natural-science.or.jp/article/20120220155529.php - Three.js tutorial in Japanese
+"Learning Three.js":http://learningthreejs.com/ - blog where each post is dedicated to teaching as aspect of Three.js
+
+*Videos*
+"WebGL Camp 3, Altered Qualia Presentation":http://www.youtube.com/watch?v=Dir4KO9RdhM
+
