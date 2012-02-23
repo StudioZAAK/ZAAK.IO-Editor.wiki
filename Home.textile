@@ -46,8 +46,9 @@ h3. On the nets...
 "ThreeNodes.js":http://idflood.github.com/ThreeNodes.js/public/index.html
 
 *Websites*
-"Three.js doc":http://threejsdoc.appspot.com/doc/index.html
+"Three.js doc":http://threejsdoc.appspot.com/doc/index.html  - extensive links to source code & where used in examples
 "Guida a ThreeJS":http://www.html5answer.netsons.org/indice/#threejs (italian)
 "ThreeBuilds":http://chandler.prallfamily.com/threebuilds/
 "Learning Three.js":http://learningthreejs.com/
 "THREE.JS API Reference":http://threejs.org/ (with realtime search)
+"Subreddit for Three.js":http://www.reddit.com/r/threejs/ - updated almost daily with the latest demos built with Three.js
