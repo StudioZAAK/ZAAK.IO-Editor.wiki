@@ -1,4 +1,3 @@
-### Drawing Lines
 Lets say you want to draw a line or a circle, not a wireframe geometry.
 First we need to setup Renderer,Scene and camera [see Getting Started](Getting Started)
 Here is the code that we will use for that in this tutorial.
