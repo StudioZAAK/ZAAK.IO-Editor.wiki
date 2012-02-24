@@ -5,7 +5,7 @@
 "Which import format / exporter should I use?":https://github.com/mrdoob/three.js/issues/580
 "How to use Blender export script?":https://github.com/mrdoob/three.js/issues/closed#issue/143
 "How to use OBJ converter script?":https://github.com/mrdoob/three.js/blob/master/utils/exporters/obj/convert_obj_three.py#L1
-"How to update geometries with WebGLRenderer?":https://github.com/mrdoob/three.js/wiki/Updates
+"How to update things with WebGLRenderer?":https://github.com/mrdoob/three.js/wiki/Updates
 "How to run things locally?":https://github.com/mrdoob/three.js/wiki/How-to-run-things-locally
 
 "Why do examples use requestAnimationFrame?":https://github.com/mrdoob/three.js/wiki/Some-patterns-used-in-examples
