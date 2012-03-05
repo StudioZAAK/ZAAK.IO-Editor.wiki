@@ -51,7 +51,7 @@ h3. On the nets...
 "Three.js Inspector":http://zz85.github.com/zz85-bookmarklets/threelabs.html
 "ThreeFab":http://blackjk3.github.com/threefab/
 "ThreeNodes.js":http://idflood.github.com/ThreeNodes.js/public/index.html
-"ThreeBuilds":http://chandler.prallfamily.com/threebuilds/ - historical versions of Three.js made easily available
+"ThreeBuilds":http://chandler.prallfamily.com/threebuilds/ - provides debug and historical versions of Three.js
 
 *Tutorials & Courses*
 "Guida a ThreeJS":http://www.html5answer.netsons.org/indice/#threejs - Three.js tutorial in Italian
