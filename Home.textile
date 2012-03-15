@@ -56,8 +56,8 @@ h3. On the nets...
 *Tutorials & Courses*
 "Guida a ThreeJS":http://www.html5answer.netsons.org/indice/#threejs - Three.js tutorial in Italian
 "Building A Physics Simulation Environment":http://www.natural-science.or.jp/article/20120220155529.php - Three.js tutorial in Japanese
+"Einstieg in WebGL mit three.js":http://www.senaeh.de/einstieg-in-webgl-mit-three-js/ - Three.js tutorial in German
 "Learning Three.js":http://learningthreejs.com/ - blog where each post is dedicated to teaching as aspect of Three.js
 
 *Videos*
 "WebGL Camp 3, Altered Qualia Presentation":http://www.youtube.com/watch?v=Dir4KO9RdhM
-
