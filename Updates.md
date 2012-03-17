@@ -61,7 +61,7 @@ Also GL state related parameters can change any time (depthTest, blending, polyg
 
 Flat / smooth shading is baked into normals. You need to reset normals buffer (see above).
 
-Properties that can't be changed in runtime (once material is rendered at least once):
+Properties that can't be easily changed in runtime (once material is rendered at least once):
 
 - numbers and types of uniforms
 - numbers and types of lights
@@ -74,21 +74,11 @@ Properties that can't be changed in runtime (once material is rendered at least 
   - shadow map
   - alpha test
 
-Changes in these require building of new shader program. There is no API for this. This is very costly, you may as well create new material.
+Changes in these require building of new shader program. You'll need to set `material.needsUpdate` flag to `true`. 
 
-You can emulate changes in these features to some degree by having "dummy" values like zero intensity lights, white textures, or zero density fog.
+Bear in mind this might be quite slow and induce jerkiness in framerate (especially on Windows, as shader compilation is slower in DirectX than OpenGL).
 
-Alternatively, you may try to delete shader (untested).
-
-```javascript
-material.program = null;
-```
-
-May be necessary to explicitly delete shader:
-
-```javascript
-renderer.context.deleteProgram( material.program );
-```
+For smoother experience you can emulate changes in these features to some degree by having "dummy" values like zero intensity lights, white textures, or zero density fog.
 
 You can change freely material used for geometry chunk, you cannot change how object is divided into chunks (according to face materials). 
 
