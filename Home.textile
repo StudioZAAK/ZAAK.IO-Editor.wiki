@@ -39,6 +39,7 @@ h3. On the nets...
 "Creating Particles with Three.js":http://aerotwist.com/lab/creating-particles-with-three-js/ by "Paul Lewis":https://github.com/paullewis/
 
 *Documentation*
+"Walking Map":http://ushiroad.com/3j/
 "Three.js doc":http://threejsdoc.appspot.com/doc/index.html  - extensive links to source code & where used in examples
 "THREE.JS API Reference":http://threejs.org/  - with realtime search
 
