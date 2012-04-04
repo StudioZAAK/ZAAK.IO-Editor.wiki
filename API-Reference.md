@@ -1,7 +1,6 @@
-
 ***
 
-API documentation focus has moved from this page to the [Sphinx documentation](http://mrdoob.github.com/three.js/docs/latest/), as of December 2011. Although this page is still a useful reference, if you would like to contribute to API documentation, please add to the Sphinx documentation.
+API documentation focus has moved from this page to the [HTML documentation](http://mrdoob.github.com/three.js/docs/latest/), as of December 2011. Although this page is still a useful reference, if you would like to contribute to API documentation, please add to the Sphinx documentation.
 
 ***
 
