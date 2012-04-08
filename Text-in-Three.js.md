@@ -31,6 +31,6 @@ Use this method if you prefer to work purely in three.js or create procedural an
 
 A Text Geometry can then be created with `new THREE.TextGeometry( text, parameters );`
 
-For examples, see https://github.com/mrdoob/three.js/blob/master/examples/webgl_geometry_text.html and https://github.com/mrdoob/three.js/blob/master/examples/canvas_geometry_text.html and https://github.com/mrdoob/three.js/blob/master/examples/webgl_shadowmap.html
+For examples, see [https://github.com/mrdoob/three.js/blob/master/examples/webgl_geometry_text.html](https://github.com/mrdoob/three.js/blob/master/examples/webgl_geometry_text.html), [https://github.com/mrdoob/three.js/blob/master/examples/canvas_geometry_text.html](https://github.com/mrdoob/three.js/blob/master/examples/canvas_geometry_text.html) and [https://github.com/mrdoob/three.js/blob/master/examples/webgl_shadowmap.html](https://github.com/mrdoob/three.js/blob/master/examples/webgl_shadowmap.html)
  
-If Typeface is down, or you want to use a font that is not there, there's a tutorial with a python script for blender that allows you to export text to Three.js's JSON format: http://www.jaanga.com/2012/03/blender-to-threejs-create-3d-text-with.html
+If Typeface is down, or you want to use a font that is not there, there's a tutorial with a python script for blender that allows you to export text to Three.js's JSON format: [http://www.jaanga.com/2012/03/blender-to-threejs-create-3d-text-with.html](http://www.jaanga.com/2012/03/blender-to-threejs-create-3d-text-with.html)
