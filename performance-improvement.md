@@ -1,4 +1,4 @@
-# Perormance
+# Performance
 
 ## frustrum
 
@@ -16,5 +16,9 @@
    * TRIANGLES = 0x0004;
    * UNSIGNED_SHORT = 0x1403;
    * LINES = 0x0001;
+
+* get better performance in the this.render()
+   * improve the projected Z calculation
+
 
 
