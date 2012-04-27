@@ -19,6 +19,20 @@ You can emulate resizing by pre-allocating larger buffer and then keeping unneed
 
 Set flags only for attributes that you need to update, updates are costly. Once buffers change, these flags reset automatically back to `false`. You need to keep setting them to `true` if you wanna keep updating buffers.
 
+r49
+```javascript
+geometry.verticesNeedUpdate = true;
+geometry.elementsNeedUpdate = true;
+geometry.morphTargetsNeedUpdate = true;
+geometry.uvsNeedUpdate = true;
+geometry.normalsNeedUpdate = true;
+geometry.colorsNeedUpdate = true;
+geometry.tangentsNeedUpdate = true;
+```
+
+
+pre-r49
+
 ```javascript
 geometry.__dirtyVertices = true;
 geometry.__dirtyMorphTargets = true;
