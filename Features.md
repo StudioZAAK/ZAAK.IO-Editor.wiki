@@ -17,4 +17,4 @@ Three.js includes the following features:
 
 Three.js runs in all browsers supported by WebGl. See "WebGL Implementation":http://en.wikipedia.org/wiki/WebGL#Implementation.
 
-Three.js is made available under the MIT license.
+Three.js is made available under the "MIT license":http://en.wikipedia.org/wiki/MIT_License.
