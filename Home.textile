@@ -4,6 +4,7 @@
 [[JSON Model format 3.0]]
 
 *F.A.Q.*
+"What are the major features in Three.js?":https://github.com/mrdoob/three.js/wiki/Features
 "Which import format / exporter should I use?":https://github.com/mrdoob/three.js/issues/580
 "How to use Blender export script?":https://github.com/mrdoob/three.js/issues/closed#issue/143
 "How to use OBJ converter script?":https://github.com/mrdoob/three.js/blob/master/utils/exporters/obj/convert_obj_three.py#L1
