@@ -7,7 +7,7 @@ Three.js includes the following features:
 * Lights: ambient, direction, point and spot lights; shadows: cast and receive
 * Materials: Lambert, Phong and more
 * Shaders: access to full WebGL capabilities; lens flare, depth pass and extensive post-processing library
-* Objects: meshes, particles, sprites, lines, ribbons, bones and more - all with [7]
+* Objects: meshes, particles, sprites, lines, ribbons, bones and more - all with level of detail
 * Geometry: plane, cube, sphere, torus, 3D text and more; modifiers: lathe, extrude and tube
 * Loaders: binary, image, JSON and scene
 * Utilities: full set of Math 3D functions including frustrum, Quaternian, UVs and more
