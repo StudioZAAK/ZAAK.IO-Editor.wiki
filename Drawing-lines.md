@@ -28,9 +28,9 @@ But not from Between last and the first vertex.
         
         
         var geometry = new THREE.Geometry();
-        geometry.vertices.push(new THREE.Vertex(new THREE.Vector3(-10, 0, 0)));
-        geometry.vertices.push(new THREE.Vertex(new THREE.Vector3(0, 10, 0)));
-        geometry.vertices.push(new THREE.Vertex(new THREE.Vector3(10, 0, 0)));
+        geometry.vertices.push(new THREE.Vector3(-10, 0, 0));
+        geometry.vertices.push(new THREE.Vector3(0, 10, 0));
+        geometry.vertices.push(new THREE.Vector3(10, 0, 0));
         
                 
 Now that we have points for two lines, and a material. We can put them together to form a line.
