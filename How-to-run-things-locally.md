@@ -61,3 +61,11 @@ ruby -r webrick -e "s = WEBrick::HTTPServer.new(:Port => 8000, :DocumentRoot => 
 ```
 
 Of course, you can use any other regular full-fledged web server like [Apache](http://www.apachefriends.org/en/xampp.html) or [nginx](http://nginx.org/).
+
+Example with lighttpd, which is a very lightweight general purpose webserver (on MAC OSX):
+
+ 1. Install it via homebrew ``brew install lighttpd``
+ 2. Create a configuration file called lighttpd.conf in the directory where you want to run your webserver. There is a sample in [this](http://redmine.lighttpd.net/projects/lighttpd/wiki/TutorialConfiguration) page.
+ 3. In the conf file, change the server.document-root with the directory you want to serve
+ 4. Start it with ``lighttpd -f lighttpd.conf``
+ 5. Navigate to http://localhost:3000/ and it will serve static files from the directory you chose.
