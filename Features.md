@@ -1,6 +1,6 @@
 Three.js includes the following features:
 
-* Renderers: \<canvas\>, \<svg\> and WebGL; effects: anaglylph, crosseyed, stereo and more
+* Renderers: \<canvas\>, \<svg\> and WebGL; effects: anaglyph, crosseyed, stereo and more
 * Scenes: add and remove objects at run-time; fog
 * Cameras: perspective and orthographic; controllers: trackball, FPS, path and more
 * Animation: morph and keyframe
