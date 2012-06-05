@@ -15,6 +15,6 @@ Three.js includes the following features:
 * Support: API documentation is under construction, public forum and wiki in full operation
 * Examples: More than 150 files of coding examples plus fonts, models, textures, sounds and other support files
 
-Three.js runs in all browsers supported by WebGl. See [WebGL Implementation](http://en.wikipedia.org/wiki/WebGL#Implementation).
+Three.js runs in all browsers supported by WebGL. See [WebGL Implementation](http://en.wikipedia.org/wiki/WebGL#Implementation).
 
 Three.js is made available under the [MIT license](http://en.wikipedia.org/wiki/MIT_License).
