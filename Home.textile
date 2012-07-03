@@ -61,6 +61,7 @@ h3. On the nets...
 "ThreeBuilds":http://chandler.prallfamily.com/threebuilds/ - provides debug and historical versions of Three.js
 
 *Tutorials & Courses*
+"Three.js Examples":http://stemkoski.github.com/Three.js/
 "Guida a ThreeJS":http://www.html5answer.netsons.org/indice/#threejs - Three.js tutorial in Italian
 "Building A Physics Simulation Environment":http://www.natural-science.or.jp/article/20120220155529.php - Three.js tutorial in Japanese
 "Einstieg in WebGL mit three.js":http://www.senaeh.de/einstieg-in-webgl-mit-three-js/ - Three.js tutorial in German
