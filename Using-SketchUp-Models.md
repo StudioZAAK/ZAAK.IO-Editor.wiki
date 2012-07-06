@@ -11,7 +11,7 @@ SketchUp will create a Collada file named `your-model.dae` and a folder named `y
 Collada → Three.js
 -------------------
 
-Since the Collada loader in r46 has [a known bug](https://github.com/mrdoob/three.js/issues/1073), you need to use the Collada loader from the `dev` branch.
+Since the Collada loader in r46 has [a known bug](https://github.com/mrdoob/three.js/issues/1073), you need to use the Collada loader from the `dev` branch. Note that Three.js is up at renderer version r49 as of 6th of July 2012 though.
 
     var loader = new THREE.ColladaLoader();
     loader.load('path/to/your-model.dae', function (result) {
