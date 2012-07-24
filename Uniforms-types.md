@@ -21,6 +21,7 @@ var uniformsExample = {
                                                                                  "pz.jpg", "nz.jpg" ] ) },
 
 "uIntArray"  : { type: "iv1", value: [ 1, 2, 3, 4, 5 ] },    // integer array (plain)
+"uIntArray3" : { type: "iv", value: [ 1, 2, 3, 4, 5, 6 ] },   // integer array (ivec3)
 
 "uFloatArray"  : { type: "fv1", value: [ 0.1, 0.2, 0.3, 0.4, 0.5 ] },    // float array (plain)
 "uFloatArray3" : { type: "fv",  value: [ 0.1, 0.2, 0.3, 0.4, 0.5, 0.6 ] }, // float array (vec3)
@@ -61,6 +62,7 @@ uniform sampler2D uTex;
 uniform samplerCube uTexCube;
 
 uniform int uIntArray[ 5 ];
+uniform ivec3 uIntArray3[ 2 ];
 
 uniform float uFloatArray[ 5 ];
 uniform vec3 uFloatArray3[ 2 ];
