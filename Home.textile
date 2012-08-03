@@ -18,6 +18,9 @@
 "How Matrices work in Three.js":https://github.com/mrdoob/three.js/issues/1188#issuecomment-3666286
 "How to preserver scene scale when resizing window?":https://github.com/mrdoob/three.js/issues/1406#issuecomment-4207064
 
+
+"How to migrate my application to a newer lib version?":https://github.com/mrdoob/three.js/wiki/Migration
+
 *Articles*
 "Getting Started":https://github.com/mrdoob/three.js/wiki/Getting-Started
 "Drawing lines":https://github.com/mrdoob/three.js/wiki/Drawing-lines
