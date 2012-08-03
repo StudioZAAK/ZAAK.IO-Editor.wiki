@@ -4,7 +4,7 @@
 - `PlaneGeometry` changed back to vertical orientation (facing screen instead of laying on the ground)
 - `doubleSided` / `flipSided` properties moved from `Object3D` to `Material`
 - `objectMatrix` in shaders was renamed to `modelMatrix`
-- `WebGLRenderer.resetViewport()` replaced by WebGLRenderer.setViewport()` without arguments
+- `WebGLRenderer.resetViewport()` replaced by `WebGLRenderer.setViewport()` without arguments
 - JIT caching removed from `Animation`
 
 ##r48 => r49
