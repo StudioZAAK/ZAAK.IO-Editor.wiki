@@ -2,7 +2,7 @@
 
 - texture coordinates aren't anymore flipped in the geometries, instead textures have `flipY` property (true by default); unflipping not yet finished for all geometries; all models need to be re-exported / reconverted (tools have been updated as well)
 - `PlaneGeometry` changed back to vertical orientation (facing screen instead of laying on the ground)
-- `doubleSided` / `flipSided` properties moved from `Object3D` to `Material`
+- `doubleSided` / `flipSided` properties moved from `Object3D` to `Material`'s `side` property (`THREE.FrontSide`, `THREE.BackSide` and `THREE.DoubleSide`)
 - `objectMatrix` in shaders was renamed to `modelMatrix`
 - JIT caching removed from `Animation`
 
