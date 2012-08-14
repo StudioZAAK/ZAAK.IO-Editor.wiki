@@ -12,5 +12,5 @@
 - renamed `__dirtyXXX` attribute properties to `xxxNeedUpdate`
 - removed `Vertex` class, use `Vector3` instead
 
-##r45 r46
+##r45 → r46
 - `loader.load( { model: url, callback: callback } )` to `loader.load( url, callback )`.
