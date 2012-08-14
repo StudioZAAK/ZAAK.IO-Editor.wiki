@@ -1,6 +1,6 @@
 *Documents and Specifications*
 
-"Three.js - documentation":http://mrdoob.github.com/three.js/docs/latest/
+"Documentation":http://mrdoob.github.com/three.js/docs/latest/
 [[JSON Model format 3.0]]
 
 *F.A.Q.*
