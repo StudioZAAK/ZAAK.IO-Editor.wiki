@@ -8,6 +8,7 @@
 - `doubleSided` / `flipSided` properties moved from `Object3D` to `Material`'s `side` property (`THREE.FrontSide`, `THREE.BackSide` and `THREE.DoubleSide`).
 - `objectMatrix` in shaders was renamed to `modelMatrix`.
 - JIT caching removed from `Animation`.
+- `geometry.dynamic` is now `true` by default.
 - `Three.js` build renamed to `three.min.js`.
 
 ##r48 → r49
