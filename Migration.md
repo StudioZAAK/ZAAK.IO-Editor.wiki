@@ -2,6 +2,7 @@
 
 - `Vector3`'s `.getRotationFromMatrix( matrix, scale )` to `Vector3`'s `.setEulerFromRotationMatrix( matrix, order )`.
 - `Vector3`'s `.getEulerXYZFromQuaternion( quaternion )` and `.getEulerYZXFromQuaternion( quaternion )` to `.setEulerFromQuaternion( quaternion, order )`.
+- `DOMRenderer` and `SVGRenderer` no longer included in common build.
 - texture coordinates aren't anymore flipped in the geometries, instead textures have `flipY` property (true by default); unflipping not yet finished for all geometries; all models need to be re-exported / reconverted (tools have been updated as well).
 - `PlaneGeometry` changed back to vertical orientation (facing screen instead of laying on the ground).
 - `doubleSided` / `flipSided` properties moved from `Object3D` to `Material`'s `side` property (`THREE.FrontSide`, `THREE.BackSide` and `THREE.DoubleSide`).
