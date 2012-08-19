@@ -22,6 +22,7 @@
 ##_example:_
 D:\PROGRAMMING\threejs\mrdoob-three.js-13c6951\utils\build.py --common
 
+`
 usage: build.py [-h] [--includes] [--common] [--extras] [--canvas] [--webgl]
                 [--svg] [--dom] [--debug] [--minified] [--all]
 
@@ -49,6 +50,7 @@ optional arguments:
   --minified  Generate minified versions
 
   --all       Build all Three.js versions
+`
 
 ### 4. In menu select "File" then "Save As".
 
