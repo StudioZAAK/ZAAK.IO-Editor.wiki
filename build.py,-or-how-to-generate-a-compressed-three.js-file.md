@@ -13,10 +13,6 @@
 
 ### location of build.py file\build.py optional argument
 
-
-##_example:_
-D:\PROGRAMMING\threejs\mrdoob-three.js-13c6951\utils\build.py --common
-
 <pre>
 usage: build.py [-h] [--includes] [--common] [--extras] [--canvas] [--webgl]
                 [--svg] [--dom] [--debug] [--minified] [--all]
@@ -37,7 +33,11 @@ optional arguments:
   --all       Build all Three.js versions
 </pre>
 
-### 4. In menu select "File" then "Save As".
+##_example:_
+D:\PROGRAMMING\threejs\mrdoob-three.js-13c6951\utils\build.py --common
+
+
+## 4. In menu select "File" then "Save As".
 
 ### 5. At bottom of Save As pop up window, change Save as type to "Batch file".
 
