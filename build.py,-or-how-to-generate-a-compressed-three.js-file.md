@@ -25,7 +25,7 @@ install notepad++ "http://notepad-plus-plus.org/":http://notepad-plus-plus.org/
 location of build.py file\build.py optional argument
 
 example:
-D:\PROGRAMMING\threejs\mrdoob-three.js-13c6951\utils\build.py --common
+****D:\PROGRAMMING\threejs\mrdoob-three.js-13c6951\utils\build.py --common
 
 4. In menu select "File" then "Save As".
 
