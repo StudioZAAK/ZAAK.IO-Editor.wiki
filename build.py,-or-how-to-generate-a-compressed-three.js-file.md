@@ -2,6 +2,8 @@
 
 # This page is currently invalid and needs to be rewritten.
 
+Except "Recommended for Windows"
+
 ***
 
 ***
