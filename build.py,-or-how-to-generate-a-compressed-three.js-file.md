@@ -28,7 +28,7 @@ location of build.py file\build.py optional argument
 **D:\PROGRAMMING\threejs\mrdoob-three.js-13c6951\utils\build.py --common**
 
 
-4. In menu select "File" then "Save As".
+### 4. In menu select "File" then "Save As".
 
 5. At bottom of Save As pop up window, change Save as type to "Batch file".
 
