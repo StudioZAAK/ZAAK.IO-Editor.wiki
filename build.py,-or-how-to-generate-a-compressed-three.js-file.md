@@ -1,6 +1,6 @@
 ***
 
-h3. This page is currently invalid and needs to be rewritten.
+# This page is currently invalid and needs to be rewritten.
 
 ***
 
