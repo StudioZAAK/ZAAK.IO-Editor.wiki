@@ -31,11 +31,11 @@ D:\PROGRAMMING\threejs\mrdoob-three.js-13c6951\utils\build.py --common
 
 ### 6. Browse to three.js utils folder, name batch file according to option arguments.(be sure to keep .bat at end of filename)
 
-**example:**
+##_example:_
 
-**A) build_threejs_common_all (just helps to remind you what was selected in the batch file)**
+###A) build_threejs_common_all (just helps to remind you what was selected in the batch file)**
 
-**B) build_threejs_common_all_debug**
+###B) build_threejs_common_all_debug**
 
 7. Click on Save.
 
