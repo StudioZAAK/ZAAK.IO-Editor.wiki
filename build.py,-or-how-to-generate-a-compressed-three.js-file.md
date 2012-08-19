@@ -3,7 +3,7 @@
 ###  Except "Recommended for Windows"
 ***
 # Recommended for Windows (August 19 2012)
-### Download three.js SDK select Master or dev,decompress to where you would like.
+### Download three.js SDK select master or dev branch,decompress to where you would like.
 [https://github.com/mrdoob/three.js/](https://github.com/mrdoob/three.js/)
 ### install python "http://www.python.org/download/":http://www.python.org/download/
 ### install java "http://www.java.com/en/download/manual.jsp":http://www.java.com/en/download/manual.jsp
