@@ -4,7 +4,7 @@ h3. This page is currently invalid and needs to be rewritten.
 
 ***
 -------------------------------------------------------------------------------------------------------
-Recommended for Windows
+Recommended for Windows (Working as of August 19 2012)
 install python "http://www.python.org/download/":http://www.python.org/download/
 install java "http://www.java.com/en/download/manual.jsp":http://www.java.com/en/download/manual.jsp
 install notepad++ "http://notepad-plus-plus.org/":http://notepad-plus-plus.org/
@@ -32,7 +32,7 @@ example:1) build_threejs_common_all (just helps to remind you what was selected 
 Anything created will go into the build folder, so you may want to delete files in that folder that
 you are going to recreate.
 
-
+<pre><code>
 usage: build.py [-h] [--includes] [--common] [--extras] [--canvas] [--webgl]
                 [--svg] [--dom] [--debug] [--minified] [--all]
 
@@ -50,6 +50,7 @@ optional arguments:
   --debug     Generate debug versions
   --minified  Generate minified versions
   --all       Build all Three.js versions
+</code></pre>
 -------------------------------------------------------------------------------------------------------
 
 
