@@ -22,9 +22,8 @@ location of build.py file\build.py optional argument
 example:
 D:\PROGRAMMING\threejs\mrdoob-three.js-13c6951\utils\build.py --common
 
-
-4.In menu select "File" then "Save As"
-5.At bottom of Save As pop up window, change Save as type to "Batch file"
+4.In menu select "File" then "Save As".
+5.At bottom of Save As pop up window, change Save as type to "Batch file".
 6. Browse to thhree.js utils folder, name batch file according to option arguments.
 
 example:1) build_threejs_common_all (just helps to remind you what was selected in the batch file)
