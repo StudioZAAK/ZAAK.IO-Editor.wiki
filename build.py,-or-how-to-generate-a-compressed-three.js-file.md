@@ -24,18 +24,18 @@ location of build.py file\build.py optional argument
 example:
 D:\PROGRAMMING\threejs\mrdoob-three.js-13c6951\utils\build.py --common
 
-4.In menu select "File" then "Save As".
+4. In menu select "File" then "Save As".
 
-5.At bottom of Save As pop up window, change Save as type to "Batch file".
+5. At bottom of Save As pop up window, change Save as type to "Batch file".
 
-6. Browse to thhree.js utils folder, name batch file according to option arguments.
+6. Browse to three.js utils folder, name batch file according to option arguments.(be sure to keep .bat at end of filename)
 
 example:1) build_threejs_common_all (just helps to remind you what was selected in the batch file)
         2) build_threejs_common_all_debug
 
-7. Click on save.
+7. Click on Save.
 
-8. All you have to do now is goto to the three.js ulils folder and double click on the file you just created.
+8. All you have to do now is goto to the three.js utils folder, and double click on the file you just created.
 
 Anything created will go into the build folder, so you may want to delete files in that folder that
 you are going to recreate.
