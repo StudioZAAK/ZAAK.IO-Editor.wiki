@@ -9,6 +9,12 @@ install python "http://www.python.org/download/":http://www.python.org/download/
 install java "http://www.java.com/en/download/manual.jsp":http://www.java.com/en/download/manual.jsp
 install notepad++ "http://notepad-plus-plus.org/":http://notepad-plus-plus.org/
 
+1.Run notepad++
+2.If there is not a new file ready for you,select in menu, "File" then select new.
+3.At the top type in location of buid.py file plus the command build.py 
+example:
+D:\PROGRAMMING\threejs\mrdoob-three.js-13c6951\utils\build.py
+
 h2. Why compression?
 
 The source code of Three.js is deliberately easy to read for a human being. This means that it's split into several files and classes. While that's great for developing and hacking on Three.js, it's not that great when deploying code to the production server. 
