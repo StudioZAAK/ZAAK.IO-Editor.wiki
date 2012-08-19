@@ -22,36 +22,25 @@
 ##_example:_
 D:\PROGRAMMING\threejs\mrdoob-three.js-13c6951\utils\build.py --common
 
-
-``
+<pre>
 usage: build.py [-h] [--includes] [--common] [--extras] [--canvas] [--webgl]
                 [--svg] [--dom] [--debug] [--minified] [--all]
-
 
 Build and compress Three.js
 
 optional arguments:
-
   -h, --help  show this help message and exit
-
-  --includes  Build includes.js   --common    Build Three.js
-
+  --includes  Build includes.js
+  --common    Build Three.js
   --extras    Build ThreeExtras.js
-
   --canvas    Build ThreeCanvas.js
-
   --webgl     Build ThreeWebGL.js
-
   --svg       Build ThreeSVG.js
-
   --dom       Build ThreeDOM.js
-
   --debug     Generate debug versions
-
   --minified  Generate minified versions
-
   --all       Build all Three.js versions
-``
+</pre>
 
 ### 4. In menu select "File" then "Save As".
 
