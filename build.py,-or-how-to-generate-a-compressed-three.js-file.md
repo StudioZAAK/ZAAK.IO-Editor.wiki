@@ -20,12 +20,11 @@
 
 ### 3. At the top(line 1), type in "location" of build.py file, plus the command "build.py", then select the "optional  arguments" (mentioned below) that you would like to use for this build.
 
-location of build.py file\build.py optional argument
+### location of build.py file\build.py optional argument
 
 
-**example:**
-
-**D:\PROGRAMMING\threejs\mrdoob-three.js-13c6951\utils\build.py --common**
+## example:
+D:\PROGRAMMING\threejs\mrdoob-three.js-13c6951\utils\build.py --common
 
 
 ### 4. In menu select "File" then "Save As".
