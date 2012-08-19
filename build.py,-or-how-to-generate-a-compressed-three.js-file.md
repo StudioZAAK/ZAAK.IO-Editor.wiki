@@ -55,9 +55,7 @@ B) build_threejs_common_all_debug
 
 _Anything created will go into the build folder, so you may want to delete files in that folder that
 you are going to recreate._
-
-
-****
+***
 
 h2. Why compression?
 
