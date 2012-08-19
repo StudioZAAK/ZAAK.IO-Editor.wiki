@@ -42,15 +42,15 @@ B) build_threejs_common_all_debug
 _Anything created will go into the build folder, so you may want to delete files in that folder that
 you are going to recreate._
 
-usage: build.py [-h] [--includes] [--common] [--extras] [--canvas] [--webgl]
+### usage: build.py [-h] [--includes] [--common] [--extras] [--canvas] [--webgl]
                 [--svg] [--dom] [--debug] [--minified] [--all]
 
-Build and compress Three.js
+### Build and compress Three.js
 
-optional arguments:
-  -h, --help  show this help message and exit
-  --includes  Build includes.js
-  --common    Build Three.js
+### optional arguments:
+###   -h, --help  show this help message and exit
+###   --includes  Build includes.js
+###   --common    Build Three.js
   --extras    Build ThreeExtras.js
   --canvas    Build ThreeCanvas.js
   --webgl     Build ThreeWebGL.js
