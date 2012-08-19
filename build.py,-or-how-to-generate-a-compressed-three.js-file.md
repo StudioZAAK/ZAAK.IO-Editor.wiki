@@ -5,7 +5,6 @@ h3. This page is currently invalid and needs to be rewritten.
 ***
 
 ***
-
 # Recommended for Windows (Working as of August 19 2012)
 
 install python "http://www.python.org/download/":http://www.python.org/download/
