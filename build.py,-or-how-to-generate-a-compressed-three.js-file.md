@@ -13,7 +13,7 @@
 ### 2. If there is not a new file ready for you,select in menu, "File" then select "New".
 ### 3. At the top(line 1), type in "location" of build.py file, plus the command "build.py", then select the "optional  arguments" (mentioned below) that you would like to use for this build.
 
-### location of build.py file\build.py optional argument
+### location of build.py file\build.py optional arguments
 
 <pre>
 usage: build.py [-h] [--includes] [--common] [--extras] [--canvas] [--webgl]
