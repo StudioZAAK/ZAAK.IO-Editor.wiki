@@ -33,15 +33,15 @@ D:\PROGRAMMING\threejs\mrdoob-three.js-13c6951\utils\build.py --common
 
 ##_example:_
 
-###A) build_threejs_common_all (just helps to remind you what was selected in the batch file)**
+A) build_threejs_common_all (just helps to remind you what was selected in the batch file)**
 
-###B) build_threejs_common_all_debug**
+B) build_threejs_common_all_debug**
 
-7. Click on Save.
+### 7. Click on Save.
 
-8. All you have to do now is goto to the three.js utils folder, and double click on the file you just created.
+### 8. All you have to do now is goto to the three.js utils folder, and double click on the file you just created.
 
-Anything created will go into the build folder, so you may want to delete files in that folder that
+### Anything created will go into the build folder, so you may want to delete files in that folder that
 you are going to recreate.
 
 <pre><code>
