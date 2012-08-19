@@ -57,7 +57,7 @@ _Anything created will go into the build folder, so you may want to delete files
 you are going to recreate._
 ***
 ***
-h2. Why compression?
+##  Why compression?
 
 The source code of Three.js is deliberately easy to read for a human being. This means that it's split into several files and classes. While that's great for developing and hacking on Three.js, it's not that great when deploying code to the production server. 
 
