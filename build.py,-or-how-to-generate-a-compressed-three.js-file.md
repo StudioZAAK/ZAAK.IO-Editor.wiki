@@ -10,10 +10,8 @@
 # Recommended for Windows (Working as of August 19 2012)
 
 ### install python "http://www.python.org/download/":http://www.python.org/download/
-
-install java "http://www.java.com/en/download/manual.jsp":http://www.java.com/en/download/manual.jsp
-
-install notepad++ "http://notepad-plus-plus.org/":http://notepad-plus-plus.org/
+### install java "http://www.java.com/en/download/manual.jsp":http://www.java.com/en/download/manual.jsp
+### install notepad++ "http://notepad-plus-plus.org/":http://notepad-plus-plus.org/
 
 
 1. Run notepad++
