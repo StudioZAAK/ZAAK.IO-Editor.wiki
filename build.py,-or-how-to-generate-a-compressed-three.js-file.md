@@ -39,7 +39,7 @@ B) build_threejs_common_all_debug**
 
 ### 8. All you have to do now is goto to the three.js utils folder, and double click on the file you just created.
 
-### Anything created will go into the build folder, so you may want to delete files in that folder that
+Anything created will go into the build folder, so you may want to delete files in that folder that
 you are going to recreate.
 
 <pre><code>
@@ -62,14 +62,7 @@ optional arguments:
   --all       Build all Three.js versions
 </code></pre>
 
-
 ***
-
-***
-
-
-
-
 
 h2. Why compression?
 
