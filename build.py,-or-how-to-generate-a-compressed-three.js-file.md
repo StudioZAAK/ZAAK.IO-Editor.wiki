@@ -61,7 +61,7 @@ optional arguments:
   --minified  Generate minified versions
   --all       Build all Three.js versions
 </code></pre>
-###------ 
+### ------ 
 ***
 
 h2. Why compression?
