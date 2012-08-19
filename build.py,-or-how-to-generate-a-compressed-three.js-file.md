@@ -4,9 +4,9 @@ h3. This page is currently invalid and needs to be rewritten.
 
 ***
 
-h2. Required:
-h2. install python "http://www.python.org/download/":http://www.python.org/download/
-h2. install java "http://www.java.com/en/download/manual.jsp":http://www.java.com/en/download/manual.jsp
+Required:
+install python "http://www.python.org/download/":http://www.python.org/download/
+install java "http://www.java.com/en/download/manual.jsp":http://www.java.com/en/download/manual.jsp
 
 h2. Why compression?
 
