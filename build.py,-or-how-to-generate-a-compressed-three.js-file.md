@@ -64,7 +64,11 @@ optional arguments:
   --all       Build all Three.js versions
 </code></pre>
 
+
 ***
+
+***
+
 
 
 
@@ -146,3 +150,4 @@ If you wanted to include a file only when building the Canvas version, you'll ad
 Three.js currently uses Google's "Closure":http://code.google.com/closure/compiler/ compiler for producing its packed version. The compiler is included too in the download of Three.js, following the _batteries included_ house style.
 
 In the past we used Yahoo's "YUI":http://developer.yahoo.com/yui/compressor/ compressor, but changed to Closure because it generated smaller files.
+***
