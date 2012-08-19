@@ -10,7 +10,8 @@
 - texture coordinates aren't anymore flipped in the geometries, instead textures have `flipY` property (true by default); all models need to be re-exported / reconverted (tools have been updated as well).
   - simple convertion formula ```aUv.v = 1 - v;```
 - `PlaneGeometry` changed back to vertical orientation (facing screen instead of laying on the ground).
-  - simple convertion formula ```planeMesh.rotation.x = -Math.PI/2;```
+  - simple convertion formula using mesh rotation ```planeMesh.rotation.x = -Math.PI/2;```
+  - rotating geometry ```geometry.applyMatrix( new THREE.Matrix4().makeRotationX( - Math.PI / 2 ) );```
 - `doubleSided` / `flipSided` properties moved from `Object3D` to `Material`'s `side` property (`THREE.FrontSide`, `THREE.BackSide` and `THREE.DoubleSide`).
 - `objectMatrix` in shaders was renamed to `modelMatrix`.
 - JIT caching removed from `Animation`.
