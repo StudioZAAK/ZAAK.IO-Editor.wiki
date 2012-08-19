@@ -38,7 +38,7 @@ location of build.py file\build.py optional argument
 
 **example:A) build_threejs_common_all (just helps to remind you what was selected in the batch file)**
 
-**        B) build_threejs_common_all_debug**
+**B) build_threejs_common_all_debug**
 
 7. Click on Save.
 
