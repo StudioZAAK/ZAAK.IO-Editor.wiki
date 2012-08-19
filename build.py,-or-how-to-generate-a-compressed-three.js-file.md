@@ -6,7 +6,7 @@
 ### Download three.js SDK select master or dev branch,decompress to where you would like.Click ZIP button.
 ### [https://github.com/mrdoob/three.js/](https://github.com/mrdoob/three.js/)
 ### install python [http://www.python.org/download/](http://www.python.org/download/)
-### install java "http://www.java.com/en/download/manual.jsp":http://www.java.com/en/download/manual.jsp
+### install java [http://www.java.com/en/download/installed.jsp?jre_version=1.7.0_05&vendor=Oracle+Corporation&os=Windows+NT+%28unknown%29&os_version=6.2](http://www.java.com/en/download/installed.jsp?jre_version=1.7.0_05&vendor=Oracle+Corporation&os=Windows+NT+%28unknown%29&os_version=6.2)
 ### install notepad++ "http://notepad-plus-plus.org/":http://notepad-plus-plus.org/   
 --                                                                                           
 ### 1. Run notepad++
