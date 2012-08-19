@@ -22,26 +22,6 @@
 ##_example:_
 D:\PROGRAMMING\threejs\mrdoob-three.js-13c6951\utils\build.py --common
 
-
-### 4. In menu select "File" then "Save As".
-
-### 5. At bottom of Save As pop up window, change Save as type to "Batch file".
-
-### 6. Browse to three.js utils folder, name batch file according to option arguments.(be sure to keep .bat at end of filename)
-
-##_example:_
-
-A) build_threejs_common_all (just helps to remind you what was selected in the batch file)
-
-B) build_threejs_common_all_debug
-
-### 7. Click on Save.
-
-### 8. All you have to do now is goto to the three.js utils folder, and double click on the file you just created.
-
-_Anything created will go into the build folder, so you may want to delete files in that folder that
-you are going to recreate._
-
 usage: build.py [-h] [--includes] [--common] [--extras] [--canvas] [--webgl]
                 [--svg] [--dom] [--debug] [--minified] [--all]
 
@@ -69,6 +49,26 @@ optional arguments:
   --minified  Generate minified versions
 
   --all       Build all Three.js versions
+
+### 4. In menu select "File" then "Save As".
+
+### 5. At bottom of Save As pop up window, change Save as type to "Batch file".
+
+### 6. Browse to three.js utils folder, name batch file according to option arguments.(be sure to keep .bat at end of filename)
+
+##_example:_
+
+A) build_threejs_common_all (just helps to remind you what was selected in the batch file)
+
+B) build_threejs_common_all_debug
+
+### 7. Click on Save.
+
+### 8. All you have to do now is goto to the three.js utils folder, and double click on the file you just created.
+
+_Anything created will go into the build folder, so you may want to delete files in that folder that
+you are going to recreate._
+
 
 ***
 
