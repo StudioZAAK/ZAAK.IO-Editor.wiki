@@ -57,7 +57,7 @@ _Anything created will go into the build folder, so you may want to delete files
 you are going to recreate._
 
 
-***
+****
 
 h2. Why compression?
 
