@@ -42,7 +42,6 @@ B) build_threejs_common_all_debug
 _Anything created will go into the build folder, so you may want to delete files in that folder that
 you are going to recreate._
 
-<pre><code>
 usage: build.py [-h] [--includes] [--common] [--extras] [--canvas] [--webgl]
                 [--svg] [--dom] [--debug] [--minified] [--all]
 
@@ -60,8 +59,6 @@ optional arguments:
   --debug     Generate debug versions
   --minified  Generate minified versions
   --all       Build all Three.js versions
-</code></pre>
-### ------ 
 ***
 
 h2. Why compression?
