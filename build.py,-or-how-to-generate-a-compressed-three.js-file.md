@@ -36,9 +36,11 @@ location of build.py file\build.py optional argument
 
 6. Browse to three.js utils folder, name batch file according to option arguments.(be sure to keep .bat at end of filename)
 
-**example:A) build_threejs_common_all (just helps to remind you what was selected in the batch file)**
+**example:**
 
-        **B) build_threejs_common_all_debug**
+**A) build_threejs_common_all (just helps to remind you what was selected in the batch file)**
+
+**B) build_threejs_common_all_debug**
 
 7. Click on Save.
 
