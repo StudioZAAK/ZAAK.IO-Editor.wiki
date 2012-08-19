@@ -19,7 +19,7 @@
 ### location of build.py file\build.py optional argument
 
 
-##example:
+##_example:_
 D:\PROGRAMMING\threejs\mrdoob-three.js-13c6951\utils\build.py --common
 
 
