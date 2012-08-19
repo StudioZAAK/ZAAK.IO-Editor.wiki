@@ -12,6 +12,7 @@ install java "http://www.java.com/en/download/manual.jsp":http://www.java.com/en
 
 install notepad++ "http://notepad-plus-plus.org/":http://notepad-plus-plus.org/
 
+
 1. Run notepad++
 2. If there is not a new file ready for you,select in menu, "File" then select new.
 3. At the top, type in "location" of build.py file, plus the command "build.py", then select the "optional  arguments" (mentioned below) that you would like to use for this build.
