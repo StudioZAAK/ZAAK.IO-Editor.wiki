@@ -15,10 +15,19 @@ var uniformsExample = {
 
 "uMat4" : { type: "m4", value: new THREE.Matrix4() }, // single Matrix4
 
+/*
+// till r50
 "uTex" :     { type: "t", value: 0, texture: THREE.ImageUtils.loadTexture( "texture.jpg" ) }, // regular texture
 "uTexCube" : { type: "t", value: 1, texture: THREE.ImageUtils.loadTextureCube( [ "px.jpg", "nx.jpg", // cube texture
                                                                                  "py.jpg", "ny.jpg", 
                                                                                  "pz.jpg", "nz.jpg" ] ) },
+*/
+
+// since r51
+"uTex" :     { type: "t", value: THREE.ImageUtils.loadTexture( "texture.jpg" ) }, // regular texture
+"uTexCube" : { type: "t", value: THREE.ImageUtils.loadTextureCube( [ "px.jpg", "nx.jpg", // cube texture
+                                                                     "py.jpg", "ny.jpg", 
+                                                                     "pz.jpg", "nz.jpg" ] ) },
 
 "uIntArray"  : { type: "iv1", value: [ 1, 2, 3, 4, 5 ] },    // integer array (plain)
 "uIntArray3" : { type: "iv", value: [ 1, 2, 3, 4, 5, 6 ] },   // integer array (ivec3)
