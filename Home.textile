@@ -1,7 +1,7 @@
 *Documents and Specifications*
 
 "Documentation":http://mrdoob.github.com/three.js/docs/
-[[JSON Model format 3.0]]
+[[JSON Model format 3.1]]
 
 *F.A.Q.*
 "What are the major features in Three.js?":https://github.com/mrdoob/three.js/wiki/Features
