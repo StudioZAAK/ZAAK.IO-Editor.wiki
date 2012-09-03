@@ -21,6 +21,13 @@
 
 skinning uses the same indices as vertices
 
+### Changes
+
+**3.0 → 3.1** 
+
+* meaning of texture coordinates changed, there isn't anymore `v` flipping; workaround `uv.v = 1 - uv.v` or `texture.flipY = false` (see [migration](https://github.com/mrdoob/three.js/wiki/Migration) r49 → r50)
+
+
 ### Examples
 
 ```javascript
