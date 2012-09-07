@@ -3,6 +3,7 @@
 - `CameraHelper` API changes: helper is not anymore child of camera, instead it uses reference to camera world matrix
 - texture uniform changes: texture units are now assigned automatically, texture object goes to `value` property instead of `texture` one `{ type: "t", value: 0, texture: map }` => `{ type: "t", value: map }`
 - `normalScale` uniform in normal map shader is now `Vector2` (to be able to invert separately `x` and `y` to deal with different tangent bases)
+- `CTMLoader.load` and  `CTMLoader.loadParts` now use single parameter object for `useWorker` and `useBuffers`: `loader.load( url, callback, useWorker, useBuffers )` => `loader.load( url, callback, { useWorker: true, useBuffers: true } )`
 
 ##r49 → r50 
 
