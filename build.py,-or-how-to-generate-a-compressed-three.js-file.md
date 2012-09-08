@@ -53,7 +53,7 @@ B) build_threejs_common_debug.bat
 
 ### 7. Click on Save.
 
-### 8. All you have to do now is goto to the three.js utils folder, and double click on the file you just created.
+### 8. All you have to do now is goto the three.js utils folder, and double click on the file you just created.
 
 _Anything created will go into the build folder, so you may want to delete files in that folder that
 you are going to recreate._
