@@ -36,11 +36,18 @@
 
 h3. On the nets...
 
+*Examples*
+"Three.js Examples":http://stemkoski.github.com/Three.js/
+
+*Presentations*
+"WebGL Camp 3, AlteredQualia Presentation":http://www.youtube.com/watch?v=Dir4KO9RdhM
+"Introduction to Three.js":http://fhtr.org/BasicsOfThreeJS/ by "Ilmari Heikkinen":http://github.com/kig/
+"WebGL and Three.js":http://www.slideshare.net/yomotsu/webgl-and-threejs by "Akihiro Oyamada":http://github.com/yomotsu
+
 *Articles*
 "Animated selective glow in Three.js":http://bkcore.com/blog/3d/webgl-three-js-animated-selective-glow.html by "BKcore":https://github.com/BKcore
 "Max to Three.js workflow tips and tricks":http://bkcore.com/blog/3d/webgl-three-js-workflow-tips.html by "BKcore":https://github.com/BKcore
 "On the twelfth day of Xmas, take a whirlwind look at Three.js":http://www.12devsofxmas.co.uk/2012/01/webgl-and-three-js/ by "Paul King":http://github.com/nrocy
-"Introduction to Three.js":http://fhtr.org/BasicsOfThreeJS/ by "Ilmari Heikkinen":https://github.com/kig/
 "Getting Started with Three.js":http://aerotwist.com/lab/getting-started-with-three-js/ by "Paul Lewis":https://github.com/paullewis/
 "An Introduction to Shaders - Part 1":http://aerotwist.com/lab/an-introduction-to-shaders-part-1/ by "Paul Lewis":https://github.com/paullewis/
 "An Introduction to Shaders - Part 2":http://aerotwist.com/lab/an-introduction-to-shaders-part-2/ by "Paul Lewis":https://github.com/paullewis/
@@ -65,12 +72,7 @@ h3. On the nets...
 "ThreeBuilds":http://chandler.prallfamily.com/threebuilds/ - provides debug and historical versions of Three.js
 
 *Tutorials & Courses*
-"Three.js Examples":http://stemkoski.github.com/Three.js/
 "Guida a ThreeJS":http://www.html5answer.netsons.org/indice/#threejs - Three.js tutorial in Italian
 "Building A Physics Simulation Environment":http://www.natural-science.or.jp/article/20120220155529.php - Three.js tutorial in Japanese
 "Einstieg in WebGL mit three.js":http://www.senaeh.de/einstieg-in-webgl-mit-three-js/ - Three.js tutorial in German
 "Learning Three.js":http://learningthreejs.com/ - blog where each post is dedicated to teaching an aspect of Three.js
-
-*People and Videos*
-"Mr.doob on Google+":https://plus.google.com/113862800338869870683
-"WebGL Camp 3, Altered Qualia Presentation":http://www.youtube.com/watch?v=Dir4KO9RdhM
