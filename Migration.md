@@ -6,6 +6,7 @@
 - `CTMLoader.load` and  `CTMLoader.loadParts` now use single parameter object for `useWorker` and `useBuffers`: `loader.load( url, callback, useWorker, useBuffers )` => `loader.load( url, callback, { useWorker: true, useBuffers: true } )`
 - `CTMLoader` now creates `BufferGeometry` by default, set `useBuffers` parameter to `false` if you need `Geometry`
 - type for non-procedural geometries changed in the scene format: `ascii_mesh` => `ascii`, `bin_mesh` => `binary`, `embedded_mesh` => `embedded`
+- `UTF8Loader` (and compressor) were changed to a newer version, supporting more recent version of UTF8 format (`r100+`); loader doesn't create anymore geometries but instead it returns hierarchy with potentially multiple meshes created per each material (or by splitting large model)
 
 ##r49 → r50 
 
