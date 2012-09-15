@@ -1,4 +1,4 @@
-##r50 → r51dev 
+##r50 → r51
 
 - `CameraHelper` API changes: helper is not anymore child of camera, instead it uses reference to camera world matrix
 - texture uniform changes: texture units are now assigned automatically, texture object goes to `value` property instead of `texture` one `{ type: "t", value: 0, texture: map }` => `{ type: "t", value: map }`
