@@ -10,7 +10,7 @@ Three.js includes the following features:
 * Objects: meshes, particles, sprites, lines, ribbons, bones and more - all with level of detail
 * Geometry: plane, cube, sphere, torus, 3D text and more; modifiers: lathe, extrude and tube
 * Loaders: binary, image, JSON and scene
-* Utilities: full set of time and 3D math functions including frustrum, Quaternian, matrix, UVs and more
+* Utilities: full set of time and 3D math functions including frustum, Quaternion, matrix, UVs and more
 * Export/Import: utilities to create Three.js-compatible JSON files from within: Blender, CTM, FBX, 3D Max, and OBJ
 * Support: API documentation is under construction, public forum and wiki in full operation
 * Examples: More than 150 files of coding examples plus fonts, models, textures, sounds and other support files
