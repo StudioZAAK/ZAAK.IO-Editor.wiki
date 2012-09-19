@@ -19,7 +19,7 @@ and use css markup to position absolutely at a position above all others with a 
 
 ## 2. Draw text to canvas and use as Texture
 
-Use this method if you wish to draw text easily on a plane in your three.js scene. This technique can be seen utilized in the civilian casualties in afghanistan visualization http://plumegraph.org/
+Use this method if you wish to draw text easily on a plane in your three.js scene. This technique can be seen utilized in the [Civilian Casualties in Afghanistan](http://plumegraph.org/) visualization.
 
 ## 3. Create a 3d model in your 3d application and export to three.js
 
