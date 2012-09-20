@@ -45,6 +45,9 @@ h3. On the nets...
 "Introduction to Three.js":http://fhtr.org/BasicsOfThreeJS/ by "Ilmari Heikkinen":http://github.com/kig/
 "WebGL and Three.js":http://www.slideshare.net/yomotsu/webgl-and-threejs by "Akihiro Oyamada":http://github.com/yomotsu
 
+"Fast HTML5 game development using three.js":http://bkcore.com/blog/general/adobe-user-group-nl-talk-video-hexgl.html by "BKcore":https://github.com/BKcore
+"Trigger Rally":http://www.youtube.com/watch?v=VdQnOaolrPA by "jareiko":https://github.com/jareiko
+
 *Articles*
 "Animated selective glow in Three.js":http://bkcore.com/blog/3d/webgl-three-js-animated-selective-glow.html by "BKcore":https://github.com/BKcore
 "Max to Three.js workflow tips and tricks":http://bkcore.com/blog/3d/webgl-three-js-workflow-tips.html by "BKcore":https://github.com/BKcore
