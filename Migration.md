@@ -1,3 +1,7 @@
+##r51 → r52dev
+
+- `ShaderExtras` have been split in a different files. `CopyShader`, `FXAAShader`, `NormalShader`, etc
+
 ##r50 → r51
 
 - `CameraHelper` API changes: helper is not anymore child of camera, instead it uses reference to camera world matrix
@@ -30,4 +34,5 @@ workaround: ```mesh.rotation.x = - Math.PI / 2;``` or ```geometry.applyMatrix( n
 - removed `Vertex` class, use `Vector3` instead.
 
 ##r45 → r46
+
 - `loader.load( { model: url, callback: callback } )` to `loader.load( url, callback )`.
