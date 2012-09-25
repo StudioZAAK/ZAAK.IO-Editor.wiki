@@ -2,7 +2,7 @@
 
 - `ShaderExtras` have been split in a different files. `CopyShader`, `FXAAShader`, `NormalShader`, etc
 - Replaced `SceneUtils.traverseHierarchy` with `object.traverse`.
-- Removed `SceneUtils.showHierarchy`. Use `object.traverse( function ( child ) { child.visible = false } )` insted.
+- Removed `SceneUtils.showHierarchy`. Use `object.traverse( function ( child ) { child.visible = false } )` instead.
 
 ##r50 → r51
 
