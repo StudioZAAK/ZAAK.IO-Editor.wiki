@@ -35,6 +35,10 @@ workaround: ```mesh.rotation.x = - Math.PI / 2;``` or ```geometry.applyMatrix( n
 - renamed `__dirtyXXX` attribute properties to `xxxNeedUpdate`.
 - removed `Vertex` class, use `Vector3` instead.
 
+##r47 → r48
+
+- Removed `intersectScene` from `Ray`. Use `intersectObjects( array )` instead.
+
 ##r45 → r46
 
 - `loader.load( { model: url, callback: callback } )` to `loader.load( url, callback )`.
