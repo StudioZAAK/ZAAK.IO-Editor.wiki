@@ -72,6 +72,7 @@ h3. On the nets...
 "ThreeFab":http://blackjk3.github.com/threefab/
 "ThreeNodes.js":http://idflood.github.com/ThreeNodes.js/public/index.html
 "ThreeBuilds":http://chandler.prallfamily.com/threebuilds/ - provides debug and historical versions of Three.js
+"modulite-threejs":https://github.com/zfedoran/modulite-threejs - allows use of Three.js without having to compile all of its files into a single mega file
 
 *Tutorials & Courses*
 "Guida a ThreeJS":http://www.html5answer.netsons.org/indice/#threejs - Three.js tutorial in Italian
