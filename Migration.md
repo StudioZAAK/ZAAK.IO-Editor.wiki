@@ -1,6 +1,6 @@
 ##r52 → r53dev
 
-- ...
+- `Sprite` now doesn't get anymore size automatically from the image size, use `sprite.scale.set( imageWidth, imageHeight, 1.0 )` to achieve the old behavior
 
 ##r51 → r52
 
