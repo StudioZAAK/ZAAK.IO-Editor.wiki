@@ -4,6 +4,7 @@
 - `SceneLoader`and scene format now use `widthSegments`, `heightSegments`, `depthSegments` instead of `segmentsWidth`, `segmentsHeight`, `segmentsDepth` for definitions of plane, cube and sphere geometries
 - `MeshPhongMaterial` uses `perPixel = true` by default
 - `WebGLRenderer` constructor doesn't use anymore `maxLights` parameter: shaders will be generated with the exact number of lights in the scene (it's now up to the application layer to make sure shaders compile on a particular system)
+- `ColorUtils.rgbToHsv()` got moved into `Color.getHSV()`
 
 ##r51 → r52
 
