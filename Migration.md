@@ -12,6 +12,7 @@
 - Replaced `SceneUtils.traverseHierarchy` with `object.traverse`.
 - Removed `SceneUtils.showHierarchy`. Use `object.traverse( function ( child ) { child.visible = false } )` instead.
 - Moved `*Controls` to `examples/js/controls`.
+- Split `SceneUtils.cloneObject` into `*.clone()`
 
 ##r50 → r51
 
