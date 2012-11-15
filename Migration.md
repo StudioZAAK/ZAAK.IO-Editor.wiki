@@ -1,4 +1,6 @@
-##r52 → r53dev
+##r53 → r54dev
+
+##r52 → r53
 
 - `Sprite` now doesn't get anymore size automatically from the image size, use `sprite.scale.set( imageWidth, imageHeight, 1.0 )` to achieve the old behavior
 - `SceneLoader`and scene format now use `widthSegments`, `heightSegments`, `depthSegments` instead of `segmentsWidth`, `segmentsHeight`, `segmentsDepth` for definitions of plane, cube and sphere geometries
