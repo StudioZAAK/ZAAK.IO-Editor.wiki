@@ -6,6 +6,7 @@
 - `MeshPhongMaterial` uses `perPixel = true` by default
 - `WebGLRenderer` constructor doesn't use anymore `maxLights` parameter: shaders will be generated with the exact number of lights in the scene (it's now up to the application layer to make sure shaders compile on a particular system)
 - `ColorUtils.rgbToHsv()` got moved into `Color.getHSV()`
+- `Geometry` no longer has a `materials` property. `MeshFaceMaterials` usage is now like this: `new THREE.Mesh( geometry, new THREE.MeshFaceMaterials( [ material1, material2 ] ) )`. Meaning that `face.materialIndex` will map the array passed to `MeshFaceMaterials`.
 
 ##r51 → r52
 
