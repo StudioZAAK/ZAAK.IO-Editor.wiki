@@ -1,5 +1,7 @@
 ##r53 → r54dev
 
+- `Sprite` material properties are now in `SpriteMaterial`, used like this `new THREE.Sprite( new THREE.SpriteMaterial( { color: 0xff0000, map: texture, alphaTest: 0.5 } ) )`
+
 ##r52 → r53
 
 - `Sprite` now doesn't get anymore size automatically from the image size, use `sprite.scale.set( imageWidth, imageHeight, 1.0 )` to achieve the old behavior
