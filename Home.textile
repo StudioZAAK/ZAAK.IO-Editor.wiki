@@ -30,7 +30,7 @@
 "Using three.js in C# with SharpKit":https://github.com/mrdoob/three.js/wiki/Using-three.js-in-C%23-with-SharpKit
 
 *Components*
-"WebGLRenderer":https://github.com/mrdoob/three.js/wiki/WebGLRenderer
+"WebGLRenderer":http://mrdoob.github.com/three.js/docs/53/#Reference/Renderers/WebGLRenderer
 "Uniforms types":https://github.com/mrdoob/three.js/wiki/Uniforms-types
 
 h3. On the nets...
