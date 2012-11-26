@@ -16,7 +16,7 @@ Make sure you download ColladaLoader.js (find it somewhere by browsing the sourc
     <script type="text/javascript" src="ColladaLoader.js"></script>
 
 
-Since the Collada loader in r46 has [a known bug](https://github.com/mrdoob/three.js/issues/1073), you need to use the Collada loader from the `dev` branch. Note that Three.js is up at renderer version r49 as of 6th of July 2012 though.
+Use at least r47 since the Collada loader in r46 has [a known bug](https://github.com/mrdoob/three.js/issues/1073).
 
     var loader = new THREE.ColladaLoader();
     loader.load('path/to/your-model.dae', function (result) {
