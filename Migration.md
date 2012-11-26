@@ -2,6 +2,7 @@
 
 - `Sprite` material properties are now in `SpriteMaterial`, used like this `new THREE.Sprite( new THREE.SpriteMaterial( { color: 0xff0000, map: texture, alphaTest: 0.5 } ) )`
 - Renamed migrated sprite material properies: `Sprite.affectedByDistance` => `SpriteMaterial.sizeAttenuation` and `Sprite.mergeWith3D` => `SpriteMaterial.depthTest`
+- Renamed `renderer.shadowMapCullFrontFaces` => `renderer.shadowMaterialSide` (default value `true` => `THREE.BackSide`, other option `false` => `THREE.FrontSide`)
 
 ##r52 → r53
 
