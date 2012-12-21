@@ -60,6 +60,11 @@ If you have Ruby installed, you can get the same result running this instead:
 ruby -r webrick -e "s = WEBrick::HTTPServer.new(:Port => 8000, :DocumentRoot => Dir.pwd); trap('INT') { s.shutdown }; s.start"
 ```
 
+PHP also has a built-in web server, starting with php 5.4.0:
+```bash
+php -S localhost:8000
+```
+
 Of course, you can use any other regular full-fledged web server like [Apache](http://www.apachefriends.org/en/xampp.html) or [nginx](http://nginx.org/).
 
 Example with lighttpd, which is a very lightweight general purpose webserver (on MAC OSX):
