@@ -1,12 +1,13 @@
 ##r53 → r54dev
 
-- `Sprite` material properties are now in `SpriteMaterial`, used like this `new THREE.Sprite( new THREE.SpriteMaterial( { color: 0xff0000, map: texture, alphaTest: 0.5 } ) )`
+- `Sprite` material properties are now in `SpriteMaterial`, used like this `new THREE.Sprite( new THREE.SpriteMaterial( { color: 0xff0000, map: texture, alphaTest: 0.5 } ) )`.
 - Renamed migrated sprite material properies: `Sprite.affectedByDistance` => `SpriteMaterial.sizeAttenuation` and `Sprite.mergeWith3D` => `SpriteMaterial.depthTest`
-- Renamed `renderer.shadowMapCullFrontFaces` => `renderer.shadowMapCullFace` (default value `true` => `THREE.CullFaceFront`, other option `false` => `THREE.CullFaceBack`)
+- Renamed `renderer.shadowMapCullFrontFaces` => `renderer.shadowMapCullFace` (default value `true` => `THREE.CullFaceFront`, other option `false` => `THREE.CullFaceBack`).
 - Renamed `color.getContextStyle` to `color.getStyle`.
 - `Rectangle` replaced  with `Box2`.
-- `UV` replaced with `Vector2`
-- `Matrix4.makeTranslation` and `Matrix4.makeScale` now take `Vector3` instead of three scalars 
+- `UV` replaced with `Vector2`.
+- `Matrix4.makeTranslation` and `Matrix4.makeScale` now take `Vector3` instead of three scalars
+- Moved `SubdivisionModifier` out of the build to `examples/js/modifiers`.
 
 ##r52 → r53
 
