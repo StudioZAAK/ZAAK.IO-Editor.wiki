@@ -4,6 +4,7 @@
 - Renamed migrated sprite material properies: `Sprite.affectedByDistance` => `SpriteMaterial.sizeAttenuation` and `Sprite.mergeWith3D` => `SpriteMaterial.depthTest`
 - Renamed `renderer.shadowMapCullFrontFaces` => `renderer.shadowMapCullFace` (default value `true` => `THREE.CullFaceFront`, other option `false` => `THREE.CullFaceBack`)
 - Renamed `color.getContextStyle` to `color.getStyle`.
+- `Rectangle` replaced  with `Box2`.
 - `UV` replaced with `Vector2`
 - `Matrix4.makeTranslation` and `Matrix4.makeScale` now take `Vector3` instead of three scalars 
 
