@@ -1,5 +1,29 @@
 ##r54 → r55dev
 
+- `Matrix3.multiplyVector3()` changed to `Vector3.applyMatrix3()`
+- `Matrix4.multiplyVector3()` changed to `Vector3.applyMatrix4()`
+- `Matrix4.multiplyVector4()` changed to `Vector4.applyMatrix4()`
+- `Quaternion.multiplyVector3()` changed to `Vector3.applyQuaternion()`
+- Renamed `Color` methods:
+  - `.lerpSelf()` to `.lerp()`
+- Renamed `Vector2`, `Vector3` and `Vector4` methods:
+  - `.add()` to `.addVectors()`
+  - `.addSelf()` to `.add()`
+  - `.sub()` to `.subVectors()`
+  - `.subSelf()` to `.sub()`
+  - `.minSelf()` to `.min()`
+  - `.maxSelf()` to `.max()`
+  - `.clampSelf()` to `.clamp()`
+  - `.lerpSelf()` to `.lerp()`
+- Renamed `Matrix4` methods:
+  - `.multiply()` to `.multiplyMatrices()`
+  - `.multiplySelf()` to `.multiply()`
+- Renamed `Quaternion` methods:
+  - `.multiply()` to `.multiplyQuaternions()`
+  - `.multiplySelf()` to `.multiply()`
+  
+
+
 ##r53 → r54
 
 - `Sprite` material properties are now in `SpriteMaterial`, used like this `new THREE.Sprite( new THREE.SpriteMaterial( { color: 0xff0000, map: texture, alphaTest: 0.5 } ) )`.
