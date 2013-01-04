@@ -21,8 +21,8 @@
 - Renamed `Quaternion` methods:
   - `.multiply()` to `.multiplyQuaternions()`
   - `.multiplySelf()` to `.multiply()`
-  
-
+- Moved `GeometryUtils.explode` to `ExplodeModifier`
+- Moved `GeometryUtils.tessellate` to `TessellateModifier`
 
 ##r53 → r54
 
