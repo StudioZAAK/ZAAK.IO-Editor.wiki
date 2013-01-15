@@ -1,7 +1,7 @@
 ##r54 → r55dev
 
 - `Matrix3.multiplyVector3()` changed to `Vector3.applyMatrix3()`
-- `Matrix4.multiplyVector3()` changed to `Vector3.applyMatrix4()`
+- `Matrix4.multiplyVector3()` changed to `Vector3.applyMatrix4()` and `Vector3.projectPoint()`
 - `Matrix4.multiplyVector4()` changed to `Vector4.applyMatrix4()`
 - `Quaternion.multiplyVector3()` changed to `Vector3.applyQuaternion()`
 - Renamed `Color` methods:
