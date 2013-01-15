@@ -20,9 +20,9 @@ Next thing we will do is define a material. For lines we have to use `LineBasicM
 After material we will need a `Geometry` with some vertices:
 
         var geometry = new THREE.Geometry();
-        geometry.vertices.push(new THREE.Vector3(-10, 0, 0));
-        geometry.vertices.push(new THREE.Vector3(0, 10, 0));
-        geometry.vertices.push(new THREE.Vector3(10, 0, 0));
+        geometry.vertices.push(new THREE.Vertex(new THREE.Vector3(-10, 0, 0)));
+        geometry.vertices.push(new THREE.Vertex(new THREE.Vector3(0, 10, 0)));
+        geometry.vertices.push(new THREE.Vertex(new THREE.Vector3(10, 0, 0)));
         
 Note that lines are drawn between each consecutive pair of vertices, but not between the first and last (the line is not closed.)
 
