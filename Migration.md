@@ -32,7 +32,7 @@
 - Renamed `color.getContextStyle` to `color.getStyle`.
 - Moved `Ray` casting methods to `Raycaster`.
 - `Rectangle` replaced  with `Box2`.
-- `UV` replaced with `Vector2`.
+- `UV` replaced with `Vector2`. This means `.u` and `.v` are now `.x` and `.y`.
 - `Matrix4.makeTranslation` and `Matrix4.makeScale` now take `Vector3` instead of three scalars
 - Moved `SubdivisionModifier` out of the build to `examples/js/modifiers`.
 
