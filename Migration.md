@@ -25,6 +25,8 @@
   - `.multiplySelf()` to `.multiply()`
 - Moved `GeometryUtils.explode` to `ExplodeModifier`
 - Moved `GeometryUtils.tessellate` to `TessellateModifier`
+- `Matrix4.makeTranslation` and `Matrix4.makeScale` now take  three scalars instead of `Vector3`.
+
 
 ##r53 → r54
 
