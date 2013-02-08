@@ -65,6 +65,18 @@ PHP also has a built-in web server, starting with php 5.4.0:
 php -S localhost:8000
 ```
 
+Node.js has a simple HTTP server package. To install:
+```bash
+npm install http-server -g
+```
+
+To run:
+```bash
+http-server .
+```
+
+Other simple alternatives are [discussed here](http://stackoverflow.com/q/12905426/24874) on Stack Overflow.
+
 Of course, you can use any other regular full-fledged web server like [Apache](http://www.apachefriends.org/en/xampp.html) or [nginx](http://nginx.org/).
 
 Example with lighttpd, which is a very lightweight general purpose webserver (on MAC OSX):
