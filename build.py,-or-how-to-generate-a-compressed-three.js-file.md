@@ -1,3 +1,27 @@
+This page describes how to compile your Three.js file.
+
+# Quickstart (Mac/Linux):
+
+* Clone (or download and unzip) the project to your file system:
+```bash
+$ git clone https://github.com/mrdoob/three.js.git
+```
+
+* Do your building in the ./three.js/utils/build/ subdirectory.
+```bash
+$ cd ./three.js/utils/build
+```
+
+* Run the build.py script.
+```bash
+$ python build.py --include utils/build/includes/common.json
+```
+
+You should see output saying that Three.js was compiled in the three.js/build directory.  For more build options, type this:
+```bash
+python build.py -h
+```
+
 ***
 # This page is currently invalid and needs to be rewritten.
 ###  Except "Recommended for Windows"
