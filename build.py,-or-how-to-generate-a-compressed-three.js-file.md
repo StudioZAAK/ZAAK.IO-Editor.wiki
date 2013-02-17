@@ -14,7 +14,7 @@ $ cd ./three.js/utils/build
 
 * Run the build.py script.
 ```bash
-$ python build.py --include utils/build/includes/common.json
+$ python build.py --include common
 ```
 
 You should see output saying that Three.js was compiled in the three.js/build directory.  For more build options, type this:
