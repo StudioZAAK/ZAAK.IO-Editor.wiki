@@ -2,6 +2,9 @@
 
 ##r55 → r56
 
+- `Color.setHSV()` and `Color.getHSV()` replaced by `.setHSL()` and `.getHSL()`
+- Replaced `ColorUtils.adjustHSV()` with Color's `.offsetHSL()`
+
 ##r54 → r55
 
 - `Matrix3.multiplyVector3()` changed to `Vector3.applyMatrix3()`
