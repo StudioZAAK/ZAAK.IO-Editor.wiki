@@ -4,6 +4,7 @@
 
 - `Color.setHSV()` and `Color.getHSV()` replaced by `.setHSL()` and `.getHSL()`
 - Replaced `ColorUtils.adjustHSV()` with Color's `.offsetHSL()`
+- Renamed `Box3/Line3/Plane/Ray/Sphere`'s `.transform()` to `applyMatrix4()`
 
 ##r54 → r55
 
