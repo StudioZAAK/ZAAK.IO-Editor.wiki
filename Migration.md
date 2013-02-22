@@ -2,6 +2,7 @@
 
 ##r55 → r56
 
+- Removed `getPosition()` and `getColumn*()` from `Matrix4`
 - `Color.setHSV()` and `Color.getHSV()` replaced by `.setHSL()` and `.getHSL()`
 - Replaced `ColorUtils.adjustHSV()` with Color's `.offsetHSL()`
 - Renamed `Box3/Line3/Plane/Ray/Sphere`'s `.transform()` to `applyMatrix4()`
