@@ -18,17 +18,15 @@ The second step is to define a camera which the renderer object will use in rend
 	);
 	camera.position.set( -15, 10, 15 );
 	camera.lookAt( scene.position );
-	scene.add( camera );
 
 The first parameter passed determines how wide the field of view is. The second parameter is the aspect ratio which is calculated by dividing the viewing area's width by its height. The third and fourth parameters specify cut-off points for objects in the camera's view. If an object's distance from the camera does not fall in the range between NEAR and FAR then that object is not rendered. The last line sets the camera's XYZ coordinates to -15, 10, and 15 respectively.
 
-Step three creates a white cube that is 5 units wide, tall and deep, adds the Lambert material, and adds it to the scene.
+Step three creates a cube that is 5 units wide, tall and deep, adds the Lambert material, and adds it to the scene.
 
-	var cube = new THREE.Mesh(
-		new THREE.CubeGeometry( 5, 5, 5 ),
-		new THREE.MeshLambertMaterial( { color: 0xFF0000 } )
-	);
-	scene.add( cube );
+	var geometry = new THREE.CubeGeometry( 5, 5, 5 );
+	var material = new THREE.MeshLambertMaterial( { color: 0xFF0000 } );
+	var mesh = new THREE.Mesh( geometry, material );
+	scene.add( mesh );
 
 For the last step in setting up a scene we create a yellow light source and add it to the scene.
 
@@ -38,56 +36,48 @@ For the last step in setting up a scene we create a yellow light source and add 
 
 Finally we render the scene which displays our scene through the camera's eye.
 
-	renderer.render(scene, camera);
+	renderer.render( scene, camera );
 
 Everything together in a working example with a minimal HTML template:
 	
 	<!DOCTYPE html>
-	
 	<html>
-	
 	<head>
-		<title>Getting Started with Three.js</title>
-		
-		<script type="text/javascript" src="Three.js"></script>
-		<script type="text/javascript">
+		<title>Getting Started with Three.js</title>	
+		<script src="three.min.js"></script>
+		<script>
 		window.onload = function() {
 				
-				var renderer = new THREE.WebGLRenderer();
-				renderer.setSize( 800, 600 );
-				document.body.appendChild( renderer.domElement );
+			var renderer = new THREE.WebGLRenderer();
+			renderer.setSize( 800, 600 );
+			document.body.appendChild( renderer.domElement );
 				
-				var scene = new THREE.Scene();
+			var scene = new THREE.Scene();
 				
-				var camera = new THREE.PerspectiveCamera(
-												35,				// Field of view
-												800 / 600,		// Aspect ratio
-												0.1,			// Near plane
-												10000			// Far plane
-											);
-				camera.position.set( -15, 10, 10 );
-				camera.lookAt( scene.position );
-
-				scene.add( camera );
+			var camera = new THREE.PerspectiveCamera(
+				35,			// Field of view
+				800 / 600,		// Aspect ratio
+				0.1,			// Near plane
+				10000			// Far plane
+			);
+			camera.position.set( -15, 10, 10 );
+			camera.lookAt( scene.position );
+			
+			var geometry = new THREE.CubeGeometry( 5, 5, 5 );
+			var material = new THREE.MeshLambertMaterial( { color: 0xFF0000 } );
+			var mesh = new THREE.Mesh( geometry, material );
+			scene.add( mesh );
 				
-				var cube = new THREE.Mesh(
-										new THREE.CubeGeometry( 5, 5, 5 ),
-										new THREE.MeshLambertMaterial( { color: 0xFF0000 } )
-									);
-				scene.add( cube );
+			var light = new THREE.PointLight( 0xFFFF00 );
+			light.position.set( 10, 0, 10 );
+			scene.add( light );
 				
-				var light = new THREE.PointLight( 0xFFFF00 );
-				light.position.set( 10, 0, 10 );
-				scene.add( light );
+			renderer.render( scene, camera );
 				
-				renderer.render( scene, camera );
-				
-			};
+		};
 		</script>
 	</head>
-	
 	<body></body>
-	
 	</html>
 
-That's how simple and easy three.js makes WebGL. Only 20 lines of Javascript to initialize and render a scene.
+15 lines of Javascript to initialize and render a scene.
