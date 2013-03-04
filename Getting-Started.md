@@ -55,7 +55,7 @@ Everything together in a working example with a minimal HTML template:
 			var scene = new THREE.Scene();
 				
 			var camera = new THREE.PerspectiveCamera(
-				35,			// Field of view
+				35,				// Field of view
 				800 / 600,		// Aspect ratio
 				0.1,			// Near plane
 				10000			// Far plane
