@@ -7,7 +7,8 @@ geometry.elementsNeedUpdate -> geometry.attributes.position.needsUpdate
 geometry.normalsNeedUpdate -> geometry.attributes.normal.needsUpdate
 geometry.uvsNeedUpdate -> geometry.attributes.uv.needsUpdate
 geometry.colorsNeedUpdate -> geometry.attributes.color.needsUpdate
-geometry.tangentsNeedUpdate -> geometry.attributes.custom.needsUpdate
+geometry.tangentsNeedUpdate -> geometry.attributes.tangent.needsUpdate 
+* -> geometry.attributes.custom.needsUpdate
 ```
 
 
