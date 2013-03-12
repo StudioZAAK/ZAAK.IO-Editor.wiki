@@ -1,4 +1,15 @@
 ##r56 → r57dev
+- For `BufferGeometry`
+
+```
+geometry.verticesNeedUpdate -> geometry.attributes.index.needsUpdate
+geometry.elementsNeedUpdate -> geometry.attributes.position.needsUpdate
+geometry.normalsNeedUpdate -> geometry.attributes.normal.needsUpdate
+geometry.uvsNeedUpdate -> geometry.attributes.uv.needsUpdate
+geometry.colorsNeedUpdate -> geometry.attributes.color.needsUpdate
+geometry.tangentsNeedUpdate -> geometry.attributes.custom.needsUpdate
+```
+
 
 ##r55 → r56
 
