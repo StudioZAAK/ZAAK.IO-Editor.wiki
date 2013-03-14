@@ -1,16 +1,16 @@
-##r56 → r57dev
+##r57 → r58dev
+
+##r56 → r57
 - For `BufferGeometry`
-
-```
-geometry.verticesNeedUpdate -> geometry.attributes.index.needsUpdate
-geometry.elementsNeedUpdate -> geometry.attributes.position.needsUpdate
-geometry.normalsNeedUpdate -> geometry.attributes.normal.needsUpdate
-geometry.uvsNeedUpdate -> geometry.attributes.uv.needsUpdate
-geometry.colorsNeedUpdate -> geometry.attributes.color.needsUpdate
-geometry.tangentsNeedUpdate -> geometry.attributes.tangent.needsUpdate 
-* -> geometry.attributes.custom.needsUpdate
-```
-
+  - `geometry.verticesNeedUpdate` to `geometry.attributes.index.needsUpdate`
+  - `geometry.elementsNeedUpdate` to `geometry.attributes.position.needsUpdate`
+  - `geometry.normalsNeedUpdate` to `geometry.attributes.normal.needsUpdate`
+  - `geometry.uvsNeedUpdate` to `geometry.attributes.uv.needsUpdate`
+  - `geometry.colorsNeedUpdate` to `geometry.attributes.color.needsUpdate`
+  - `geometry.tangentsNeedUpdate` to `geometry.attributes.tangent.needsUpdate`
+  - `*` -> `geometry.attributes.custom.needsUpdate`
+- Removed `Matrix4`'s `rotateAxis`. Use `Vector3.transformDirection( matrix )` instead.
+- Removed `AsteriskGeometry`.
 
 ##r55 → r56
 
