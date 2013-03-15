@@ -43,6 +43,7 @@ h3. On the nets...
 *Examples*
 "Three.js Examples":http://stemkoski.github.com/Three.js/
 "Examples created by Yomotsu using THREE.js":http://yomotsu.github.com/threejs-examples/
+"3d news picture wall like cooliris":http://www.thecloudliving.com/
 
 *Presentations*
 "WebGL Camp 3, AlteredQualia Presentation":http://www.youtube.com/watch?v=Dir4KO9RdhM
