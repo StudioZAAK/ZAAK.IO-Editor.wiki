@@ -11,6 +11,7 @@
   - `*` -> `geometry.attributes.custom.needsUpdate`
 - Removed `Matrix4`'s `rotateAxis`. Use `Vector3.transformDirection( matrix )` instead.
 - Removed `AsteriskGeometry`.
+- Removed `Color`'s `setHSV`. Use `ColorConverter.setHSV( color, h, s, v )` instead.
 
 ##r55 → r56
 
