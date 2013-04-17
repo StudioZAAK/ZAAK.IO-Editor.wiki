@@ -14,7 +14,7 @@ Here is the code that we will use:
 Next thing we will do is define a material. For lines we have to use `LineBasicMaterial`.
         
         var material = new THREE.LineBasicMaterial({
-            color: 0x0000ff,
+            color: 0x0000ff
         });
        
 After material we will need a `Geometry` with some vertices:
