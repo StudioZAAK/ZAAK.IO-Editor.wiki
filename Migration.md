@@ -8,7 +8,7 @@
 - Renamed `Matrix4`'s `setRotationFrom*()` to `makeRotationFrom*()`.
 - Renamed `Matrix4`'s `compose()` to `makeFromPositionQuaternionScale()`.
 - Renamed `Object3D`'s `getChildByName()` to `getObjectByName()`.
-- Removed `Object3D`'s matrixRotationWorld property.
+- Removed `Object3D`'s `matrixRotationWorld` property.
 
 ##r56 → r57
 - For `BufferGeometry`
