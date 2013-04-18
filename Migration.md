@@ -3,7 +3,7 @@
 ##r57 → r58
 
 - Removed `Matrix4`'s `translate()`, `rotateX()`, `rotateY()`, `rotateZ()`, `rotateByAxis()` and `crossVector()`.
-- Removed `setClearColorHex()` from `CanvasRenderer` and `WebGLRenderer`.
+- Removed `setClearColorHex()` from `CanvasRenderer` and `WebGLRenderer`. Use `setClearColor()` instead.
 - Renamed `Matrix4`'s `extractPosition()` to `copyPosition()`.
 - Renamed `Matrix4`'s `setRotationFrom*()` to `makeRotationFrom*()`.
 - Renamed `Matrix4`'s `compose()` to `makeFromPositionQuaternionScale()`.
