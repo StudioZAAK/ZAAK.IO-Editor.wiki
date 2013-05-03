@@ -12,8 +12,8 @@
 
 ##r56 → r57
 - For `BufferGeometry`
-  - `geometry.verticesNeedUpdate` to `geometry.attributes.index.needsUpdate`
-  - `geometry.elementsNeedUpdate` to `geometry.attributes.position.needsUpdate`
+  - `geometry.verticesNeedUpdate` to `geometry.attributes.position.needsUpdate`
+  - `geometry.elementsNeedUpdate` to `geometry.attributes.index.needsUpdate`
   - `geometry.normalsNeedUpdate` to `geometry.attributes.normal.needsUpdate`
   - `geometry.uvsNeedUpdate` to `geometry.attributes.uv.needsUpdate`
   - `geometry.colorsNeedUpdate` to `geometry.attributes.color.needsUpdate`
