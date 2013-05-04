@@ -16,7 +16,7 @@ If you use option 1, be aware that you may open yourself to some vulnerabilities
 
 ***
 
-### Change local files security policy in safari
+### Change local files security policy in Safari
 
 Enable the develop menu using the preferences panel, under Advanced -> "Show develop menu in menu bar"
 
