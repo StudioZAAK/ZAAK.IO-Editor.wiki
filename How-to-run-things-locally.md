@@ -16,6 +16,12 @@ If you use option 1, be aware that you may open yourself to some vulnerabilities
 
 ***
 
+### Change local files security policy in safari
+
+Enable the develop menu using the preferences panel, under Advanced -> "Show develop menu in menu bar"
+
+Then from the safari "Develop" menu, select "Disable local file restrictions", it is also worth noting safari has some odd behaviour with caches, so it is advisable to use the "Disable caches" option in the same menu; if you are editing & debugging using safari.
+
 ### Change local files security policy in Chrome
 
 Start Chrome executable with a command line flag:
