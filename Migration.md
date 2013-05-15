@@ -71,6 +71,7 @@
 - `UV` replaced with `Vector2`. This means `.u` and `.v` are now `.x` and `.y`.
 - `Matrix4.makeTranslation` and `Matrix4.makeScale` now take `Vector3` instead of three scalars
 - Moved `SubdivisionModifier` out of the build to `examples/js/modifiers`.
+- Renamed and moved `Renderer.deallocateObject()` => `Geometry.dispose()` and `BufferGeometry.dispose()`
 
 ##r52 → r53
 
