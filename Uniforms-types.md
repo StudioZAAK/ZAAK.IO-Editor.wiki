@@ -46,7 +46,7 @@ var uniformsExample = {
 
 "uMat4Array" : { type: "m4v", value: [ new THREE.Matrix4(), new THREE.Matrix4() ] }, // Matrix4 array
 
-"uTexArray" : { type: "tv", value: 2, texture: [ new THREE.Texture(), new THREE.Texture() ] } // texture array (regular)
+"uTexArray" : { type: "tv", value: [ new THREE.Texture(), new THREE.Texture() ] } // texture array (regular)
                                                                                               // texture units start from value
 
 };
