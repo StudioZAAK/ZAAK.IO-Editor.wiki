@@ -89,4 +89,4 @@ graphics to students learning physics and math.
 "Einstieg in WebGL mit three.js":http://www.senaeh.de/einstieg-in-webgl-mit-three-js/ - Three.js tutorial in German
 "Learning Three.js":http://learningthreejs.com/ - blog where each post is dedicated to teaching an aspect of Three.js
 
-Also checkout [Three.js on Hacker Notes](http://www.thehackernotes.com/mrdoob/three.js)
+Also checkout "Three.js on Hacker Notes":http://www.thehackernotes.com/mrdoob/three.js
