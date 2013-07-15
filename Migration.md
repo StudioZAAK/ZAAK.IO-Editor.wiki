@@ -53,6 +53,8 @@
 - Renamed `Quaternion` methods:
   - `.multiply()` to `.multiplyQuaternions()`
   - `.multiplySelf()` to `.multiply()`
+- Renamed `Frustum` methods:
+  - `.contains()` to `.intersectsObject()`
 - Moved `GeometryUtils.explode` to `ExplodeModifier`
 - Moved `GeometryUtils.tessellate` to `TessellateModifier`
 - Moved `ShaderUtils.lib` to `ShaderLib`
