@@ -2,7 +2,8 @@
 
 ##r58 → r59
 
-- Removed `Object3D`'s `useQuaternion`. The library now uses quaternions by default. However, there is some magic in place to keep `Object3D`'s `rotation` (`Euler`) working.
+- Removed `Object3D.useQuaternion`. The library now uses quaternions by default. However, there is some magic in place to keep `Object3D`'s `rotation` (`Euler`) working.
+- Moved `Object3D.eulerOrder` to `Object3D.rotation.order`.
 
 ##r57 → r58
 
