@@ -29,6 +29,7 @@
 - Removed `Matrix4`'s `rotateAxis`. Use `Vector3.transformDirection( matrix )` instead.
 - Removed `AsteriskGeometry`.
 - Removed `Color`'s `setHSV`. Use `ColorConverter.setHSV( color, h, s, v )` instead.
+- Renamed `JSONLoader`'s `createModel()` to `parse()`.
 
 ##r55 → r56
 
