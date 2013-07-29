@@ -1,0 +1,1 @@
+Hello friend, I would like to know how export DAE from three.js
