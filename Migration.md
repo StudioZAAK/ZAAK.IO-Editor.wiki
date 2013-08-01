@@ -2,6 +2,7 @@
 
 ##r58 → r59
 
+- `Object3D.rotation` is now of type `THREE.Euler`.
 - Removed `Object3D.useQuaternion`. The library now uses quaternions by default. However, there is some magic in place to keep `Object3D`'s `rotation` (`Euler`) working.
 - Moved `Object3D.eulerOrder` to `Object3D.rotation.order`.
 - Moved `Object3D.defaultEulerOrder` to `Euler.DefaultOrder`.
