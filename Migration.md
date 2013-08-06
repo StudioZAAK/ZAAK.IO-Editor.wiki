@@ -1,5 +1,7 @@
 ##r59 → r60dev
 
+- `Face4` is removed. Use 2 `Face3` to emulate it.
+
 ##r58 → r59
 
 - `Object3D.rotation` is now of type `THREE.Euler`.
