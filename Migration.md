@@ -1,4 +1,4 @@
-##r59 → r60dev
+##r59 → r60
 
 - `Face4` is removed. Use 2 `Face3` to emulate it.
 
