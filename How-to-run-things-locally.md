@@ -44,7 +44,7 @@ On Windows, the easiest is probably to create a special shortcut which has added
 
 ### Run local server
 
-The simplest way to run a local HTTP server is a Firefox Addon called [DivHTTP](http://addons.mozilla.org/en/firefox/addon/divhttp) which provides a full HTTP server running inside the browser. Avalible in all platforms where Firefox is avalible (except Android).
+The simplest way to run a local HTTP server is a Firefox Addon called [DivHTTP](http://addons.mozilla.org/en/firefox/addon/divhttp) which provides a full HTTP server running inside the browser. Available in all platforms where Firefox is available (except Android).
 
 
 If you have [Python](http://python.org/) installed, it should be enough to run this from a command line:
