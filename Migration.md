@@ -1,3 +1,8 @@
+##r61 → r62
+
+- `Particle` removed. Use `Sprite` instead.
+- `ParticleMaterial` removed. Use `ParticleSystemMaterial` or `SpriteMaterial`.
+
 ##r59 → r60
 
 - `Face4` removed. Use 2 `Face3` to emulate it.
