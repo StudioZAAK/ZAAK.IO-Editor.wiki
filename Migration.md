@@ -1,3 +1,7 @@
+##r62 → r63
+
+- `WebGLRenderer` background to opaque (black) by default.
+
 ##r61 → r62
 
 - `Particle` removed. Use `Sprite` instead.
