@@ -25,8 +25,7 @@ Enable the develop menu using the preferences panel, under Advanced -> "Show dev
 Then from the safari "Develop" menu, select "Disable local file restrictions", it is also worth noting safari has some odd behaviour with caches, so it is advisable to use the "Disable caches" option in the same menu; if you are editing & debugging using safari.
 
 #### Chrome
-
-Start Chrome executable with a command line flag:
+Close all running chrome instances first. Then start Chrome executable with a command line flag:
 
 ```
 chrome --allow-file-access-from-files
