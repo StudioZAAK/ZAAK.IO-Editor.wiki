@@ -56,10 +56,10 @@ h3. On the nets...
 "Animated selective glow in Three.js":http://bkcore.com/blog/3d/webgl-three-js-animated-selective-glow.html by "BKcore":https://github.com/BKcore
 "Max to Three.js workflow tips and tricks":http://bkcore.com/blog/3d/webgl-three-js-workflow-tips.html by "BKcore":https://github.com/BKcore
 "On the twelfth day of Xmas, take a whirlwind look at Three.js":http://www.12devsofxmas.co.uk/2012/01/webgl-and-three-js/ by "Paul King":http://github.com/nrocy
-"Getting Started with Three.js":http://aerotwist.com/lab/getting-started-with-three-js/ by "Paul Lewis":https://github.com/paullewis/
-"An Introduction to Shaders - Part 1":http://aerotwist.com/lab/an-introduction-to-shaders-part-1/ by "Paul Lewis":https://github.com/paullewis/
-"An Introduction to Shaders - Part 2":http://aerotwist.com/lab/an-introduction-to-shaders-part-2/ by "Paul Lewis":https://github.com/paullewis/
-"Creating Particles with Three.js":http://aerotwist.com/lab/creating-particles-with-three-js/ by "Paul Lewis":https://github.com/paullewis/
+"Getting Started with Three.js":http://aerotwist.com/tutorials/getting-started-with-three-js/ by "Paul Lewis":https://github.com/paullewis/
+"An Introduction to Shaders - Part 1":http://aerotwist.com/tutorials/an-introduction-to-shaders-part-1/ by "Paul Lewis":https://github.com/paullewis/
+"An Introduction to Shaders - Part 2":http://aerotwist.com/tutorials/an-introduction-to-shaders-part-2/ by "Paul Lewis":https://github.com/paullewis/
+"Creating Particles with Three.js":http://aerotwist.com/tutorials/creating-particles-with-three-js/ by "Paul Lewis":https://github.com/paullewis/
 
 *More Documentation*
 "Walking Map":http://ushiroad.com/3j/
