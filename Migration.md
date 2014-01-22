@@ -64,6 +64,8 @@
   - `.addSelf()` to `.add()`
   - `.sub()` to `.subVectors()`
   - `.subSelf()` to `.sub()`
+  - `.cross()` to `.crossVectors()`
+  - `.crossSelf()` to `.cross()`
   - `.minSelf()` to `.min()`
   - `.maxSelf()` to `.max()`
   - `.clampSelf()` to `.clamp()`
