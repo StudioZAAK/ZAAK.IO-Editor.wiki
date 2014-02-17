@@ -1,6 +1,7 @@
-### Loaders  
-
-Collada Loader  
-GLGE Loader  
-Scenejs Loader  
-
+* Replace Catmull-Rom based [SubdivisionModifier](https://github.com/mrdoob/three.js/blob/master/examples/js/modifiers/SubdivisionModifier.js) with a Loop subdivision implementation:
+http://en.wikipedia.org/wiki/Loop_subdivision_surface
+* Make [CSS3DRenderer](https://github.com/mrdoob/three.js/blob/master/examples/js/renderers/CSS3DRenderer.js)  `preserve-3d`-less so it works on IE9+.
+* `Geometry2` implementation of all [primitives](https://github.com/mrdoob/three.js/tree/master/src/extras/geometries). (Use [PlaneGeometry2](https://github.com/mrdoob/three.js/blob/master/src/extras/geometries/PlaneGeometry2.js) as reference)
+* `3DSLoader`
+* `MayaLoader`
+* `BVHLoader`. [GWT implementation](https://sites.google.com/a/cgspeed.com/cgspeed/motion-capture/cmu-bvh-conversion), [resources](https://sites.google.com/a/cgspeed.com/cgspeed/motion-capture/cmu-bvh-conversion)
