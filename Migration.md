@@ -3,6 +3,10 @@
 - Renamed `CubeGeometry` to `BoxGeometry`.
 - Removed `dynamic` property from `BufferGeometry`.
 
+##r64 → r65
+
+- Removed `physicallyBasedShading` property from `WebGLRenderer`.
+
 ##r62 → r63
 
 - `WebGLRenderer` background to opaque (black) by default.
