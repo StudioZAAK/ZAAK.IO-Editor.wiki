@@ -19,7 +19,7 @@
 6: 0 = no face color, 1 = face color (1 index)  
 7: 0 = no face vertex colors, 1 = face vertex colors (3 indices or 4 indices)  
 
-skinning uses the same indices as vertices
+Skinning is the result of three properties, `influencesPerVertex`, `skinIndices`, and `skinWeights`. The value `influencesPerVertex` will determine the number of elements in the other two. For every vertex, there should be an appropriate number of entries in `skinIndices` where the value is the index of the bone which is influencing the vertex. If there are 2 influences per vertex, index 0 and 1 of `skinIndices` and `skinWeights` will be applied to vertex 0, 2 and 3 will be applied to vertex 1, etc.
 
 ### Changes
 
