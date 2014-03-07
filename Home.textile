@@ -82,7 +82,6 @@ h3. On the nets...
 graphics to students learning physics and math.
 
 *Tutorials & Courses*
- "WEBGL Game Programming for beginners":http://www.dmu.com/webgl - Free lessons. Many interactive demos.  
 "Guida a ThreeJS":http://www.html5answer.netsons.org/indice/#threejs - Three.js tutorial in Italian
 "Interactive 3D Graphics":https://www.udacity.com/course/cs291 - Free course on Udacity that teaches the fundamentals of 3D Graphics, and uses Three.js as it coding tool.
 "Building A Physics Simulation Environment":http://www.natural-science.or.jp/article/20120220155529.php - Three.js tutorial in Japanese
