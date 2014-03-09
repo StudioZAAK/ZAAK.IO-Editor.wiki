@@ -1,3 +1,5 @@
+Work in progress.
+
 ### Example of MeshPhongMaterial
 
 ```json
