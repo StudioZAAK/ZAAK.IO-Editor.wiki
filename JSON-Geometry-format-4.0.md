@@ -1,0 +1,50 @@
+### Example of BufferGeometry
+
+```json
+{
+	"metadata": {
+		"version": 4,
+		"type": "BufferGeometry",
+		"generator": "BufferGeometryExporter"
+	},
+	"attributes": {
+		"position": {
+			"itemSize": 3,
+			"type": "Float32Array",
+			"array": [50,50,50,...]
+		},
+		"normal": {
+			"itemSize": 3,
+			"type": "Float32Array",
+			"array": [1,0,0,...]
+		},
+		"uv": {
+			"itemSize": 2,
+			"type": "Float32Array",
+			"array": [0,1,...]
+		}
+	},
+	"boundingSphere": {
+		"center": [0,0,0],
+		"radius": 86.60254037844386
+	}
+}
+```
+
+### Example of Geometry
+
+Refer to [[JSON Model format 3.1]] for parsing the `faces` array.
+
+```json
+{
+	"metadata": {
+		"version": 4,
+		"type": "geometry",
+		"generator": "GeometryExporter"
+	},
+	"vertices": [50,50,50,...],
+	"normals": [1,0,0,...],
+	"uvs": [[0,1,...]],
+	"faces": [56,0,2,1,0,1,2,0,0,0,0,...]
+}
+```
