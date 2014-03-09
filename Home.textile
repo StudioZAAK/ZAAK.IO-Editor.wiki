@@ -4,7 +4,7 @@
 [[JSON Model format 3.1]] (Soon to be deprecated)
 [[JSON Geometry format 4.0]]
 [[JSON Material format 4.0]]
-[[JSON Object format 4.0]]
+[[JSON Object/Scene format 4.0]]
 
 *F.A.Q.*
 "What are the major features in Three.js?":https://github.com/mrdoob/three.js/wiki/Features
