@@ -1,3 +1,5 @@
+Work in progress.
+
 ### Example of Scene with a Box and a Light.
 
 ```json
