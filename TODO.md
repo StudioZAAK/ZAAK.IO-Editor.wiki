@@ -6,7 +6,6 @@
 * Support edge cases and UVs for [Loop subdivision](http://en.wikipedia.org/wiki/Loop_subdivision_surface). (https://github.com/mrdoob/three.js/blob/master/examples/js/modifiers/SubdivisionModifier.js)
 
 * `BoxGeometry`'s `BufferGeometry` port
-* `CircleGeometry`'s `BufferGeometry` port
 * `CylinderGeometry`'s `BufferGeometry` port
 * `ExtrudeGeometry`'s `BufferGeometry` port
 * `IcosahedronGeometry`'s `BufferGeometry` port
