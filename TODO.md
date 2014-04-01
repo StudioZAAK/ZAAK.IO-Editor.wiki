@@ -29,3 +29,5 @@
 * `STLLoader`'s `BufferGeometry` port
 * `VRMLLoader`'s `BufferGeometry` port
 * `VTKLoader`'s `BufferGeometry` port
+
+* `Projector`: Implement world space line clipping.
