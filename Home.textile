@@ -3,6 +3,7 @@
 "Documentation":http://mrdoob.github.com/three.js/docs/
 [[JSON Model format 3]] (Soon to be deprecated)
 [[JSON Geometry format 4]]
+[[JSON Texture format 4]]
 [[JSON Material format 4]]
 [[JSON Object/Scene format 4]]
 
