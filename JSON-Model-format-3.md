@@ -101,12 +101,6 @@ Skinning is the result of three properties, `influencesPerVertex`, `skinIndices`
 ### Core
 
 ```javascript
-THREE.Vertex = function ( position ) {
-	
-	this.position = Vector3;
-
-};
-
 THREE.Face3 = function ( a, b, c, normal, materials ) {
 
 	// vertex indices
