@@ -27,6 +27,7 @@
 - Moved `Object3D.eulerOrder` to `Object3D.rotation.order`.
 - Moved `Object3D.defaultEulerOrder` to `Euler.DefaultOrder`.
 - Removed `setGeometry()` and `setMaterial()` from `Mesh`.
+- Removed `Vector3.setEulerFromRotationMatrix()`, use `Euler.setFromRotationMatrix()` instead.
 - Removed `Vector3.setEulerFromQuaternion()`, use `Euler.setFromQuaternion()` instead.
 
 ##r57 → r58
