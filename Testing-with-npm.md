@@ -65,3 +65,22 @@ We're going to use [mocha](http://visionmedia.github.io/mocha/).
       ․ The THREE object should have a defined BasicShadowMap constant: 0ms
       ․ The THREE object should be able to construct a Vector3 with default of x=0: 0ms
       2 passing (8ms)
+
+## Add your own code
+
+You need to do three things:
+  1. Write a test for the expected behaviour of your code, and place it under `test/`. A [real example from my project](https://github.com/air/encounter/blob/master/test/Physics-jasmine.js).
+  2. *Export* your functional code in such a way that nodejs can see it, for use in conjunction with `require`. A [real example from my project](https://github.com/air/encounter/blob/master/js/Physics.js).
+  3. *Require* your code into the test file, in the same way we did a `require('three')` in the example above.
+
+In the example of `Physics.js` given above, the export part is
+
+    ```
+    //=============================================================================
+    // make available in nodejs
+    //=============================================================================
+    if (typeof exports !== 'undefined')
+    {
+      module.exports = Physics;
+    }
+    ```
