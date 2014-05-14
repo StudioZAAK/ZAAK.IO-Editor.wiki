@@ -87,7 +87,7 @@ Items 2 and 3 will vary depending on how you manage your code. In the example of
 
 If you're already using something clever like require.js or browserify, skip this part.
 
-Typically a three.js project is going to run in the browser. Module loading is hence done by the browser executing a bunch of <script/> tags. Your individual files don't have to worry about dependencies.
+Typically a three.js project is going to run in the browser. Module loading is hence done by the browser executing a bunch of `<script/>` tags. Your individual files don't have to worry about dependencies.
 
 If you're exporting a module that depends on other files, you're going to have to tell node to load them. I use this approach:
   1. At the start of your module, check to see if you're in a nodejs environment.
