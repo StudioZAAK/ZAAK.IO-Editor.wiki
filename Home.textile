@@ -29,13 +29,13 @@
 "Invisible-objects":https://github.com/mrdoob/three.js/wiki/Invisible-objects
 
 *Articles*
-"Getting Started":https://github.com/mrdoob/three.js/wiki/Getting-Started
-"Drawing lines":https://github.com/mrdoob/three.js/wiki/Drawing-lines
+[[Getting Started]]
+[[Drawing lines]]
 "Using Matrices and Object3D":https://github.com/mrdoob/three.js/wiki/Using-Matrices-&-Object3Ds-in-THREE
-"Using SketchUp Models":https://github.com/mrdoob/three.js/wiki/Using-SketchUp-Models
+[[Using SketchUp Models]]
 "build.py, or how to generate a compressed Three.js file":https://github.com/mrdoob/three.js/wiki/build.py,-or-how-to-generate-a-compressed-Three.js-file
-"Text in Three.js":https://github.com/mrdoob/three.js/wiki/Text-in-Three.js
-"Using three.js in C# with SharpKit":https://github.com/mrdoob/three.js/wiki/Using-three.js-in-C%23-with-SharpKit
+[[Text in Three.js]]
+[[Using three.js in C# with SharpKit]]
 [[Testing with npm]]
 
 *Components*
