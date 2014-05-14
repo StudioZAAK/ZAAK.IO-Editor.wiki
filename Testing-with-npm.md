@@ -34,3 +34,34 @@ We're going to use [mocha](http://visionmedia.github.io/mocha/).
     "test": "mocha --reporter list"
     ```
 1. Rerun the test with `$ npm test`. This should now succeed, reporting `0 passing (1ms)` or similar.
+
+## Add three.js
+
+1. Let's pull in our three.js dependency with `$ npm install three --save-dev`
+  1. If you need a different three version, use `$ npm show three versions` to see what's available. To tell npm the right one, use `$ npm install three@0.55.0 --save-dev` (0.55.0 in this example).
+  2. I'm assuming three is a *dev* dependency here. Use `--save` if not. More [docs on this here](https://www.npmjs.org/doc/json.html).
+2. Mocha will look for tests in `test/`, so let's `$ mkdir test`.
+3. Finally we actually need a JS test to run. Let's add a simple test that will verify that the THREE object is available and working. Create `test/verify-three.js` containing:
+
+    ```
+    var THREE = require('three');
+    var assert = require("assert");
+
+    describe('The THREE object', function() {
+      it('should have a defined BasicShadowMap constant', function() {
+        assert.notEqual('undefined', THREE.BasicShadowMap);
+      }),
+
+      it('should be able to construct a Vector3 with default of x=0', function() {
+        var vec3 = new THREE.Vector3();
+        assert.equal(0, vec3.x);
+      })
+    })
+    ```
+4. Finally let's test again with `$ npm test`. This should run the tests above and succeed, showing something like:
+
+    ```
+    # should succeed and show THREE details:
+      ․ The THREE object should have a defined BasicShadowMap constant: 0ms
+      ․ The THREE object should be able to construct a Vector3 with default of x=0: 0ms
+      2 passing (8ms)
