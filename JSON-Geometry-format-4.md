@@ -35,12 +35,26 @@ Work in progress.
 
 ### Example of Geometry
 
+```json
+{
+	"metadata": {
+		"version": 4,
+		"type": "Geometry",
+		"generator": "GeometryExporter"
+	},
+	"indices": [0,1,2,...],
+	"vertices": [50,50,50,...],
+	"normals": [1,0,0,...],
+	"uvs": [0,1,...]
+}
+```
+
 Refer to [[JSON Model format 3.1]] for parsing the `faces` array.
 
 ```json
 {
 	"metadata": {
-		"version": 4,
+		"version": 3.1,
 		"type": "geometry",
 		"generator": "GeometryExporter"
 	},
