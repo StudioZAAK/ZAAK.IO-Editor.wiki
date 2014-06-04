@@ -1,3 +1,4 @@
+* `Material` glsl modifiers (geometry, fragment).
 * `3DSLoader`
 * `MayaLoader` - [resources](http://files.davidoreilly.com/downloads/EXTW_rigs.zip)
 * `BVHLoader` - [GWT implementation](https://sites.google.com/a/cgspeed.com/cgspeed/motion-capture/cmu-bvh-conversion), [resources](https://sites.google.com/a/cgspeed.com/cgspeed/motion-capture/cmu-bvh-conversion)
