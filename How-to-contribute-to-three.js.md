@@ -9,4 +9,4 @@
 * Watch out for Closure compiler warnings when building the libs, there should not be any.
 * If some [GitHub issue](https://github.com/mrdoob/three.js/issues) is relevant to patch / feature, it's good to mention issue number with hash (e.g. `#2774`) in a commit message to get cross-reference in GitHub web interface.
 * Format whitespace consistently with the rest of code base.
-* Try not to add the build files to the Pull requests.
+* Don't include build files in Pull Requests.
