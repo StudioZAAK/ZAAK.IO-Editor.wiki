@@ -2,7 +2,7 @@
 ## General Provisions
 
 - Code should be in UTF-8.
-- a new line should be  LF.
+- A new line should be  LF.
 - Indentation should be tabs. 
 - No extra spaces at the end of lines (set up your text editor, so that it removes extra spaces when saving).
 
