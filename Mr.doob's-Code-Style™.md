@@ -101,9 +101,9 @@ poor:
               , 3 
               ];
 
-### Line
+### Strings
 
-Lines are written using single quotes or double quotes:
+Strings are written using single quotes or double quotes:
 
 good:
 
@@ -113,7 +113,44 @@ good:
 
 ### Semicolon
 
-Semicolon is always placed.
+Semicolon are always placed.
+
+### Blocks
+
+- The opening brackets should be followed by 1 new line.
+- The closing brackets should be behind 1 new line.
+
+good:
+
+    if ( a === 0 ) {
+
+       //this is good
+       return true;
+
+    }
+
+poor:
+
+    if ( a === 0 ) {
+        //this is good
+        return true;
+
+    }
+
+    if ( a === 0 ) {
+
+        //this is good
+        return true;
+    }
+
+    if ( a === 0 ) { //this is good
+
+        return true;
+
+    }
+
+
+
 
 ===============================================================This should still be written
 
@@ -455,48 +492,3 @@ glCtx . vertexAttribPointer ( this . _glHandler ,  {
     stride :  0 , 
     offset :  0 
 });
-Classes
-
-Listing of classes and inheritance is implemented using inherit .
-Destructor call Destruct () .
-"Symmetric" method is placed nearby. For example:
-var  FooClass  =  inherit ({ 
-    __constructor :  function  ()  {},
-
-    / / Destructor near designer 
-    Destruct :  function  ()  {},
-
-    someMethod :  function ()  {} 
-});
-jQuery
-
-jQuery only use for working with DOM .
-Implementation extend and inherit the same name lies in the individual modules. Depend on jQuery it should not be.
-jQuery.Deferred not used. PROMIS implemented using libraries vow and plugins Vow .
-node.js
-
-Importing modules
-
-All modules are imported at the beginning of the file immediately after describing to him if it is:
-Good:
-
-var  http  =  require ( 'http' ); 
-var  FS  =  require ( 'FS' );
-
-/ / Code here
-Poor:
-
-var  http  =  require ( 'http' );
-
-/ / Code here
-
-var  FS  =  require ( 'FS' );
-
-/ / Code here
-Exception: modules imported on demand.
-
-Imports should be grouped in the following order:
-
-standard modules node.js
-modules party libraries
-modules for your application
