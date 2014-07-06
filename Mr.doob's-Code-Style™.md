@@ -37,10 +37,11 @@ good:
 
     var obj = { A : 1, b : 2, C : 3 };
 
-    var obj = { A : 1, 
-                b : 2, 
-                C : 3 
-              };
+    var obj = {
+        A : 1, 
+        b : 2, 
+        C : 3 
+    };
 
 poor:
 
@@ -54,16 +55,18 @@ poor:
 
     var obj = { A : 1 , b : 2 , C : 3 };
 
-    var obj = { A : 1, 
-                b : 2, 
-                C : 3, 
-              };
+    var obj = {
+        A : 1, 
+        b : 2, 
+        C : 3, 
+    };
 
 
-    var obj = { A : 1 
-              , b : 2
-              , C : 3 
-              };
+    var obj = {
+        A : 1 
+      , b : 2
+      , C : 3 
+    };
 
 ### Arrays
 
@@ -80,10 +83,11 @@ good:
 
     var arr = [ 1, 2, 3 ];
 
-    var arr = [ 1, 
-                2, 
-                3 
-              ];
+    var arr = [
+        1, 
+        2, 
+        3 
+    ];
 
 poor:
 
@@ -91,15 +95,17 @@ poor:
 
     var arr = [ 1 , 2 , 3 ];
 
-    var arr = [ 1, 
-                2, 
-                3,
-              ];
+    var arr = [
+        1, 
+        2, 
+        3,
+    ];
 
-    var arr = [ 1
-              , 2
-              , 3 
-              ];
+    var arr = [
+        1
+      , 2
+      , 3 
+    ];
 
 ### Strings
 
@@ -125,7 +131,7 @@ good:
 
     if ( a === 0 ) {
 
-       //this is good
+       // this is good
        return true;
 
     }
@@ -133,18 +139,18 @@ good:
 poor:
 
     if ( a === 0 ) {
-        //this is good
+        // this is good
         return true;
 
     }
 
     if ( a === 0 ) {
 
-        //this is good
+        // this is good
         return true;
     }
 
-    if ( a === 0 ) { //this is good
+    if ( a === 0 ) { // this is good
 
         return true;
 
@@ -152,7 +158,7 @@ poor:
 
     if ( a === 0 ){
 
-       //this is good
+       // this is good
        return true;
 
     }
@@ -173,11 +179,11 @@ good:
 
     if ( test ) { 
 
-        / / ... 
+        // ... 
 
     } else { 
 
-        / / ... 
+        // ... 
 
     }
 
@@ -185,45 +191,45 @@ poor:
 
     if( test ) { 
 
-        / / ... 
+        // ... 
 
     }
 
     if (test ) { 
 
-        / / ... 
+        // ... 
 
     }
 
     if ( test) { 
 
-        / / ... 
+        // ... 
 
     }
 
     if ( test ){ 
 
-        / / ... 
+        // ... 
 
     }
 
     if ( test ) { 
 
-        / / ... 
+        // ... 
 
     }else { 
 
-        / / ... 
+        // ... 
 
     }
 
     if ( test ) { 
 
-        / / ... 
+        // ... 
 
     } else{ 
 
-        / / ... 
+        // ... 
 
     }
 
@@ -239,22 +245,22 @@ poor:
 
 good:
 
-    Switch ( value ) { 
+    switch ( value ) { 
 
-        Case 1 : 
+        case 1 : 
 
-            / / ... 
-            Break ;
+            // ... 
+            break ;
 
         case 2 : 
 
-            / / ... 
-            Break ;
+            // ... 
+            break ;
 
-        Default : 
+        default : 
 
-            / / ... 
-            / / no Break Keyword on the Last Case 
+            // ... 
+            // no break keyword on the last case 
 
     }
 
@@ -290,11 +296,11 @@ Always use spaces around the colon and question mark.
 
 All unary operators are written together with the following operands:
 
-var  foo  =  ! bar ;
+var  foo  =  ! bar;
 
 ### eval
 
-Avoid using eval . To parse json using JSON.parse .
+Avoid using eval. To parse json using JSON.parse.
 
 ### undefined
 
@@ -302,12 +308,12 @@ Check the value through a strict comparison.
 
 Good:
 
-    x === undefined ;
+    x === undefined;
 Poor:
 
     / / In modern browsers already defined immutable undefined. 
-    var undefined ; 
-    x === undefined ;
+    var undefined; 
+    x === undefined;
 
     typeof x === 'undefined'
 
