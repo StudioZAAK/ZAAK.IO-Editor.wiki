@@ -29,7 +29,7 @@ Private properties and methods of objects begin with an underscore _.
    - Keys should be written without quotes. The exception is when it is nessecary.
    - There should be a space between the key word and the colon.
    - There should be a space between the colon and the value.
-   - The comma have no space before and 1 space behind itself.
+   - The comma should have no space before and 1 space behind itself.
    - The last value shouldn't be trailed with a comma.
    - The comma shouldn't start a new line. It should always trail the previous value.
 
@@ -65,21 +65,57 @@ poor:
               , C : 3 
               };
 
-===============================================================This should still be written
-Arrays
+### Arrays
 
-When declaring an array, put a space after the comma:
+- Arrays should always be created by `[]` and not `new Array()`.
+- When creating an empty Array, use `[]` without spaces.
+- When creating an Array with values, 
+   - There should be a single space after the opening bracket.
+   - There should be a single space before the closing bracket.
+   - The comma should have no space before and 1 space behind itself.
+   - The last value shouldn't be trailed with a comma.
+   - The comma shouldn't start a new line. It should always trail the previous value.
 
-var  Fellowship  =  [ 'foo' ,  'bar' ,  'baz' ];
-Line
+good:
 
-Lines are written using single quotes:
-var  lyrics  =  'Never gonna Give you up, Never gonna Let you down' ;
-If the string is found a single quote, it is screened:
-var  test  =  'It shouldn \' t fail ' ;
-Semicolon
+    var arr = [ 1, 2, 3 ];
+
+    var arr = [ 1, 
+                2, 
+                3 
+              ];
+
+poor:
+
+    var arr = [1, 2, 3];
+
+    var arr = [ 1 , 2 , 3 ];
+
+    var arr = [ 1, 
+                2, 
+                3,
+              ];
+
+    var arr = [ 1
+              , 2
+              , 3 
+              ];
+
+### Line
+
+Lines are written using single quotes or double quotes:
+
+good:
+
+    var  lyrics  =  'Never gonna Give you up, Never gonna Let you down' ;
+    var  lyrics  =  "Never gonna Give you up, Never gonna Let you down" ;
+
+
+### Semicolon
 
 Semicolon is always placed.
+
+===============================================================This should still be written
 
 Gaps
 
