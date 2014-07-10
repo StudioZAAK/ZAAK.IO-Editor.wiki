@@ -15,6 +15,7 @@ Naming should be as descriptive as possible. The only exception is the indexing 
 - ClassNamesLikeThis
 - methodNamesLikeThis
 - ConstantsLikeThis
+
 Private properties and methods of objects begin with an underscore _.
 
 ## Literals
