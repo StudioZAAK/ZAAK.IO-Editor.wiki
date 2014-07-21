@@ -1,6 +1,6 @@
 ##r67 → r68
 
-- `Object3D`'s `position`, `rotation`, `quaternion` and `scale` are now immutable properties.
+- `Object3D`'s `position`, `rotation`, `quaternion` and `scale` properties are now immutable.
 
 ##r65 → r66
 
