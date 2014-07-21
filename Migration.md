@@ -1,3 +1,7 @@
+##r67 → r68
+
+- `Object3D`'s `position`, `rotation`, `quaternion` and `scale` are now immutable properties.
+
 ##r65 → r66
 
 - Renamed `CubeGeometry` to `BoxGeometry`.
