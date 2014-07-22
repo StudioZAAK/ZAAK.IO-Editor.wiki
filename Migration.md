@@ -2,6 +2,12 @@
 
 - `Object3D`'s `position`, `rotation`, `quaternion` and `scale` properties are now immutable.
 
+##r66 → r67
+
+- Removed `Face3`'s `centroid`.
+- Removed `Geometry`'s `computeCentroids()`.
+- Moved `GeometryUtils`'s `merge` to `Geometry`.
+
 ##r65 → r66
 
 - Renamed `CubeGeometry` to `BoxGeometry`.
