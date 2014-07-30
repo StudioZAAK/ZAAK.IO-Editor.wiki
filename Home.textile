@@ -6,6 +6,7 @@
 [[JSON Texture format 4]]
 [[JSON Material format 4]]
 [[JSON Object/Scene format 4]]
+[[Mr.doob's-Code-Style™]]
 
 *F.A.Q.*
 "What are the major features in Three.js?":https://github.com/mrdoob/three.js/wiki/Features
