@@ -1,6 +1,7 @@
 ##r67 → r68
 
 - `Object3D`'s `position`, `rotation`, `quaternion` and `scale` properties are now immutable.
+- `BufferGeometry`'s `addAttribute` method now takes a `BufferAttribute` instead of the various attribute types (e.g., `Int16Attribute`, `Float32Attribute`).
 
 ##r66 → r67
 
