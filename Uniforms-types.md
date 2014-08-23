@@ -1,5 +1,3 @@
-JavaScript
-
 Since `r68` there is a more direct/intuitive mapping:
 
 ```javascript
