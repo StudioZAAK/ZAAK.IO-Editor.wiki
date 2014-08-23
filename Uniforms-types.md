@@ -1,4 +1,4 @@
-Since `r68` there is a more direct/intuitive mapping:
+These mappings are also available since `r68`:
 
 ```javascript
 switch ( type ) {
