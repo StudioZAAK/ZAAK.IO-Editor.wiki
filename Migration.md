@@ -20,7 +20,7 @@
 
 ##r62 → r63
 
-- `WebGLRenderer` background to opaque (black) by default. Pass `{alpha=true}` in parameter map when creating WebGLRenderer for previous default behaviour.
+- `WebGLRenderer` background to opaque (black) by default. Pass `{alpha=true}` when creating WebGLRenderer for previous default behaviour.
 
 ##r61 → r62
 
