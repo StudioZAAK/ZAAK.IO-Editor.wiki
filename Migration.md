@@ -1,6 +1,6 @@
 ##r68 → r69
 
-- `WebGLRenderer`'s initMaterial was made private 
+- `WebGLRenderer`'s `initMaterial` was made private 
 
 ##r67 → r68
 
