@@ -1,3 +1,7 @@
+##r68 → r69
+
+- `WebGLRenderer`'s initMaterial was made private 
+
 ##r67 → r68
 
 - `Object3D`'s `position`, `rotation`, `quaternion` and `scale` properties are now immutable.
