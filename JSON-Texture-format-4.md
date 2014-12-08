@@ -11,7 +11,7 @@ Work in progress.
         {
             "uuid": "F430CF4-AD77-11E3-914E-00248C62C323",
             "image": "A430CF4-AD77-11E3-914E-00248C62C323",
-            "wrap": ['repeat', 'repeat'],
+            "wrap": ["repeat", "repeat"],
             "repeat": [2, 2]
         }
     ],
