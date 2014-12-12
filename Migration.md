@@ -1,7 +1,7 @@
 ##r68 → r69
 
 - `WebGLRenderer`'s `initMaterial` was made private.
-- `ColladaLoader` not returns a `Scene` instead of an `Object3D`.
+- `ColladaLoader` now returns a `Scene` instead of an `Object3D`.
 
 ##r67 → r68
 
