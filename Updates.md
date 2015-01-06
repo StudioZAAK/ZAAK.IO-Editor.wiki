@@ -65,8 +65,6 @@ https://github.com/mrdoob/three.js/blob/master/examples/webgl_custom_attributes.
 
 https://github.com/mrdoob/three.js/blob/master/examples/webgl_custom_attributes_particles.html
 
-https://github.com/mrdoob/three.js/blob/master/examples/webgl_ribbons.html
-
 ## Materials
 
 All uniforms values can be changed freely (e.g. colors, textures, opacity, etc), values are sent to shader every frame.
@@ -101,8 +99,6 @@ If you need to have different configurations of materials during runtime, if num
 If number is large (e.g. each face could be potentially different), consider different solution, using attributes / textures to drive different per-face look.
 
 Examples:
-
-https://github.com/mrdoob/three.js/blob/master/examples/webgl_ribbons.html
 
 https://github.com/mrdoob/three.js/blob/master/examples/webgl_materials_cars.html
 
