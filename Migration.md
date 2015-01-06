@@ -127,8 +127,8 @@
 
 ##r52 → r53
 
-- `Sprite` now doesn't get anymore size automatically from the image size, use `sprite.scale.set( imageWidth, imageHeight, 1.0 )` to achieve the old behavior
-- `SceneLoader`and scene format now use `widthSegments`, `heightSegments`, `depthSegments` instead of `segmentsWidth`, `segmentsHeight`, `segmentsDepth` for definitions of plane, cube and sphere geometries
+- `Sprite`'s size is no longer automatically based on the image size, use `sprite.scale.set( imageWidth, imageHeight, 1.0 )` to achieve the old behavior
+- `SceneLoader` and scene format now use `widthSegments`, `heightSegments`, `depthSegments` instead of `segmentsWidth`, `segmentsHeight`, `segmentsDepth` for definitions of plane, cube and sphere geometries
 - `SceneLoader`and scene format now use `material` property with single material id string instead of `materials` array for meshes
 - `MeshPhongMaterial` now uses `perPixel = true` by default
 - `WebGLRenderer` constructor doesn't use anymore `maxLights` parameter: shaders will be generated with the exact number of lights in the scene (it's now up to the application layer to make sure shaders compile on a particular system)
