@@ -49,7 +49,7 @@ Work in progress.
 }
 ```
 
-Refer to [[JSON Model format 3.1]] for parsing the `faces` array.
+Refer to [[JSON Model format 3]] for parsing the `faces` array.
 
 ```json
 {
