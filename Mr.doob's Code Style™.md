@@ -36,12 +36,12 @@ Private properties and methods of objects begin with an underscore _.
 
 good:
 
-    var obj = { A : 1, b : 2, C : 3 };
+    var obj = { A: 1, b: 2, C: 3 };
 
     var obj = {
-        A : 1, 
-        b : 2, 
-        C : 3 
+        A: 1, 
+        b: 2, 
+        C: 3 
     };
 
 poor:
@@ -54,7 +54,7 @@ poor:
 
     var obj = { "A" : 1, "b" : 2, "C" : 3 };
 
-    var obj = { A: 1, b: 2, C: 3 };
+    var obj = { A : 1, b : 2, C : 3 };
 
     var obj = { A :1, b :2, C :3 };
 
