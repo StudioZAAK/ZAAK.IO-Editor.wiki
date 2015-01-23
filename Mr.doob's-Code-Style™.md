@@ -130,8 +130,8 @@ Semicolon are always placed.
 
 ## Blocks
 
-- The opening brackets should be followed by 1 new line.
-- The closing brackets should be behind 1 new line.
+- The opening brackets should be followed by 1 empty line.
+- The closing brackets should be behind 1 empty line.
 - The opening brackets should always follow a space and not start at a new line
 
 good:
@@ -146,18 +146,18 @@ good:
 poor:
 
     if ( a === 0 ) {
-        // this is good
+        // this is bad: missing empty line after '{' 
         return true;
 
     }
 
     if ( a === 0 ) {
 
-        // this is good
+        // this is bad: missing empty line before '}'
         return true;
     }
 
-    if ( a === 0 ) { // this is good
+    if ( a === 0 ) { // this is bad:  stuff after '{'
 
         return true;
 
@@ -165,7 +165,7 @@ poor:
 
     if ( a === 0 ){
 
-       // this is good
+       // this is bad: no space before '{'
        return true;
 
     }
