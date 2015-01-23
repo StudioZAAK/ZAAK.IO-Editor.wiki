@@ -28,7 +28,7 @@ Private properties and methods of objects begin with an underscore _.
    - There should be a single space after the opening bracket.
    - There should be a single space before the closing bracket.
    - Keys should be written without quotes. The exception is when it is necessary.
-   - There should be a space between the key word and the colon.
+   - There should be no space between the key word and the colon.
    - There should be a space between the colon and the value.
    - The comma should have no space before and 1 space behind itself.
    - The last value shouldn't be trailed with a comma.
