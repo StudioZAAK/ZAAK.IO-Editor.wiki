@@ -35,7 +35,7 @@
 ##r59 → r60
 
 - `Face4` removed. Use 2 `Face3` to emulate it.
-- `OrbitControls`'s `zoomIn()` renamed to `dollyIn()`.
+- `OrbitControls`'s `zoomIn()` and `zoomOut()` renamed to `dollyIn()` and `dollyOut()`.
 
 ##r58 → r59
 
