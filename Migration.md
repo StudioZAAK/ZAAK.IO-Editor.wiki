@@ -1,3 +1,5 @@
+##r69 → r70
+
 ##r68 → r69
 
 - `WebGLRenderer`'s `initMaterial` was made private.
