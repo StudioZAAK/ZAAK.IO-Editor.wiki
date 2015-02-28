@@ -6,7 +6,6 @@
 [[JSON Texture format 4]]
 [[JSON Material format 4]]
 [[JSON Object/Scene format 4]]
-[[Mr.doob's-Code-Style™]]
 
 *F.A.Q.*
 "What are the major features in Three.js?":https://github.com/mrdoob/three.js/wiki/Features
@@ -30,13 +29,13 @@
 "Invisible-objects":https://github.com/mrdoob/three.js/wiki/Invisible-objects
 
 *Articles*
-[[Getting Started]]
-[[Drawing lines]]
+"Getting Started":https://github.com/mrdoob/three.js/wiki/Getting-Started
+"Drawing lines":https://github.com/mrdoob/three.js/wiki/Drawing-lines
 "Using Matrices and Object3D":https://github.com/mrdoob/three.js/wiki/Using-Matrices-&-Object3Ds-in-THREE
-[[Using SketchUp Models]]
+"Using SketchUp Models":https://github.com/mrdoob/three.js/wiki/Using-SketchUp-Models
 "build.py, or how to generate a compressed Three.js file":https://github.com/mrdoob/three.js/wiki/build.py,-or-how-to-generate-a-compressed-Three.js-file
-[[Text in Three.js]]
-[[Using three.js in C# with SharpKit]]
+"Text in Three.js":https://github.com/mrdoob/three.js/wiki/Text-in-Three.js
+"Using three.js in C# with SharpKit":https://github.com/mrdoob/three.js/wiki/Using-three.js-in-C%23-with-SharpKit
 [[Testing with npm]]
 
 *Components*
@@ -65,7 +64,6 @@ h3. On the nets...
 "An Introduction to Shaders - Part 1":http://aerotwist.com/tutorials/an-introduction-to-shaders-part-1/ by "Paul Lewis":https://github.com/paullewis/
 "An Introduction to Shaders - Part 2":http://aerotwist.com/tutorials/an-introduction-to-shaders-part-2/ by "Paul Lewis":https://github.com/paullewis/
 "Creating Particles with Three.js":http://aerotwist.com/tutorials/creating-particles-with-three-js/ by "Paul Lewis":https://github.com/paullewis/
-"Polygonal chains with collision detection, includes a short Three.js tutorial":http://student.ulb.ac.be/~olivboes/misc/2013-polychains/ by "Olivier Boes":https://github.com/oboes
 
 *More Documentation*
 "Walking Map":http://ushiroad.com/3j/
