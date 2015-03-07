@@ -25,7 +25,7 @@ Enable the develop menu using the preferences panel, under Advanced -> "Show dev
 Then from the safari "Develop" menu, select "Disable local file restrictions", it is also worth noting safari has some odd behaviour with caches, so it is advisable to use the "Disable caches" option in the same menu; if you are editing & debugging using safari.
 
 #### Chrome
-Close all running Chrome instances first. The important wordcon  here is 'all'.
+Close all running Chrome instances first. The important word here is 'all'.
 
 On Windows, you may check for Chrome instances using the Windows Task Manager. Alternatively, if you see a Chrome icon in the system tray, then you may open its context menu and click 'Exit'. This should close all Chrome instances.
 
