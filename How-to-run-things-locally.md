@@ -25,13 +25,17 @@ Enable the develop menu using the preferences panel, under Advanced -> "Show dev
 Then from the safari "Develop" menu, select "Disable local file restrictions", it is also worth noting safari has some odd behaviour with caches, so it is advisable to use the "Disable caches" option in the same menu; if you are editing & debugging using safari.
 
 #### Chrome
-Close all running chrome instances first. Then start Chrome executable with a command line flag:
+Close all running Chrome instances first. The important wordcon  here is 'all'.
+
+On Windows, you may check for Chrome instances using the Windows Task Manager. Alternatively, if you see a Chrome icon in the system tray, then you may open its context menu and click 'Exit'. This should close all Chrome instances.
+
+Then start the Chrome executable with a command line flag:
 
 ```
 chrome --allow-file-access-from-files
 ```
 
-On Windows, the easiest is probably to create a special shortcut which has added flag (right-click on shortcut -> properties -> target).
+On Windows, probably the easiest is probably to create a special shortcut icon which has added the flag given above (right-click on shortcut -> properties -> target).
 
 #### Firefox
 
