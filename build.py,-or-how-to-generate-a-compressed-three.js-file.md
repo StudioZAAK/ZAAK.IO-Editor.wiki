@@ -46,6 +46,7 @@ python build.py -h
 # This page is currently invalid and needs to be rewritten.
 ###  Except "Recommended for Windows"
 ***
+**See node.js at top for node build on Windows**
 # Recommended for Windows (August 19 2012)
 ### Download three.js SDK select master or dev branch,decompress to where you would like.
 ### install three.js [https://github.com/mrdoob/three.js/](https://github.com/mrdoob/three.js/) master/dev Click ZIP button.
