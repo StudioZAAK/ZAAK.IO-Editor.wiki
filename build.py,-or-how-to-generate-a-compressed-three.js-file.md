@@ -11,7 +11,7 @@ git clone https://github.com/mrdoob/three.js.git
 ```bash
 cd ./three.js/utils/build
 ```
-* Run the build.py script.
+* Run the build.js script.
 ```node
 node build.js --include common --include extras
 ```
