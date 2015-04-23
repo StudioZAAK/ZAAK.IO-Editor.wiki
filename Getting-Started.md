@@ -23,7 +23,7 @@ The first parameter passed determines how wide the field of view is. The second 
 
 Step three creates a cube that is 5 units wide, tall and deep, adds the Lambert material, and adds it to the scene.
 
-	var geometry = new THREE.CubeGeometry( 5, 5, 5 );
+	var geometry = new THREE.BoxGeometry( 5, 5, 5 );
 	var material = new THREE.MeshLambertMaterial( { color: 0xFF0000 } );
 	var mesh = new THREE.Mesh( geometry, material );
 	scene.add( mesh );
