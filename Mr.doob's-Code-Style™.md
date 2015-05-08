@@ -176,11 +176,11 @@ poor:
 ### if statement
 
 - The if keyword should always be followed with a space, an opening parenthesis and another space.
-- The test should end with a space, an closing parenthesis and another space.
+- The test should end with a space, a closing parenthesis and another space.
 - The if statement should always contain a block.
 - If there is an else statement, it should be on the same line as the closing bracket of the block.
-- The else statement is followed by another block and should be seperated from both blocks with a single space on both sides.
-- Assignment in a test is not use.
+- The else statement is followed by another block and should be separated from both blocks with a single space on both sides.
+- Assignment should not be used in a test.
 
 good:
 
@@ -250,11 +250,11 @@ poor:
 ### switch
 
 - The switch keyword should always be followed with a space, an opening parenthesis and another space.
-- The test value should end with a space, an closing parenthesis and another space.
+- The test value should end with a space, a closing parenthesis and another space.
 - Every case should have a break statement, except for the default case or when returning a value.
 - Every case should have a space between the colon and the test.
 - Before and after each case, there should be a new line.
-- Assignment in a test is not use.
+- Assignment should not be used in a test.
 
 good:
 
@@ -313,7 +313,7 @@ var  foo  =  ! bar;
 
 ### eval
 
-Avoid using eval. To parse json using JSON.parse.
+Avoid using eval. To parse json, use JSON.parse.
 
 ### undefined
 
