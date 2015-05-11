@@ -1,6 +1,6 @@
-Three.js scenes are very easy to setup and only require a few lines of code to initialize. Scenes are constructed using a few different types of objects: cameras, lights, and meshes.
+We can easily set up three.js scenes. These scenes require only a few lines of code to initialize. To construct a scene, we use three different types of objects: cameras, lights, and meshes.
 
-The first step in rendering a three.js scene is creating the WebGL renderer object. The following code creates an HTML canvas object 800x640 pixels, adds it to the document's body, and initializes a three.js scene.
+To render a three.js scene, first create a WebGL renderer object. The following code creates a new WebGLRenderer object, sets the size of the HTML output canvas of that object to 800 x 640 pixels, adds the object to the document's body, and initializes a three.js scene.
 
 	var renderer = new THREE.WebGLRenderer();
 	renderer.setSize( 800, 640 );
@@ -8,7 +8,7 @@ The first step in rendering a three.js scene is creating the WebGL renderer obje
 	
 	var scene = new THREE.Scene();
 
-The second step is to define a camera which the renderer object will use in rendering.
+Next, define a camera. The renderer object will use this camera as it renders the scene.
 
 	var camera = new THREE.PerspectiveCamera(
 		35,			// Field of view
@@ -19,26 +19,26 @@ The second step is to define a camera which the renderer object will use in rend
 	camera.position.set( -15, 10, 15 );
 	camera.lookAt( scene.position );
 
-The first parameter passed determines how wide the field of view is. The second parameter is the aspect ratio which is calculated by dividing the viewing area's width by its height. The third and fourth parameters specify cut-off points for objects in the camera's view. If an object's distance from the camera does not fall in the range between NEAR and FAR then that object is not rendered. The last line sets the camera's XYZ coordinates to -15, 10, and 15 respectively.
+In the camera variable definition, the first parameter in the PerspectiveCamera function handles the field of view width. The second parameter defines the aspect ratio: viewing area width divided by viewing area height. The third and fourth parameters specify cut-off points for objects in the camera's view. If the distance between the camera and an object falls outside the range defined between NEAR and FAR then that object will not render in the scene. The position.set line sets the camera's XYZ coordinates to -15, 10, and 15 respectively, and the last line points the camera at the scene object position.
 
-Step three creates a cube that is 5 units wide, tall and deep, adds the Lambert material, and adds it to the scene.
+Now create a five-unit wide/tall/long cube geometry, add Lambert material, and add the cube to the scene, combining the cube geometry and Lambert material in a Mesh object.
 
 	var geometry = new THREE.BoxGeometry( 5, 5, 5 );
 	var material = new THREE.MeshLambertMaterial( { color: 0xFF0000 } );
 	var mesh = new THREE.Mesh( geometry, material );
 	scene.add( mesh );
 
-For the last step in setting up a scene we create a yellow light source and add it to the scene.
+Create a yellow light source, and add it to the scene as the last scene creation step.
 
 	var light = new THREE.PointLight( 0xFFFF00 );
 	light.position.set( 10, 0, 10 );
 	scene.add( light );
 
-Finally we render the scene which displays our scene through the camera's eye.
+Finally, render the scene to display our scene through the camera's eye.
 
 	renderer.render( scene, camera );
 
-Everything together in a working example with a minimal HTML template:
+This minimal HTML template puts everything together in a working example:
 	
 	<!DOCTYPE html>
 	<html>
@@ -80,4 +80,4 @@ Everything together in a working example with a minimal HTML template:
 	<body></body>
 	</html>
 
-15 lines of Javascript to initialize and render a scene.
+Wow! Fifteen lines of Javascript will initialize and render a scene.
