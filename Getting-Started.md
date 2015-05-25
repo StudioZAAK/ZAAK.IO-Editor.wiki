@@ -79,7 +79,7 @@ This minimal HTML template puts everything together in a working example:
 			light.position.set( 10, 0, 10 );
 			scene.add( light );
 				
-                        renderer.setClearColor( 0xdddddd, 1);
+			renderer.setClearColor( 0xdddddd, 1);
 			renderer.render( scene, camera );
 				
 		};
