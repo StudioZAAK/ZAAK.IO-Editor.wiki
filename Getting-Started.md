@@ -39,7 +39,7 @@ Create a yellow light source, and add it to the scene as the last scene creation
 ```
 To be able to see the dark sides of the cube against the background, set the background color to grey.
 ```js
-        renderer.setClearColor( 0xdddddd, 1);
+	renderer.setClearColor( 0xdddddd, 1);
 ```
 Finally, render the scene to display our scene through the camera's eye.
 ```js
@@ -88,4 +88,4 @@ This minimal HTML template puts everything together in a working example:
 	<body></body>
 	</html>
 ```
-Wow! Fifteen lines of Javascript will initialize and render a scene.
+Wow! Sixteen lines of Javascript will initialize and render a scene.
