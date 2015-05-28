@@ -3,13 +3,13 @@ First we need to setup Renderer, Scene and camera ([see Getting Started](Getting
 
 Here is the code that we will use:
         
-        renderer = new THREE.WebGLRenderer();
+        var renderer = new THREE.WebGLRenderer();
         renderer.setSize(window.innerWidth, window.innerHeight);
         document.body.appendChild(renderer.domElement);
-        camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 1, 500);
+        var camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 1, 500);
         camera.position.set(0, 0, 100);
         camera.lookAt(new THREE.Vector3(0, 0, 0));
-        scene = new THREE.Scene();
+        var scene = new THREE.Scene();
          
 Next thing we will do is define a material. For lines we have to use `LineBasicMaterial`.
         
