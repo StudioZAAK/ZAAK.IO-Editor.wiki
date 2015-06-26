@@ -70,7 +70,7 @@ This minimal HTML template puts everything together in a working example:
 			camera.position.set( -15, 10, 10 );
 			camera.lookAt( scene.position );
 			
-			var geometry = new THREE.CubeGeometry( 5, 5, 5 );
+			var geometry = new THREE.BoxGeometry( 5, 5, 5 );
 			var material = new THREE.MeshLambertMaterial( { color: 0xFF0000 } );
 			var mesh = new THREE.Mesh( geometry, material );
 			scene.add( mesh );
