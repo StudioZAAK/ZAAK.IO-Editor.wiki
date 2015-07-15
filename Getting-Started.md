@@ -37,7 +37,7 @@ Create a yellow light source, and add it to the scene as the last scene creation
 	light.position.set( 10, 0, 10 );
 	scene.add( light );
 ```
-To be able to see the dark sides of the cube against the background, set the background color to grey.
+To see the dark sides of the cube against the background, set the background color to grey.
 ```js
 	renderer.setClearColor( 0xdddddd, 1);
 ```
