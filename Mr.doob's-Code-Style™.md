@@ -8,7 +8,7 @@
 
 ## Naming
 
-Naming should be as descriptive as possible. The only exception is the indexing variable in an loop. That can be shortened to a single letter starting from i.
+Naming should be as descriptive as possible. The only exception is the indexing variable in a loop. That can be shortened to a single letter starting from i.
 
 - variableNamesLikeThis
 - functionNamesLikeThis
