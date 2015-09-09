@@ -9,26 +9,28 @@ Work in progress.
 		"type": "BufferGeometry",
 		"generator": "BufferGeometryExporter"
 	},
-	"attributes": {
-		"position": {
-			"itemSize": 3,
-			"type": "Float32Array",
-			"array": [50,50,50,...]
+	"data": {
+		"attributes": {
+			"position": {
+				"itemSize": 3,
+				"type": "Float32Array",
+				"array": [50,50,50,...]
+			},
+			"normal": {
+				"itemSize": 3,
+				"type": "Float32Array",
+				"array": [1,0,0,...]
+			},
+			"uv": {
+				"itemSize": 2,
+				"type": "Float32Array",
+				"array": [0,1,...]
+			}
 		},
-		"normal": {
-			"itemSize": 3,
-			"type": "Float32Array",
-			"array": [1,0,0,...]
-		},
-		"uv": {
-			"itemSize": 2,
-			"type": "Float32Array",
-			"array": [0,1,...]
+		"boundingSphere": {
+			"center": [0,0,0],
+			"radius": 86.60254037844386
 		}
-	},
-	"boundingSphere": {
-		"center": [0,0,0],
-		"radius": 86.60254037844386
 	}
 }
 ```
@@ -42,10 +44,12 @@ Work in progress.
 		"type": "Geometry",
 		"generator": "GeometryExporter"
 	},
-	"indices": [0,1,2,...],
-	"vertices": [50,50,50,...],
-	"normals": [1,0,0,...],
-	"uvs": [0,1,...]
+	"data": {
+		"indices": [0,1,2,...],
+		"vertices": [50,50,50,...],
+		"normals": [1,0,0,...],
+		"uvs": [0,1,...]
+	}
 }
 ```
 
@@ -54,13 +58,15 @@ Refer to [[JSON Model format 3]] for parsing the `faces` array.
 ```json
 {
 	"metadata": {
-		"version": 3.1,
-		"type": "geometry",
-		"generator": "GeometryExporter"
+		"version": 4.0,
+		"type": "BufferGeometry",
+		"generator": "BufferGeometryExporter"
 	},
-	"vertices": [50,50,50,...],
-	"normals": [1,0,0,...],
-	"uvs": [[0,1,...]],
-	"faces": [56,0,2,1,0,1,2,0,0,0,0,...]
+	"data": {
+		"vertices": [50,50,50,...],
+		"normals": [1,0,0,...],
+		"uvs": [[0,1,...]],
+		"faces": [56,0,2,1,0,1,2,0,0,0,0,...]
+	}
 }
 ```
