@@ -1,4 +1,9 @@
 # JavaScript CodeStyle
+
+## Online Code Beautifier
+
+See the online [mrdoobapproves](http://zz85.github.io/mrdoobapproves/) code beautifier.
+
 ## General Provisions
 
 - Code should be in UTF-8.
